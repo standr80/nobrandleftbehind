@@ -241,6 +241,18 @@
 .repeatafterme .stack > .hint{ font-size:12px; line-height:1.5; color:var(--muted); }
 .repeatafterme .stack > label{ font-size:14px; font-weight:500; }
 
+/* ---- storage state (Save & Sync) ---- */
+/* Its own wrapper rather than two bare children of .stack, so the label and its hint
+   stay together as one statement about this device — and because the hint sits a
+   level deeper than .stack > .hint reaches. */
+.repeatafterme .storage-state{ display:flex; flex-direction:column; gap:4px; }
+.repeatafterme .storage-state > label{ font-size:14px; font-weight:500; }
+.repeatafterme .storage-state > .hint{ font-size:12px; line-height:1.5; color:var(--muted); }
+/* Not the destructive red of .chip.danger — nothing here is an action the learner is
+   about to take. It's a standing warning about the browser, so it reads as emphasis
+   on the same hint, not as an alarm. */
+.repeatafterme .storage-state > .hint.warn{ color:var(--red); font-weight:500; }
+
 /* ---- destructive actions (Reset this device) ---- */
 .repeatafterme .danger-zone{
   display:flex; flex-direction:column; gap:8px;

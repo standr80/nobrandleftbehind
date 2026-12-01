@@ -99,6 +99,9 @@ export interface UiStrings {
 
   // save & sync
   saveAndSync: string;
+  storageLabel: string;
+  storagePersisted: string;
+  storageAtRisk: string;
   syncIntro: string;
   syncGenerateKey: string;
   syncYourKey: string;
@@ -301,6 +304,9 @@ const en: UiStrings = {
   dueQueueLabel: (n) => `Due today · ${n} ${n === 1 ? "phrase" : "phrases"}`,
 
   saveAndSync: "Save & Sync",
+  storageLabel: "This browser's storage",
+  storagePersisted: "Protected. This browser has agreed to keep your decks, progress and key until you delete them yourself.",
+  storageAtRisk: "At risk. This browser can clear your decks and your key at any time, without warning — it happens when the disk gets full, or after a week of not visiting. Install Répétez (Add to Dock, or Add to Home Screen) and that stops.",
   syncIntro: "Get your decks and progress on another device. Generates a key on this device — no account, no email.",
   syncGenerateKey: "Generate a key",
   syncYourKey: "Your key",
@@ -492,6 +498,9 @@ const fr: UiStrings = {
   dueQueueLabel: (n) => `À réviser · ${n} phrases`,
 
   saveAndSync: "Enregistrer et synchroniser",
+  storageLabel: "Le stockage de ce navigateur",
+  storagePersisted: "Protégé. Ce navigateur s'est engagé à conserver vos paquets, votre progression et votre clé jusqu'à ce que vous les supprimiez vous-même.",
+  storageAtRisk: "À risque. Ce navigateur peut effacer vos paquets et votre clé à tout moment, sans avertissement — cela arrive quand le disque se remplit, ou après une semaine sans visite. Installez Répétez (Ajouter au Dock ou à l'écran d'accueil) et cela cesse.",
   syncIntro: "Retrouvez vos paquets et votre progression sur un autre appareil. Génère une clé sur cet appareil — pas de compte, pas d'e-mail.",
   syncGenerateKey: "Générer une clé",
   syncYourKey: "Votre clé",
@@ -683,6 +692,9 @@ const es: UiStrings = {
   dueQueueLabel: (n) => `Para repasar · ${n} frases`,
 
   saveAndSync: "Guardar y sincronizar",
+  storageLabel: "El almacenamiento de este navegador",
+  storagePersisted: "Protegido. Este navegador se ha comprometido a conservar tus mazos, tu progreso y tu clave hasta que los borres tú.",
+  storageAtRisk: "En riesgo. Este navegador puede borrar tus mazos y tu clave en cualquier momento, sin avisar — ocurre cuando el disco se llena, o tras una semana sin visitarlo. Instala Répétez (Añadir al Dock o a la pantalla de inicio) y eso se acaba.",
   syncIntro: "Accede a tus mazos y tu progreso en otro dispositivo. Genera una clave en este dispositivo — sin cuenta, sin correo.",
   syncGenerateKey: "Generar una clave",
   syncYourKey: "Tu clave",
@@ -874,6 +886,9 @@ const it: UiStrings = {
   dueQueueLabel: (n) => `Da ripassare oggi · ${n} ${n === 1 ? "frase" : "frasi"}`,
 
   saveAndSync: "Salva e sincronizza",
+  storageLabel: "L'archiviazione di questo browser",
+  storagePersisted: "Protetta. Questo browser si è impegnato a conservare i tuoi mazzi, i tuoi progressi e la tua chiave finché non li elimini tu.",
+  storageAtRisk: "A rischio. Questo browser può cancellare i tuoi mazzi e la tua chiave in qualsiasi momento, senza preavviso — succede quando il disco si riempie, o dopo una settimana senza visite. Installa Répétez (Aggiungi al Dock o alla schermata Home) e questo non accade più.",
   syncIntro: "Porta i tuoi mazzi e i tuoi progressi su un altro dispositivo. Genera una chiave su questo dispositivo — niente account, niente email.",
   syncGenerateKey: "Genera una chiave",
   syncYourKey: "La tua chiave",

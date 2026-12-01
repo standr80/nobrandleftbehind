@@ -40,6 +40,7 @@ import type { AiProvider, AiErrorKind } from "@/lib/repeatafterme/providers";
 import { applyReview, todayIso, hashContent } from "@/lib/repeatafterme/srs";
 import { generateMagicKey, sha256Hex, encryptPayload, decryptPayload } from "@/lib/repeatafterme/vault";
 import { loadMagicKey, saveMagicKey, clearMagicKey } from "@/lib/repeatafterme/syncSettings";
+import { getPersistState, type PersistState } from "@/lib/repeatafterme/persistence";
 import { resetDevice } from "@/lib/repeatafterme/reset";
 
 const SYNC_SALT = "repeatafterme-v1";
@@ -93,6 +94,10 @@ export default function Player() {
   const [bookmarkDeckIndex, setBookmarkDeckIndex] = useState<number | null>(null);
 
   const [syncMagicKey, setSyncMagicKey] = useState<string | null>(null);
+  // Whether this browser has promised to keep our storage. Read, never requested,
+  // from here: RegisterSW does the asking once on mount (persistence.ts explains why
+  // reading and asking are separate calls).
+  const [persistState, setPersistState] = useState<PersistState | null>(null);
   const [syncKeyRevealed, setSyncKeyRevealed] = useState(false);
   const [syncBusy, setSyncBusy] = useState(false);
   const [syncRestoreValue, setSyncRestoreValue] = useState("");
@@ -318,6 +323,7 @@ export default function Player() {
     refreshStats();
     setAiSettings(loadAiSettings());
     setSyncMagicKey(loadMagicKey());
+    void getPersistState().then(setPersistState);
 
     return () => {
       window.speechSynthesis.onvoiceschanged = null;
@@ -867,6 +873,15 @@ export default function Player() {
                 </div>
               </>
             )}
+            {persistState && (
+              <div className="storage-state">
+                <label>{t.storageLabel}</label>
+                <div className={persistState === "persisted" ? "hint" : "hint warn"}>
+                  {persistState === "persisted" ? t.storagePersisted : t.storageAtRisk}
+                </div>
+              </div>
+            )}
+
             <label>{t.syncRestoreLabel}</label>
             <input
               type="text"
