@@ -1,0 +1,10336 @@
+{
+ "id": "it-gcse-edexcel",
+ "title": "GCSE Italian (Edexcel)",
+ "nativeLang": "en",
+ "targetLang": "it",
+ "decks": [
+  {
+   "id": "it-gcse-edexcel-01",
+   "label": "Section 1: High-frequency language > Common verbs > Part 1 (A–F)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "to accept",
+     "accettare"
+    ],
+    [
+     "to accompany",
+     "accompagnare"
+    ],
+    [
+     "to add",
+     "aggiungere"
+    ],
+    [
+     "to advise",
+     "consigliare"
+    ],
+    [
+     "to allow",
+     "permettere"
+    ],
+    [
+     "to answer/to reply",
+     "rispondere"
+    ],
+    [
+     "to apply",
+     "rivolgersi, fare domanda"
+    ],
+    [
+     "to argue",
+     "litigare"
+    ],
+    [
+     "to arrive",
+     "arrivare"
+    ],
+    [
+     "to ask",
+     "chiedere/domandare"
+    ],
+    [
+     "to ask a question",
+     "fare una domanda"
+    ],
+    [
+     "to avoid",
+     "evitare"
+    ],
+    [
+     "to bath, to bathe",
+     "fare il bagno"
+    ],
+    [
+     "to be",
+     "essere"
+    ],
+    [
+     "to be able to",
+     "potere, essere capace di"
+    ],
+    [
+     "to be about to (do)",
+     "stare per (fare)"
+    ],
+    [
+     "to be born",
+     "nascere"
+    ],
+    [
+     "to be called",
+     "chiamarsi"
+    ],
+    [
+     "to be careful",
+     "stare attento/fare attenzione"
+    ],
+    [
+     "to be hot/cold",
+     "avere caldo/freddo"
+    ],
+    [
+     "to be hungry",
+     "avere fame"
+    ],
+    [
+     "to be in a hurry",
+     "avere fretta"
+    ],
+    [
+     "to be interested in",
+     "interessarsi a/essere interessato a"
+    ],
+    [
+     "to be keen to",
+     "avere voglia di, non vedere l'ora di"
+    ],
+    [
+     "to be located",
+     "trovarsi/essere situato"
+    ],
+    [
+     "to be lucky",
+     "essere fortunato/avere fortuna"
+    ],
+    [
+     "to be sleepy",
+     "avere sonno"
+    ],
+    [
+     "to be successful",
+     "avere successo, riuscire"
+    ],
+    [
+     "to be thirsty",
+     "avere sete"
+    ],
+    [
+     "to borrow",
+     "prendere in prestito/prestare"
+    ],
+    [
+     "to break",
+     "rompere"
+    ],
+    [
+     "to bring / to carry",
+     "portare"
+    ],
+    [
+     "to brush (teeth, hair)",
+     "spazzolarsi (i denti, i capelli)"
+    ],
+    [
+     "to buy",
+     "comprare"
+    ],
+    [
+     "to call",
+     "chiamare"
+    ],
+    [
+     "to cancel",
+     "cancellare"
+    ],
+    [
+     "to change",
+     "cambiare"
+    ],
+    [
+     "to chat",
+     "chiacchierare"
+    ],
+    [
+     "to check",
+     "controllare"
+    ],
+    [
+     "to choose",
+     "scegliere"
+    ],
+    [
+     "to clean",
+     "pulire"
+    ],
+    [
+     "to click",
+     "cliccare/fare clic"
+    ],
+    [
+     "to climb/go up",
+     "salire, arrampicarsi"
+    ],
+    [
+     "to close",
+     "chiudere"
+    ],
+    [
+     "to collide/to crash",
+     "scontrarsi"
+    ],
+    [
+     "to come",
+     "venire"
+    ],
+    [
+     "to complain",
+     "reclamare, lamentarsi"
+    ],
+    [
+     "to contact",
+     "contattare"
+    ],
+    [
+     "to continue/carry on",
+     "continuare"
+    ],
+    [
+     "to convince",
+     "convincere"
+    ],
+    [
+     "to copy",
+     "copiare"
+    ],
+    [
+     "to cost",
+     "costare"
+    ],
+    [
+     "to count",
+     "contare"
+    ],
+    [
+     "to cross, go across",
+     "attraversare"
+    ],
+    [
+     "to cry",
+     "piangere"
+    ],
+    [
+     "to dance",
+     "ballare"
+    ],
+    [
+     "to decide",
+     "decidere"
+    ],
+    [
+     "to describe",
+     "descrivere"
+    ],
+    [
+     "to deserve",
+     "meritare"
+    ],
+    [
+     "to die",
+     "morire"
+    ],
+    [
+     "to discuss",
+     "discutere"
+    ],
+    [
+     "to dismiss",
+     "licenziare"
+    ],
+    [
+     "to do the vacuum cleaning",
+     "passare l'aspirapolvere"
+    ],
+    [
+     "to do the washing up",
+     "lavare i piatti"
+    ],
+    [
+     "to do, to make",
+     "fare"
+    ],
+    [
+     "to download (music)",
+     "scaricare"
+    ],
+    [
+     "to draw",
+     "disegnare"
+    ],
+    [
+     "to dress / to get dressed",
+     "vestirsi"
+    ],
+    [
+     "to drink",
+     "bere"
+    ],
+    [
+     "to drive",
+     "guidare"
+    ],
+    [
+     "to earn",
+     "guadagnare"
+    ],
+    [
+     "to eat",
+     "mangiare"
+    ],
+    [
+     "to enjoy oneself",
+     "divertirsi"
+    ],
+    [
+     "to enter/go in",
+     "entrare"
+    ],
+    [
+     "to escape",
+     "scappare/fuggire"
+    ],
+    [
+     "to explain",
+     "spiegare"
+    ],
+    [
+     "to express",
+     "esprimere"
+    ],
+    [
+     "to fail (an exam)",
+     "essere bocciato (in un esame)"
+    ],
+    [
+     "to fall",
+     "cadere"
+    ],
+    [
+     "to fall asleep",
+     "Addormentarsi"
+    ],
+    [
+     "to feed, nourish",
+     "dar da mangiare, nutrire"
+    ],
+    [
+     "to feel",
+     "sentire/sentirsi"
+    ],
+    [
+     "to fill",
+     "riempire"
+    ],
+    [
+     "to fill out (a form)",
+     "riempire (un modulo)"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-02",
+   "label": "Section 1: High-frequency language > Common verbs > Part 2 (F–P)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "to find",
+     "trovare"
+    ],
+    [
+     "to finish, end",
+     "finire, terminare"
+    ],
+    [
+     "to fly",
+     "volare"
+    ],
+    [
+     "to follow",
+     "seguire"
+    ],
+    [
+     "to forget",
+     "dimenticare/dimenticarsi"
+    ],
+    [
+     "to forgive",
+     "perdonare"
+    ],
+    [
+     "to get a good/bad mark",
+     "prendere un bel/brutto voto"
+    ],
+    [
+     "to get angry",
+     "arrabbiarsi"
+    ],
+    [
+     "to get on well with",
+     "andare d'accordo con"
+    ],
+    [
+     "to get undressed",
+     "svestirsi, spogliarsi"
+    ],
+    [
+     "to get up",
+     "alzarsi"
+    ],
+    [
+     "to give",
+     "dare"
+    ],
+    [
+     "to give a gift",
+     "fare un regalo"
+    ],
+    [
+     "to give back",
+     "restituire"
+    ],
+    [
+     "to go",
+     "andare"
+    ],
+    [
+     "to go down, get out of (bus, car, train)",
+     "scendere (da)"
+    ],
+    [
+     "to go for a walk",
+     "fare una passeggiata"
+    ],
+    [
+     "to go out",
+     "uscire"
+    ],
+    [
+     "to go shopping",
+     "andare a fare shopping/fare compere"
+    ],
+    [
+     "to go to bed",
+     "andare a letto"
+    ],
+    [
+     "to go up, get onto (bus, car, train)",
+     "salire (su)"
+    ],
+    [
+     "to harm/damage",
+     "fare male a/danneggiare"
+    ],
+    [
+     "to hate",
+     "odiare, detestare"
+    ],
+    [
+     "to have",
+     "avere"
+    ],
+    [
+     "to have breakfast",
+     "fare colazione"
+    ],
+    [
+     "to have dinner",
+     "cenare"
+    ],
+    [
+     "to have lunch",
+     "pranzare"
+    ],
+    [
+     "to have to/must",
+     "dovere"
+    ],
+    [
+     "to hear",
+     "sentire"
+    ],
+    [
+     "to help",
+     "aiutare"
+    ],
+    [
+     "to hold",
+     "tenere"
+    ],
+    [
+     "to hope",
+     "sperare"
+    ],
+    [
+     "to hurry",
+     "sbrigarsi"
+    ],
+    [
+     "to hurt (oneself)",
+     "farsi male"
+    ],
+    [
+     "to imagine",
+     "immaginare"
+    ],
+    [
+     "to improve",
+     "migliorare"
+    ],
+    [
+     "to include",
+     "includere"
+    ],
+    [
+     "to inform",
+     "informare"
+    ],
+    [
+     "to introduce, to present (a person)",
+     "presentare"
+    ],
+    [
+     "to interest",
+     "interessare"
+    ],
+    [
+     "to invite",
+     "invitare"
+    ],
+    [
+     "to iron",
+     "stirare"
+    ],
+    [
+     "to jump",
+     "saltare"
+    ],
+    [
+     "to justify",
+     "giustificare"
+    ],
+    [
+     "to knock, hit",
+     "bussare (alla porta), colpire"
+    ],
+    [
+     "to know (a fact)",
+     "sapere"
+    ],
+    [
+     "to know (person, place)",
+     "conoscere"
+    ],
+    [
+     "to land",
+     "atterrare"
+    ],
+    [
+     "to last",
+     "durare"
+    ],
+    [
+     "to laugh",
+     "ridere"
+    ],
+    [
+     "to lay/to clear the table",
+     "apparecchiare/sparecchiare (la tavola)"
+    ],
+    [
+     "to learn",
+     "imparare, apprendere"
+    ],
+    [
+     "to leave (an object)",
+     "lasciare"
+    ],
+    [
+     "to leave, to depart",
+     "partire"
+    ],
+    [
+     "to lend",
+     "prestare/dare in prestito"
+    ],
+    [
+     "to light, turn on",
+     "accendere"
+    ],
+    [
+     "to like, to please",
+     "piacere"
+    ],
+    [
+     "to listen",
+     "ascoltare"
+    ],
+    [
+     "to live",
+     "vivere"
+    ],
+    [
+     "to live (inhabit)",
+     "abitare"
+    ],
+    [
+     "to look after/mind (child, dog)",
+     "prendersi cura di, occuparsi"
+    ],
+    [
+     "to look for",
+     "cercare"
+    ],
+    [
+     "to look like, to resemble",
+     "assomigliare"
+    ],
+    [
+     "to lose / to miss (train, bus etc)",
+     "perdere"
+    ],
+    [
+     "to love",
+     "amare"
+    ],
+    [
+     "to make a mistake",
+     "fare un errore, sbagliare"
+    ],
+    [
+     "to manage (business)",
+     "dirigere, gestire"
+    ],
+    [
+     "to mean/to signify",
+     "significare/voler dire"
+    ],
+    [
+     "to meet",
+     "incontrare"
+    ],
+    [
+     "to miss, to be lacking",
+     "mancare"
+    ],
+    [
+     "to need",
+     "aver bisogno di"
+    ],
+    [
+     "to note",
+     "notare, rendersi conto"
+    ],
+    [
+     "to offer",
+     "offrire"
+    ],
+    [
+     "to open",
+     "aprire"
+    ],
+    [
+     "to order",
+     "ordinare"
+    ],
+    [
+     "to organise",
+     "organizzare"
+    ],
+    [
+     "to park",
+     "parcheggiare"
+    ],
+    [
+     "to pass (an exam)",
+     "passare/superare un esame"
+    ],
+    [
+     "to persuade",
+     "persuadere"
+    ],
+    [
+     "to phone",
+     "telefonare"
+    ],
+    [
+     "to play (game, sport)",
+     "giocare"
+    ],
+    [
+     "to play (musical instrument)",
+     "suonare"
+    ],
+    [
+     "to prefer",
+     "preferire"
+    ],
+    [
+     "to prevent",
+     "impedire"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-03",
+   "label": "Section 1: High-frequency language > Common verbs > Part 3 (P–W)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "to produce",
+     "produrre"
+    ],
+    [
+     "to pull / to throw",
+     "tirare"
+    ],
+    [
+     "to push",
+     "spingere"
+    ],
+    [
+     "to put",
+     "mettere"
+    ],
+    [
+     "to put on make up",
+     "truccarsi"
+    ],
+    [
+     "to rain",
+     "piovere"
+    ],
+    [
+     "to read",
+     "leggere"
+    ],
+    [
+     "to realise",
+     "rendersi conto, accorgersi"
+    ],
+    [
+     "to receive",
+     "ricevere"
+    ],
+    [
+     "to recommend",
+     "raccomandare, consigliare"
+    ],
+    [
+     "to refund",
+     "rimborsare"
+    ],
+    [
+     "to regret, be sorry",
+     "dispiacersi"
+    ],
+    [
+     "to remember",
+     "ricordare/ricordarsi"
+    ],
+    [
+     "to rent/to hire",
+     "affittare/noleggiare"
+    ],
+    [
+     "to repair",
+     "riparare"
+    ],
+    [
+     "to repeat",
+     "ripetere"
+    ],
+    [
+     "to replace",
+     "sostituire"
+    ],
+    [
+     "to reserve/to book",
+     "prenotare"
+    ],
+    [
+     "to rest",
+     "riposarsi"
+    ],
+    [
+     "to return, to go back",
+     "tornare/ritornare"
+    ],
+    [
+     "to revise",
+     "ripassare"
+    ],
+    [
+     "to ride a bicycle/a horse",
+     "andare in bicicletta/a cavallo"
+    ],
+    [
+     "to ring",
+     "chiamare (al telefono), suonare"
+    ],
+    [
+     "to run",
+     "correre"
+    ],
+    [
+     "to save",
+     "salvare, conservare"
+    ],
+    [
+     "to save (money)",
+     "risparmiare"
+    ],
+    [
+     "to say, to tell",
+     "dire"
+    ],
+    [
+     "to see",
+     "vedere"
+    ],
+    [
+     "to seem",
+     "sembrare"
+    ],
+    [
+     "to sell",
+     "vendere"
+    ],
+    [
+     "to send",
+     "mandare, inviare"
+    ],
+    [
+     "to serve",
+     "servire"
+    ],
+    [
+     "to show",
+     "mostrare, far vedere"
+    ],
+    [
+     "to sign",
+     "firmare"
+    ],
+    [
+     "to sing",
+     "cantare"
+    ],
+    [
+     "to sit down",
+     "sedersi"
+    ],
+    [
+     "to skate",
+     "pattinare"
+    ],
+    [
+     "to sleep",
+     "dormire"
+    ],
+    [
+     "to smile",
+     "sorridere"
+    ],
+    [
+     "to smoke",
+     "fumare"
+    ],
+    [
+     "to snow",
+     "nevicare"
+    ],
+    [
+     "to speak",
+     "parlare"
+    ],
+    [
+     "to spend (money)",
+     "spendere"
+    ],
+    [
+     "to spend (time)",
+     "passare"
+    ],
+    [
+     "to start/to begin",
+     "cominciare/iniziare"
+    ],
+    [
+     "to stay/to remain",
+     "stare, restare, rimanere"
+    ],
+    [
+     "to steal",
+     "rubare"
+    ],
+    [
+     "to stop",
+     "fermare"
+    ],
+    [
+     "to stop, to quit",
+     "smettere"
+    ],
+    [
+     "to study",
+     "studiare"
+    ],
+    [
+     "to succeed",
+     "riuscire, avere successo"
+    ],
+    [
+     "to sunbathe",
+     "prendere il sole"
+    ],
+    [
+     "to surf the internet",
+     "navigare su internet"
+    ],
+    [
+     "to swim",
+     "nuotare"
+    ],
+    [
+     "to switch off",
+     "spegnere"
+    ],
+    [
+     "to take",
+     "prendere"
+    ],
+    [
+     "to take off (plane)",
+     "decollare"
+    ],
+    [
+     "to take photographs",
+     "fare fotografie"
+    ],
+    [
+     "to tell/recount",
+     "raccontare"
+    ],
+    [
+     "to thank",
+     "ringraziare"
+    ],
+    [
+     "to think, believe",
+     "pensare, credere"
+    ],
+    [
+     "to touch",
+     "toccare"
+    ],
+    [
+     "to travel",
+     "viaggiare"
+    ],
+    [
+     "to try",
+     "cercare, provare"
+    ],
+    [
+     "to try on",
+     "provare"
+    ],
+    [
+     "to turn",
+     "girare"
+    ],
+    [
+     "to understand",
+     "capire"
+    ],
+    [
+     "to use",
+     "usare"
+    ],
+    [
+     "to visit (a person)",
+     "andare a trovare"
+    ],
+    [
+     "to visit (a place)",
+     "visitare"
+    ],
+    [
+     "to wait for",
+     "aspettare"
+    ],
+    [
+     "to wake up",
+     "svegliarsi"
+    ],
+    [
+     "to walk",
+     "camminare"
+    ],
+    [
+     "to want",
+     "volere"
+    ],
+    [
+     "to wash, to wash (oneself)",
+     "lavare, lavarsi"
+    ],
+    [
+     "to wear",
+     "indossare"
+    ],
+    [
+     "to weigh",
+     "pesare"
+    ],
+    [
+     "to win",
+     "vincere"
+    ],
+    [
+     "to wish",
+     "desiderare"
+    ],
+    [
+     "to work",
+     "lavorare"
+    ],
+    [
+     "to work (function)",
+     "funzionare"
+    ],
+    [
+     "to worry",
+     "preoccuparsi"
+    ],
+    [
+     "to write",
+     "scrivere"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-04",
+   "label": "Section 1: High-frequency language > Common adjectives > Part 1 (A–N)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "active",
+     "attivo/a"
+    ],
+    [
+     "alike, similar",
+     "simile"
+    ],
+    [
+     "all",
+     "tutto/a"
+    ],
+    [
+     "angry",
+     "arrabbiato/a"
+    ],
+    [
+     "awful",
+     "orribile"
+    ],
+    [
+     "beautiful",
+     "bello/a"
+    ],
+    [
+     "big / great / large",
+     "grande"
+    ],
+    [
+     "boring",
+     "noioso/a"
+    ],
+    [
+     "brave",
+     "coraggioso/a"
+    ],
+    [
+     "broken",
+     "rotto/a"
+    ],
+    [
+     "clean",
+     "pulito/a"
+    ],
+    [
+     "close (nearby)",
+     "vicino/a"
+    ],
+    [
+     "closed",
+     "chiuso/a"
+    ],
+    [
+     "comfortable",
+     "comodo/a"
+    ],
+    [
+     "delicious",
+     "delizioso/a"
+    ],
+    [
+     "difficult",
+     "difficile"
+    ],
+    [
+     "dirty",
+     "sporco/a"
+    ],
+    [
+     "disgusting",
+     "disgustoso/a, schifoso/a"
+    ],
+    [
+     "easy",
+     "facile"
+    ],
+    [
+     "expensive",
+     "caro/a, costoso/a"
+    ],
+    [
+     "exciting",
+     "eccitante"
+    ],
+    [
+     "fabulous",
+     "favoloso/a"
+    ],
+    [
+     "fair",
+     "giusto/a"
+    ],
+    [
+     "false",
+     "falso/a"
+    ],
+    [
+     "famous",
+     "famoso/a"
+    ],
+    [
+     "fantastic",
+     "fantastico/a"
+    ],
+    [
+     "fashionable",
+     "alla moda/di moda"
+    ],
+    [
+     "fast",
+     "veloce, rapido/a"
+    ],
+    [
+     "fat",
+     "grasso/a"
+    ],
+    [
+     "favourite",
+     "preferito/a"
+    ],
+    [
+     "flexible",
+     "flessibile"
+    ],
+    [
+     "free (at no cost)",
+     "gratuito/a, gratis"
+    ],
+    [
+     "free (unoccupied, available)",
+     "libero/a, disponibile"
+    ],
+    [
+     "friendly",
+     "amichevole"
+    ],
+    [
+     "frightening",
+     "spaventoso/a"
+    ],
+    [
+     "full",
+     "pieno/a"
+    ],
+    [
+     "funny/entertaining/amusing",
+     "divertente"
+    ],
+    [
+     "funny (comical)",
+     "buffo/a, comico/a"
+    ],
+    [
+     "generous",
+     "generoso/a"
+    ],
+    [
+     "good",
+     "buono/a"
+    ],
+    [
+     "good (well-behaved, good at something)",
+     "bravo/a"
+    ],
+    [
+     "grateful",
+     "grato/a"
+    ],
+    [
+     "great (marvellous)",
+     "stupendo/a, fantastico/a"
+    ],
+    [
+     "happy, cheerful",
+     "felice, allegro/a"
+    ],
+    [
+     "hard",
+     "duro/a"
+    ],
+    [
+     "hardworking",
+     "diligente"
+    ],
+    [
+     "healthy",
+     "sano/a"
+    ],
+    [
+     "heavy",
+     "pesante"
+    ],
+    [
+     "high, tall",
+     "alto/a"
+    ],
+    [
+     "honest",
+     "onesto/a"
+    ],
+    [
+     "hot",
+     "caldo/a"
+    ],
+    [
+     "ideal",
+     "ideale"
+    ],
+    [
+     "in a good mood",
+     "di buon umore"
+    ],
+    [
+     "in a hurry",
+     "di fretta"
+    ],
+    [
+     "independent",
+     "indipendente"
+    ],
+    [
+     "intelligent, clever",
+     "intelligente"
+    ],
+    [
+     "kind",
+     "gentile"
+    ],
+    [
+     "last/latest",
+     "ultimo/a"
+    ],
+    [
+     "lazy",
+     "pigro/a"
+    ],
+    [
+     "light",
+     "leggero/a"
+    ],
+    [
+     "long",
+     "lungo/a"
+    ],
+    [
+     "lost",
+     "perduto/a, smarrito/a"
+    ],
+    [
+     "magnificent",
+     "magnifico/a"
+    ],
+    [
+     "marvellous",
+     "meraviglioso/a"
+    ],
+    [
+     "mature / ripe",
+     "maturo/a"
+    ],
+    [
+     "modern",
+     "moderno/a"
+    ],
+    [
+     "narrow",
+     "stretto/a"
+    ],
+    [
+     "naughty",
+     "cattivo/a"
+    ],
+    [
+     "necessary",
+     "necessario/a"
+    ],
+    [
+     "negative",
+     "negativo/a"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-05",
+   "label": "Section 1: High-frequency language > Common adjectives > Part 2 (N–Y)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "new",
+     "nuovo/a"
+    ],
+    [
+     "next",
+     "prossimo/a"
+    ],
+    [
+     "nice, likeable (person)",
+     "simpatico/a"
+    ],
+    [
+     "noisy",
+     "rumoroso/a"
+    ],
+    [
+     "normal",
+     "normale"
+    ],
+    [
+     "numerous",
+     "numeroso/a"
+    ],
+    [
+     "old",
+     "vecchio/a, (grande)"
+    ],
+    [
+     "old (former)",
+     "ex"
+    ],
+    [
+     "old fashioned",
+     "antiquato/a, fuori moda"
+    ],
+    [
+     "open",
+     "aperto/a"
+    ],
+    [
+     "optimistic",
+     "ottimista"
+    ],
+    [
+     "other",
+     "altro/a"
+    ],
+    [
+     "own",
+     "proprio/a"
+    ],
+    [
+     "(im)patient",
+     "(im)paziente"
+    ],
+    [
+     "peaceful",
+     "calmo/a, tranquillo/a"
+    ],
+    [
+     "perfect",
+     "perfetto/a"
+    ],
+    [
+     "pessimistic",
+     "pessimista"
+    ],
+    [
+     "pleased",
+     "contento/a"
+    ],
+    [
+     "pleasant",
+     "piacevole"
+    ],
+    [
+     "(im)polite",
+     "(mal)educato/a"
+    ],
+    [
+     "popular",
+     "popolare"
+    ],
+    [
+     "positive",
+     "positivo/a"
+    ],
+    [
+     "practical",
+     "pratico/a"
+    ],
+    [
+     "pretty",
+     "carino/a"
+    ],
+    [
+     "quiet",
+     "tranquillo/a, silenzioso/a"
+    ],
+    [
+     "ready",
+     "pronto/a"
+    ],
+    [
+     "real",
+     "reale"
+    ],
+    [
+     "recent",
+     "recente"
+    ],
+    [
+     "responsible",
+     "responsabile"
+    ],
+    [
+     "rich",
+     "ricco/a"
+    ],
+    [
+     "ridiculous",
+     "ridicolo/a"
+    ],
+    [
+     "rotten",
+     "marcio/a"
+    ],
+    [
+     "sad",
+     "triste"
+    ],
+    [
+     "safe",
+     "sicuro/a"
+    ],
+    [
+     "same",
+     "stesso/a"
+    ],
+    [
+     "satisfied",
+     "soddisfatto/a"
+    ],
+    [
+     "selfish",
+     "egoista"
+    ],
+    [
+     "sensational",
+     "sensazionale"
+    ],
+    [
+     "serious",
+     "serio/a"
+    ],
+    [
+     "short",
+     "corto/a, basso/a (persona)"
+    ],
+    [
+     "shy",
+     "timido/a"
+    ],
+    [
+     "silent",
+     "silenzioso/a"
+    ],
+    [
+     "silly, stupid",
+     "stupido/a, sciocco/a"
+    ],
+    [
+     "slim",
+     "snello/a"
+    ],
+    [
+     "small",
+     "piccolo/a"
+    ],
+    [
+     "strict",
+     "severo/a"
+    ],
+    [
+     "strong",
+     "forte"
+    ],
+    [
+     "superb",
+     "superbo/a"
+    ],
+    [
+     "surprised",
+     "sorpreso/a"
+    ],
+    [
+     "talkative",
+     "chiacchierone/a"
+    ],
+    [
+     "thin (person)",
+     "magro/a"
+    ],
+    [
+     "tidy",
+     "ordinato/a"
+    ],
+    [
+     "tired",
+     "stanco/a"
+    ],
+    [
+     "tiring",
+     "faticoso/a, stancante"
+    ],
+    [
+     "traditional",
+     "tradizionale"
+    ],
+    [
+     "true",
+     "vero/a"
+    ],
+    [
+     "typical",
+     "tipico/a"
+    ],
+    [
+     "ugly",
+     "brutto/a"
+    ],
+    [
+     "unbelievable",
+     "incredibile"
+    ],
+    [
+     "unfair",
+     "ingiusto/a"
+    ],
+    [
+     "unhappy",
+     "triste, infelice"
+    ],
+    [
+     "unhealthy",
+     "non sano/a, dannoso/a"
+    ],
+    [
+     "unpleasant (person)",
+     "antipatico/a"
+    ],
+    [
+     "useful",
+     "utile"
+    ],
+    [
+     "useless",
+     "inutile"
+    ],
+    [
+     "valid",
+     "valido/a"
+    ],
+    [
+     "valuable",
+     "prezioso/a, di valore"
+    ],
+    [
+     "weak",
+     "debole"
+    ],
+    [
+     "worried",
+     "preoccupato/a"
+    ],
+    [
+     "young",
+     "giovane"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-06",
+   "label": "Section 1: High-frequency language > Common adverbs",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "(for) a long time",
+     "per molto tempo, a lungo"
+    ],
+    [
+     "fortunately",
+     "fortunatamente, per fortuna"
+    ],
+    [
+     "again",
+     "ancora, di nuovo"
+    ],
+    [
+     "almost",
+     "quasi"
+    ],
+    [
+     "already",
+     "già"
+    ],
+    [
+     "also/too",
+     "anche"
+    ],
+    [
+     "always",
+     "sempre"
+    ],
+    [
+     "badly",
+     "male"
+    ],
+    [
+     "below (under)",
+     "sotto"
+    ],
+    [
+     "especially",
+     "specialmente, particolarmente"
+    ],
+    [
+     "everywhere",
+     "dappertutto, ovunque"
+    ],
+    [
+     "fairly, quite",
+     "abbastanza"
+    ],
+    [
+     "generally",
+     "in generale/generalmente"
+    ],
+    [
+     "here",
+     "qui/qua"
+    ],
+    [
+     "immediately",
+     "immediatamente"
+    ],
+    [
+     "never",
+     "(non) mai"
+    ],
+    [
+     "nowhere",
+     "da nessuna parte"
+    ],
+    [
+     "often",
+     "spesso"
+    ],
+    [
+     "over there",
+     "laggiù"
+    ],
+    [
+     "perhaps",
+     "forse"
+    ],
+    [
+     "quickly",
+     "rapidamente"
+    ],
+    [
+     "rarely",
+     "raramente"
+    ],
+    [
+     "rather",
+     "piuttosto"
+    ],
+    [
+     "really",
+     "davvero, veramente"
+    ],
+    [
+     "recently",
+     "recentemente"
+    ],
+    [
+     "sometimes",
+     "qualche volta, a volte"
+    ],
+    [
+     "soon",
+     "presto"
+    ],
+    [
+     "still",
+     "ancora"
+    ],
+    [
+     "straight away",
+     "immediatamente, subito"
+    ],
+    [
+     "th ere",
+     "là, lì"
+    ],
+    [
+     "together",
+     "insieme"
+    ],
+    [
+     "too (adjective)",
+     "troppo"
+    ],
+    [
+     "unfortunately",
+     "purtroppo, sfortunatamente"
+    ],
+    [
+     "up there",
+     "lassù"
+    ],
+    [
+     "up to now",
+     "finora"
+    ],
+    [
+     "usually",
+     "di solito"
+    ],
+    [
+     "very",
+     "molto"
+    ],
+    [
+     "well",
+     "bene"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-07",
+   "label": "Section 1: High-frequency language > Prepositions",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "about, approximately",
+     "su/di/riguardo a, circa"
+    ],
+    [
+     "according to",
+     "secondo"
+    ],
+    [
+     "above",
+     "sopra"
+    ],
+    [
+     "after",
+     "dopo"
+    ],
+    [
+     "against",
+     "contro"
+    ],
+    [
+     "among / between",
+     "tra/fra"
+    ],
+    [
+     "around",
+     "intorno (a)"
+    ],
+    [
+     "at (someone’s house)",
+     "a (casa di qn)"
+    ],
+    [
+     "at the end of",
+     "alla fine di"
+    ],
+    [
+     "at, to",
+     "a, in"
+    ],
+    [
+     "before",
+     "prima"
+    ],
+    [
+     "behind",
+     "dietro (a)"
+    ],
+    [
+     "during",
+     "durante"
+    ],
+    [
+     "except",
+     "tranne, eccetto"
+    ],
+    [
+     "far (from)",
+     "lontano (da)"
+    ],
+    [
+     "for, in order to",
+     "per"
+    ],
+    [
+     "from",
+     "da (di)"
+    ],
+    [
+     "in",
+     "in, a"
+    ],
+    [
+     "in front of",
+     "davanti a"
+    ],
+    [
+     "in the middle (of)",
+     "nel mezzo (di)"
+    ],
+    [
+     "inside",
+     "dentro, all'interno di"
+    ],
+    [
+     "near",
+     "vicino (a)"
+    ],
+    [
+     "next to",
+     "accanto (a), di fianco (a)"
+    ],
+    [
+     "on",
+     "su (sopra a)"
+    ],
+    [
+     "on the corner of",
+     "all'angolo di"
+    ],
+    [
+     "opposite",
+     "di fronte a"
+    ],
+    [
+     "outside/out of",
+     "fuori (da)"
+    ],
+    [
+     "through",
+     "attraverso, per"
+    ],
+    [
+     "towards",
+     "verso"
+    ],
+    [
+     "under",
+     "sotto"
+    ],
+    [
+     "until",
+     "fino a"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-08",
+   "label": "Section 1: High-frequency language > Colours",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "black",
+     "nero/a"
+    ],
+    [
+     "blue",
+     "azzurro/a"
+    ],
+    [
+     "brown",
+     "marrone"
+    ],
+    [
+     "colour",
+     "colore"
+    ],
+    [
+     "chestnut brown",
+     "castano/a"
+    ],
+    [
+     "dark (hair, skin, colour)",
+     "scuro/a"
+    ],
+    [
+     "green",
+     "verde"
+    ],
+    [
+     "grey",
+     "grigio/a"
+    ],
+    [
+     "light",
+     "chiaro/a"
+    ],
+    [
+     "navy-blue",
+     "blu"
+    ],
+    [
+     "pink",
+     "rosa"
+    ],
+    [
+     "orange",
+     "arancione"
+    ],
+    [
+     "red",
+     "rosso/a"
+    ],
+    [
+     "violet",
+     "viola"
+    ],
+    [
+     "white",
+     "bianco/a"
+    ],
+    [
+     "yellow",
+     "giallo/a"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-09",
+   "label": "Section 1: High-frequency language > Numbers",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "1",
+     "uno"
+    ],
+    [
+     "2",
+     "due"
+    ],
+    [
+     "3",
+     "tre"
+    ],
+    [
+     "4",
+     "quattro"
+    ],
+    [
+     "5",
+     "cinque"
+    ],
+    [
+     "6",
+     "sei"
+    ],
+    [
+     "7",
+     "sette"
+    ],
+    [
+     "8",
+     "otto"
+    ],
+    [
+     "9",
+     "nove"
+    ],
+    [
+     "10",
+     "dieci"
+    ],
+    [
+     "11",
+     "undici"
+    ],
+    [
+     "12",
+     "dodici"
+    ],
+    [
+     "13",
+     "tredici"
+    ],
+    [
+     "14",
+     "quattordici"
+    ],
+    [
+     "15",
+     "quindici"
+    ],
+    [
+     "16",
+     "sedici"
+    ],
+    [
+     "17",
+     "diciassette"
+    ],
+    [
+     "18",
+     "diciotto"
+    ],
+    [
+     "19",
+     "diciannove"
+    ],
+    [
+     "20",
+     "venti"
+    ],
+    [
+     "21",
+     "ventuno"
+    ],
+    [
+     "22",
+     "ventidue"
+    ],
+    [
+     "23",
+     "ventitre"
+    ],
+    [
+     "24",
+     "ventiquattro"
+    ],
+    [
+     "25",
+     "venticinque"
+    ],
+    [
+     "26",
+     "ventisei"
+    ],
+    [
+     "27",
+     "ventisette"
+    ],
+    [
+     "28",
+     "ventotto"
+    ],
+    [
+     "29",
+     "ventinove"
+    ],
+    [
+     "30",
+     "trenta"
+    ],
+    [
+     "31",
+     "trentuno"
+    ],
+    [
+     "32 etc.",
+     "trentadue etc."
+    ],
+    [
+     "40",
+     "quaranta"
+    ],
+    [
+     "50",
+     "cinquanta"
+    ],
+    [
+     "60",
+     "sessanta"
+    ],
+    [
+     "70",
+     "settanta"
+    ],
+    [
+     "80",
+     "ottanta"
+    ],
+    [
+     "90",
+     "novanta"
+    ],
+    [
+     "100",
+     "cento"
+    ],
+    [
+     "101",
+     "centouno"
+    ],
+    [
+     "120",
+     "centoventi"
+    ],
+    [
+     "200",
+     "duecento"
+    ],
+    [
+     "1000",
+     "mille"
+    ],
+    [
+     "1100",
+     "millecento"
+    ],
+    [
+     "2000",
+     "duemila"
+    ],
+    [
+     "100",
+     "centomila"
+    ],
+    [
+     "1.000.000",
+     "un milione"
+    ],
+    [
+     "2.000.000",
+     "due milioni"
+    ],
+    [
+     "1.000.000.000",
+     "un miliardo"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-10",
+   "label": "Section 1: High-frequency language > Ordinal numbers",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "first",
+     "primo/a"
+    ],
+    [
+     "second",
+     "secondo/a"
+    ],
+    [
+     "third",
+     "terzo/a"
+    ],
+    [
+     "fourth",
+     "quarto/a"
+    ],
+    [
+     "fifth",
+     "quinto/a"
+    ],
+    [
+     "sixth",
+     "sesto/a"
+    ],
+    [
+     "seventh",
+     "settimo/a"
+    ],
+    [
+     "eighth",
+     "ottavo/a"
+    ],
+    [
+     "ninth",
+     "nono/a"
+    ],
+    [
+     "tenth",
+     "decimo/a"
+    ],
+    [
+     "eleventh",
+     "undicesimo"
+    ],
+    [
+     "twelfth (etc.)",
+     "dodicesimo/a (etc.)"
+    ],
+    [
+     "twenty first",
+     "ventunesimo/a"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-11",
+   "label": "Section 1: High-frequency language > Quantities and measures",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "a bottle (of)",
+     "una bottiglia (di)"
+    ],
+    [
+     "a box (of)",
+     "una scatola (di)"
+    ],
+    [
+     "a dozen",
+     "una dozzina"
+    ],
+    [
+     "a jar (of)",
+     "un vasetto/barattolo (di)"
+    ],
+    [
+     "a kilo (of)",
+     "un chilo (di)"
+    ],
+    [
+     "a litre (of)",
+     "un litro (di)"
+    ],
+    [
+     "a little (of)",
+     "un po' (di)"
+    ],
+    [
+     "a packet (of)",
+     "un pacchetto (di)"
+    ],
+    [
+     "a part (of)",
+     "una parte (di)"
+    ],
+    [
+     "a piece (of)",
+     "un pezzo (di)"
+    ],
+    [
+     "a quarter (of)",
+     "un quarto (di)"
+    ],
+    [
+     "a slice (of)",
+     "una fetta (di)"
+    ],
+    [
+     "a third (of)",
+     "un terzo (di)"
+    ],
+    [
+     "centilitre",
+     "il centilitro"
+    ],
+    [
+     "centimetre",
+     "il centimetro"
+    ],
+    [
+     "enough",
+     "abbastanza"
+    ],
+    [
+     "exactly",
+     "esattamente"
+    ],
+    [
+     "gramme",
+     "il grammo"
+    ],
+    [
+     "half",
+     "metà"
+    ],
+    [
+     "kilogram",
+     "il chilo, il chilogrammo"
+    ],
+    [
+     "kilometre",
+     "il chilometro"
+    ],
+    [
+     "less",
+     "meno"
+    ],
+    [
+     "litre",
+     "il litro"
+    ],
+    [
+     "maximum",
+     "massimo"
+    ],
+    [
+     "metre",
+     "il metro"
+    ],
+    [
+     "minimum",
+     "minimo"
+    ],
+    [
+     "more",
+     "più"
+    ],
+    [
+     "much/many, a lot of",
+     "molto/molta, molti/molte"
+    ],
+    [
+     "nothing",
+     "niente, nulla"
+    ],
+    [
+     "only",
+     "solo/solamente"
+    ],
+    [
+     "quantity",
+     "quantità"
+    ],
+    [
+     "several",
+     "parecchi/parecchie, vari/varie"
+    ],
+    [
+     "some",
+     "alcuni/alcune, qualche"
+    ],
+    [
+     "tin, box (of)",
+     "scatola (di)"
+    ],
+    [
+     "too much, too many",
+     "troppo/troppa, troppi/troppe"
+    ],
+    [
+     "weight",
+     "il peso"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-12",
+   "label": "Section 1: High-frequency language > Some useful connecting words",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "according to",
+     "secondo"
+    ],
+    [
+     "also",
+     "anche"
+    ],
+    [
+     "and",
+     "e"
+    ],
+    [
+     "because",
+     "perché"
+    ],
+    [
+     "because of",
+     "a causa di"
+    ],
+    [
+     "before",
+     "prima"
+    ],
+    [
+     "but",
+     "ma"
+    ],
+    [
+     "even if, though",
+     "anche se"
+    ],
+    [
+     "finally",
+     "alla fine, infine, finalmente"
+    ],
+    [
+     "first of all",
+     "prima di tutto"
+    ],
+    [
+     "however",
+     "comunque, però"
+    ],
+    [
+     "if",
+     "se"
+    ],
+    [
+     "in order to",
+     "per"
+    ],
+    [
+     "nevertheless",
+     "tuttavia"
+    ],
+    [
+     "Or",
+     "oppure/o"
+    ],
+    [
+     "perhaps",
+     "forse"
+    ],
+    [
+     "since",
+     "poiché, siccome, visto che"
+    ],
+    [
+     "so",
+     "così"
+    ],
+    [
+     "then",
+     "dopo, allora"
+    ],
+    [
+     "therefore",
+     "perciò, quindi"
+    ],
+    [
+     "after",
+     "dopo"
+    ],
+    [
+     "afternoon, in the afternoon",
+     "il pomeriggio, nel pomeriggio"
+    ],
+    [
+     "ago",
+     "fa"
+    ],
+    [
+     "already",
+     "già"
+    ],
+    [
+     "always",
+     "sempre"
+    ],
+    [
+     "as soon as",
+     "(non) appena"
+    ],
+    [
+     "at the same time",
+     "nello stesso momento, contemporaneamente"
+    ],
+    [
+     "at the start",
+     "all’inizio"
+    ],
+    [
+     "day",
+     "il giorno, giornata"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-13",
+   "label": "Section 1: High-frequency language > Time expressions",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "during/for",
+     "durante/per"
+    ],
+    [
+     "early / soon",
+     "presto"
+    ],
+    [
+     "evening",
+     "la sera, la serata"
+    ],
+    [
+     "every day",
+     "ogni giorno, tutti i giorni"
+    ],
+    [
+     "fortnight",
+     "due settimane, quindici giorni"
+    ],
+    [
+     "from / since",
+     "da"
+    ],
+    [
+     "from time to time",
+     "ogni tanto"
+    ],
+    [
+     "last (i.e. last year)",
+     "scorso, passato (i.e. l'anno scorso)"
+    ],
+    [
+     "last night (during the night)",
+     "ieri notte"
+    ],
+    [
+     "last night (yesterday evening)",
+     "ieri sera"
+    ],
+    [
+     "later",
+     "tardi"
+    ],
+    [
+     "later",
+     "dopo, più tardi, in seguito"
+    ],
+    [
+     "midday",
+     "il mezzogiorno"
+    ],
+    [
+     "midnight",
+     "mezzanotte"
+    ],
+    [
+     "minute",
+     "il minuto"
+    ],
+    [
+     "morning, in the morning",
+     "mattina/il mattino, la mattina"
+    ],
+    [
+     "next",
+     "prossimo"
+    ],
+    [
+     "night, at night",
+     "la notte, la notte/di notte"
+    ],
+    [
+     "now",
+     "ora, adesso"
+    ],
+    [
+     "on time",
+     "puntuale, in orario"
+    ],
+    [
+     "once",
+     "una volta"
+    ],
+    [
+     "straightaway, immediately",
+     "subito, immediatamente"
+    ],
+    [
+     "the day after tomorrow",
+     "dopodomani"
+    ],
+    [
+     "the day before yesterday",
+     "l’altro ieri"
+    ],
+    [
+     "the next day",
+     "il giorno dopo"
+    ],
+    [
+     "the night before, eve",
+     "la notte prima, la vigilia"
+    ],
+    [
+     "time",
+     "tempo, ora"
+    ],
+    [
+     "today",
+     "oggi"
+    ],
+    [
+     "tomorrow",
+     "domani"
+    ],
+    [
+     "twice",
+     "due volte"
+    ],
+    [
+     "week",
+     "settimana"
+    ],
+    [
+     "Weekend",
+     "fine settimana, weekend"
+    ],
+    [
+     "year",
+     "l'anno"
+    ],
+    [
+     "yesterday",
+     "ieri"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-14",
+   "label": "Section 1: High-frequency language > Times of day",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "a quarter past",
+     "e un quarto"
+    ],
+    [
+     "a quarter to",
+     "meno un quarto"
+    ],
+    [
+     "at one o'clock",
+     "all'una"
+    ],
+    [
+     "at two o'clock, etc.",
+     "alle due etc."
+    ],
+    [
+     "five past, etc.",
+     "e cique, etc."
+    ],
+    [
+     "five to, etc.",
+     "meno cinque, etc."
+    ],
+    [
+     "half past",
+     "e mezzo/e mezza"
+    ],
+    [
+     "hour",
+     "ora"
+    ],
+    [
+     "in the afternoon (pm)",
+     "del pomeriggio"
+    ],
+    [
+     "in the evening (pm)",
+     "di sera"
+    ],
+    [
+     "in the morning (am)",
+     "del mattino"
+    ],
+    [
+     "it's one o'clock",
+     "è l'una"
+    ],
+    [
+     "it's two o'clock, etc.",
+     "sono le due, etc."
+    ],
+    [
+     "midday, noon",
+     "mezzogiorno"
+    ],
+    [
+     "midnight",
+     "mezzanotte"
+    ],
+    [
+     "minute",
+     "il minuto"
+    ],
+    [
+     "second",
+     "il secondo"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-15",
+   "label": "Section 1: High-frequency language > Days of the week",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "Monday",
+     "lunedì"
+    ],
+    [
+     "Tuesday",
+     "martedì"
+    ],
+    [
+     "Wednesday",
+     "mercoledì"
+    ],
+    [
+     "Thursday",
+     "giovedì"
+    ],
+    [
+     "Friday",
+     "venerdì"
+    ],
+    [
+     "Saturday",
+     "sabato"
+    ],
+    [
+     "Sunday",
+     "domenica"
+    ],
+    [
+     "(on) Monday morning",
+     "lunedì mattina"
+    ],
+    [
+     "(on) Monday afternoon",
+     "lunedì pomeriggio"
+    ],
+    [
+     "(on) Monday evening",
+     "lunedì sera"
+    ],
+    [
+     "on Mondays",
+     "al/il lunedì"
+    ],
+    [
+     "every Monday",
+     "ogni lunedì, tutti i lunedì"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-16",
+   "label": "Section 1: High-frequency language > Months and seasons of the year",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "month",
+     "il mese"
+    ],
+    [
+     "January",
+     "gennaio"
+    ],
+    [
+     "February",
+     "febbraio"
+    ],
+    [
+     "March",
+     "marzo"
+    ],
+    [
+     "April",
+     "aprile"
+    ],
+    [
+     "May",
+     "maggio"
+    ],
+    [
+     "June",
+     "giugno"
+    ],
+    [
+     "July",
+     "luglio"
+    ],
+    [
+     "August",
+     "agosto"
+    ],
+    [
+     "September",
+     "settembre"
+    ],
+    [
+     "October",
+     "ottobre"
+    ],
+    [
+     "November",
+     "novembre"
+    ],
+    [
+     "December",
+     "dicembre"
+    ],
+    [
+     "season",
+     "stagione"
+    ],
+    [
+     "(in) autumn",
+     "(in) autunno"
+    ],
+    [
+     "(in) spring",
+     "(in) primavera"
+    ],
+    [
+     "(in) summer",
+     "(in/d') estate"
+    ],
+    [
+     "(in) winter",
+     "(in/il d') inverno"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-17",
+   "label": "Section 1: High-frequency language > Question words",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "at what time?",
+     "a che ora?"
+    ],
+    [
+     "how much, how many?",
+     "quanto?/quanta?, quanti/quante?"
+    ],
+    [
+     "how?",
+     "come?"
+    ],
+    [
+     "what colour?",
+     "che colore?"
+    ],
+    [
+     "what/which?",
+     "che/quale?"
+    ],
+    [
+     "what?",
+     "che cosa?"
+    ],
+    [
+     "when?",
+     "quando?"
+    ],
+    [
+     "where?",
+     "dove?"
+    ],
+    [
+     "which one (s)?",
+     "quale (quali)?"
+    ],
+    [
+     "who?",
+     "chi?"
+    ],
+    [
+     "why?",
+     "perché?"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-18",
+   "label": "Section 1: High-frequency language > Other useful expressions",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "all the better",
+     "tanto meglio"
+    ],
+    [
+     "good luck",
+     "buona fortuna"
+    ],
+    [
+     "here you are/here it is",
+     "ecco"
+    ],
+    [
+     "how do you spell that?",
+     "come si scrive?"
+    ],
+    [
+     "I don’t know",
+     "non (lo) so"
+    ],
+    [
+     "I don’t mind / it doesn’t matter",
+     "non importa"
+    ],
+    [
+     "I don’t understand",
+     "non capisco"
+    ],
+    [
+     "I like it",
+     "mi piace, mi piacciono"
+    ],
+    [
+     "I’m fine",
+     "sto bene"
+    ],
+    [
+     "in my opinion",
+     "secondo me"
+    ],
+    [
+     "it annoys me",
+     "mi dà fastidio, mi irrita"
+    ],
+    [
+     "it depends",
+     "dipende"
+    ],
+    [
+     "it’s all the same to me",
+     "per me è lo stesso"
+    ],
+    [
+     "it’s not worth it",
+     "non ne vale la pena"
+    ],
+    [
+     "of course",
+     "naturalmente"
+    ],
+    [
+     "ok (I agree)",
+     "ok, d'accordo"
+    ],
+    [
+     "once again",
+     "ancora una volta"
+    ],
+    [
+     "personally",
+     "personalmente"
+    ],
+    [
+     "so, so",
+     "così così"
+    ],
+    [
+     "thank you",
+     "grazie"
+    ],
+    [
+     "that’s enough",
+     "basta/basta così"
+    ],
+    [
+     "there is/are",
+     "c’è, ci sono"
+    ],
+    [
+     "what a shame",
+     "(che) peccato"
+    ],
+    [
+     "what does that mean?",
+     "che cosa significa?, che cosa vuol dire?"
+    ],
+    [
+     "with pleasure",
+     "con piacere, volentieri"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-19",
+   "label": "Section 1: High-frequency language > Other high-frequency words",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "as, like",
+     "come"
+    ],
+    [
+     "everybody, all",
+     "ognuno, tutti"
+    ],
+    [
+     "except",
+     "tranne, eccetto"
+    ],
+    [
+     "figure (number)",
+     "la cifra"
+    ],
+    [
+     "for example",
+     "per/ad esempio"
+    ],
+    [
+     "Miss",
+     "la Signorina (Sig.na)"
+    ],
+    [
+     "Mr (also Sir)",
+     "il Signor (Sig.)"
+    ],
+    [
+     "Mrs (also Madam)",
+     "la Signora (Sig.ra)"
+    ],
+    [
+     "no",
+     "no"
+    ],
+    [
+     "not",
+     "non"
+    ],
+    [
+     "number",
+     "il numero"
+    ],
+    [
+     "phone number",
+     "il numero di telefono"
+    ],
+    [
+     "reader",
+     "il lettore, la lettrice"
+    ],
+    [
+     "shape",
+     "la forma"
+    ],
+    [
+     "someone",
+     "qualcuno"
+    ],
+    [
+     "something",
+     "qualcosa"
+    ],
+    [
+     "that/those",
+     "quello/quella/quelli/quelle"
+    ],
+    [
+     "thing",
+     "la cosa"
+    ],
+    [
+     "this/these",
+     "questo/questa/questi/queste"
+    ],
+    [
+     "time (i.e. once)",
+     "la volta"
+    ],
+    [
+     "type/kind/sort",
+     "il tipo, la specie"
+    ],
+    [
+     "way (manner)",
+     "il modo, la maniera"
+    ],
+    [
+     "with",
+     "con"
+    ],
+    [
+     "without",
+     "senza"
+    ],
+    [
+     "yes",
+     "sì"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-20",
+   "label": "Section 1: High-frequency language > Countries",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "Austria",
+     "l'Austria"
+    ],
+    [
+     "Belgium",
+     "il Belgio"
+    ],
+    [
+     "Canada",
+     "il Canada"
+    ],
+    [
+     "China",
+     "la Cina"
+    ],
+    [
+     "Denmark",
+     "la Danimarca"
+    ],
+    [
+     "England",
+     "l'Inghilterra"
+    ],
+    [
+     "France",
+     "la Francia"
+    ],
+    [
+     "Germany",
+     "la Germania"
+    ],
+    [
+     "Great Britain",
+     "la Gran Bretagna"
+    ],
+    [
+     "Greece",
+     "la Grecia"
+    ],
+    [
+     "Holland",
+     "l'Olanda"
+    ],
+    [
+     "India",
+     "l'India"
+    ],
+    [
+     "Ireland",
+     "l'Irlanda"
+    ],
+    [
+     "Italy",
+     "l'Italia"
+    ],
+    [
+     "Netherlands",
+     "i Paesi Bassi"
+    ],
+    [
+     "Russia",
+     "la Russia"
+    ],
+    [
+     "Scotland",
+     "la Scozia"
+    ],
+    [
+     "Spain",
+     "la Spagna"
+    ],
+    [
+     "Switzerland",
+     "la Svizzera"
+    ],
+    [
+     "Turkey",
+     "la Turchia"
+    ],
+    [
+     "United Kingdom",
+     "il Regno Unito"
+    ],
+    [
+     "United States",
+     "gli Stati Uniti"
+    ],
+    [
+     "Wales",
+     "il Galles"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-21",
+   "label": "Section 1: High-frequency language > Continents",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "Africa",
+     "l'Africa"
+    ],
+    [
+     "Asia",
+     "l'Asia"
+    ],
+    [
+     "Australia",
+     "l'Australia"
+    ],
+    [
+     "Europe",
+     "l'Europa"
+    ],
+    [
+     "North America",
+     "l'America del Nord"
+    ],
+    [
+     "South America",
+     "l'America del Sud"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-22",
+   "label": "Section 1: High-frequency language > Nationalities",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "American",
+     "americano/a"
+    ],
+    [
+     "Austrian",
+     "austriaco/a"
+    ],
+    [
+     "Belgian",
+     "belga"
+    ],
+    [
+     "British",
+     "britannico/a"
+    ],
+    [
+     "Canadian",
+     "canadese"
+    ],
+    [
+     "Chinese",
+     "cinese"
+    ],
+    [
+     "Dan i sh",
+     "danese"
+    ],
+    [
+     "Dutch",
+     "olandese"
+    ],
+    [
+     "English",
+     "inglese"
+    ],
+    [
+     "European",
+     "europeo/a"
+    ],
+    [
+     "French",
+     "francese"
+    ],
+    [
+     "German",
+     "tedesco/a"
+    ],
+    [
+     "Greek",
+     "greco/a"
+    ],
+    [
+     "Indian",
+     "indiano/a"
+    ],
+    [
+     "Irish",
+     "irlandese"
+    ],
+    [
+     "Italian",
+     "italiano/a"
+    ],
+    [
+     "Russian",
+     "russo/a"
+    ],
+    [
+     "Scottish",
+     "scozzese"
+    ],
+    [
+     "Spanish",
+     "spagnolo/a"
+    ],
+    [
+     "Swiss",
+     "svizzero/a"
+    ],
+    [
+     "Turkish",
+     "turco/a"
+    ],
+    [
+     "Welsh",
+     "gallese"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-23",
+   "label": "Section 1: High-frequency language > Areas/mountains/seas",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "Adriatic Sea",
+     "il Mar Adriatico"
+    ],
+    [
+     "Ionian Sea",
+     "il Mar Ionio"
+    ],
+    [
+     "Mediterranean Sea",
+     "il Mar Mediterraneo"
+    ],
+    [
+     "province",
+     "la provincia"
+    ],
+    [
+     "region",
+     "la regione"
+    ],
+    [
+     "Sardinia",
+     "la Sardegna"
+    ],
+    [
+     "Sicily",
+     "la Sicilia"
+    ],
+    [
+     "the Alps",
+     "le Alpi"
+    ],
+    [
+     "the Apennines (mountains)",
+     "gli Appennini"
+    ],
+    [
+     "the English Channel",
+     "il canale della Manica"
+    ],
+    [
+     "Tyrrhenian Sea",
+     "il Mar Tirreno"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-24",
+   "label": "Section 1: High-frequency language > Useful acronyms",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "European Union",
+     "UE (Unione Europea)"
+    ],
+    [
+     "high speed train",
+     "TAV (Treno ad alta velocità)"
+    ],
+    [
+     "Italian national railway company",
+     "FS (Ferrovie dello Stato)"
+    ],
+    [
+     "Italian national statistics institute",
+     "ISTAT (Istituto nazionale di statistica)"
+    ],
+    [
+     "Italian public TV and radio channels",
+     "RAI (Radiotelevisione italiana)"
+    ],
+    [
+     "postcode (abbrev.)",
+     "CAP (Codice di avviamento postale)"
+    ],
+    [
+     "United Nations Organization",
+     "ONU (Organizzazione delle Nazioni Unite)"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-25",
+   "label": "Section 1: High-frequency language > Social conventions",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "best wishes",
+     "tanti auguri"
+    ],
+    [
+     "don’t mention it",
+     "prego"
+    ],
+    [
+     "enjoy yourself/yourselves!",
+     "buon divertimento!"
+    ],
+    [
+     "good evening",
+     "buonasera"
+    ],
+    [
+     "goodbye",
+     "arrivederci, arrivederla"
+    ],
+    [
+     "goodnight",
+     "buonanotte"
+    ],
+    [
+     "have a good journey",
+     "buon viaggio"
+    ],
+    [
+     "have a good day/evening",
+     "buona giornata/serata"
+    ],
+    [
+     "hello (on the telephone)",
+     "pronto"
+    ],
+    [
+     "hello, good morning",
+     "ciao, buongiorno"
+    ],
+    [
+     "help!",
+     "aiuto!"
+    ],
+    [
+     "hi",
+     "ciao"
+    ],
+    [
+     "I beg your pardon? Pardon?",
+     "scusa?/scusi?, come?"
+    ],
+    [
+     "It’s a pleasure",
+     "è un piacere"
+    ],
+    [
+     "no thank you",
+     "no, grazie"
+    ],
+    [
+     "of course",
+     "certo, naturalmente"
+    ],
+    [
+     "please",
+     "per favore, per piacere"
+    ],
+    [
+     "see you later",
+     "ci vediamo più tardi"
+    ],
+    [
+     "see you soon",
+     "a presto!"
+    ],
+    [
+     "see you tomorrow",
+     "a domani, ci vediamo domani"
+    ],
+    [
+     "sorry (apology)",
+     "scusa/scusi"
+    ],
+    [
+     "(I’m) sorry",
+     "mi dispiace"
+    ],
+    [
+     "thank you (very much)",
+     "(molte) grazie"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-26",
+   "label": "Section 1: High-frequency language > Language used in dialogues and messages",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "address",
+     "l'indirizzo"
+    ],
+    [
+     "area code",
+     "il prefisso (telefonico)"
+    ],
+    [
+     "call me (informal/formal)",
+     "chiamami/mi chiami"
+    ],
+    [
+     "dear Sir/Madam",
+     "Egregio Signore / Gentile Signora"
+    ],
+    [
+     "dial the number",
+     "fare il numero"
+    ],
+    [
+     "email",
+     "l'email, la posta elettronica"
+    ],
+    [
+     "for the attention of",
+     "alla cortese attenzione di"
+    ],
+    [
+     "further to/following",
+     "a seguito di/con riferimento a"
+    ],
+    [
+     "following",
+     "seguente"
+    ],
+    [
+     "I will put you through",
+     "te lo/la passo, glielo/gliela passo"
+    ],
+    [
+     "I’ll be right back",
+     "torno subito"
+    ],
+    [
+     "I’m listening",
+     "sto ascoltando"
+    ],
+    [
+     "message",
+     "il messaggio"
+    ],
+    [
+     "mobile phone",
+     "il cellulare, il telefonino"
+    ],
+    [
+     "moment",
+     "il momento, l'attimo"
+    ],
+    [
+     "on the line/speaking",
+     "in linea"
+    ],
+    [
+     "please repeat that",
+     "puoi/può ripetere?"
+    ],
+    [
+     "point",
+     "punto"
+    ],
+    [
+     "postcode",
+     "il codice postale (CAP)"
+    ],
+    [
+     "receiver (telephone)",
+     "il ricevitore"
+    ],
+    [
+     "sent by",
+     "inviato da"
+    ],
+    [
+     "stay on the line",
+     "resta/resti in linea"
+    ],
+    [
+     "telephone",
+     "il telefono"
+    ],
+    [
+     "text message",
+     "SMS, il messaggio"
+    ],
+    [
+     "tone",
+     "il tono"
+    ],
+    [
+     "voice mail",
+     "la segreteria telefonica"
+    ],
+    [
+     "wait",
+     "attenda"
+    ],
+    [
+     "wrong number",
+     "il numero sbagliato"
+    ],
+    [
+     "yours sincerely",
+     "i cordiali saluti"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-27",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Daily life, food and drink, eating out > Foundation tier > Part 1 (A–M)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "appetite",
+     "l'appetito"
+    ],
+    [
+     "apple",
+     "la mela"
+    ],
+    [
+     "apricot",
+     "l'albicocca"
+    ],
+    [
+     "banana",
+     "la banana"
+    ],
+    [
+     "bean",
+     "il fagiolo"
+    ],
+    [
+     "beef",
+     "il manzo"
+    ],
+    [
+     "beer",
+     "la birra"
+    ],
+    [
+     "bill",
+     "il conto"
+    ],
+    [
+     "biscuit",
+     "il biscotto"
+    ],
+    [
+     "bottle",
+     "la bottiglia"
+    ],
+    [
+     "bread",
+     "il pane"
+    ],
+    [
+     "breakfast",
+     "la colazione"
+    ],
+    [
+     "brussels sprouts",
+     "i cavolini di Bruxelles"
+    ],
+    [
+     "butter",
+     "il burro"
+    ],
+    [
+     "cabbage",
+     "il cavolo"
+    ],
+    [
+     "café",
+     "il bar"
+    ],
+    [
+     "cake",
+     "la torta"
+    ],
+    [
+     "carrot",
+     "la carota"
+    ],
+    [
+     "cauliflower",
+     "il cavolfiore"
+    ],
+    [
+     "cereals",
+     "i cereali"
+    ],
+    [
+     "champagne",
+     "il champagne"
+    ],
+    [
+     "cheese",
+     "il formaggio"
+    ],
+    [
+     "cherry",
+     "la ciliegia"
+    ],
+    [
+     "chicken",
+     "il pollo"
+    ],
+    [
+     "chips",
+     "le patatine"
+    ],
+    [
+     "chocolate",
+     "il cioccolato"
+    ],
+    [
+     "choice",
+     "la scelta"
+    ],
+    [
+     "chop (e.g. pork/lamb)",
+     "braciola (es. maiale), costoletta (es.agnello)"
+    ],
+    [
+     "cider",
+     "il sidro"
+    ],
+    [
+     "closed (on Mondays)",
+     "chiuso/a (il lunedì)"
+    ],
+    [
+     "cocoa",
+     "il cacao"
+    ],
+    [
+     "coffee",
+     "il caffè"
+    ],
+    [
+     "cold sliced meat (e.g. salami)",
+     "i salumi"
+    ],
+    [
+     "cooked, boiled",
+     "cotto/a, bollito/a"
+    ],
+    [
+     "cream",
+     "la panna"
+    ],
+    [
+     "crisps",
+     "le patatine fritte"
+    ],
+    [
+     "cucumber",
+     "il cetriolo"
+    ],
+    [
+     "cup",
+     "la tazza"
+    ],
+    [
+     "customer",
+     "cliente"
+    ],
+    [
+     "delicious",
+     "delizioso/a"
+    ],
+    [
+     "dessert",
+     "il dessert, il dolce"
+    ],
+    [
+     "dining room",
+     "la sala da pranzo"
+    ],
+    [
+     "dish of the day",
+     "il piatto del giorno"
+    ],
+    [
+     "drink",
+     "la bibita, la bevanda"
+    ],
+    [
+     "egg",
+     "l'uovo, le pl le uova"
+    ],
+    [
+     "enjoy your meal!",
+     "buon appetito!"
+    ],
+    [
+     "euro",
+     "l'euro"
+    ],
+    [
+     "evening meal, dinner",
+     "la cena"
+    ],
+    [
+     "first course",
+     "il primo"
+    ],
+    [
+     "fish",
+     "il pesce"
+    ],
+    [
+     "fixed price menu",
+     "il menù a prezzo fisso"
+    ],
+    [
+     "food",
+     "il cibo, l'alimento"
+    ],
+    [
+     "food and drink",
+     "il cibo, le e bevande, i generi alimentari"
+    ],
+    [
+     "food shopping",
+     "la spesa"
+    ],
+    [
+     "fork",
+     "la forchetta"
+    ],
+    [
+     "fruit",
+     "il frutto"
+    ],
+    [
+     "fruit juice",
+     "il succo di frutta"
+    ],
+    [
+     "fruit pie",
+     "la torta alla frutta"
+    ],
+    [
+     "glass",
+     "il bicchiere"
+    ],
+    [
+     "grapefruit",
+     "il pompelmo"
+    ],
+    [
+     "grapes",
+     "l'uva"
+    ],
+    [
+     "gravy, sauce",
+     "il sugo, la salsa"
+    ],
+    [
+     "green beans",
+     "i fagiolini"
+    ],
+    [
+     "ham",
+     "il prosciutto"
+    ],
+    [
+     "hamburger",
+     "l'hamburger"
+    ],
+    [
+     "hot chocolate",
+     "la cioccolata calda"
+    ],
+    [
+     "ice cream",
+     "il gelato"
+    ],
+    [
+     "ice cream parlour",
+     "la gelateria"
+    ],
+    [
+     "inn (traditional)",
+     "la trattoria"
+    ],
+    [
+     "jam",
+     "la marmellata"
+    ],
+    [
+     "jar",
+     "il vasetto, il barattolo"
+    ],
+    [
+     "juice",
+     "il succo"
+    ],
+    [
+     "kebab",
+     "lo spiedino"
+    ],
+    [
+     "knife",
+     "il coltello"
+    ],
+    [
+     "lamb",
+     "l'agnello"
+    ],
+    [
+     "lemon",
+     "il limone"
+    ],
+    [
+     "lemonade",
+     "la limonata"
+    ],
+    [
+     "lettuce, salad",
+     "la lattuga, l'insalata"
+    ],
+    [
+     "lunch",
+     "il pranzo"
+    ],
+    [
+     "main course",
+     "il piatto principale"
+    ],
+    [
+     "margarine",
+     "la margarina"
+    ],
+    [
+     "meal",
+     "il pasto"
+    ],
+    [
+     "meat",
+     "la carne"
+    ],
+    [
+     "meatball",
+     "la polpetta (di carne)"
+    ],
+    [
+     "melon",
+     "il melone"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-28",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Daily life, food and drink, eating out > Foundation tier > Part 2 (M–Y)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "menu",
+     "il menù"
+    ],
+    [
+     "menu of the day",
+     "il menù del giorno"
+    ],
+    [
+     "milk",
+     "il latte"
+    ],
+    [
+     "mince",
+     "la carne trita"
+    ],
+    [
+     "mineral water",
+     "l'acqua minerale"
+    ],
+    [
+     "mixed",
+     "misto/a"
+    ],
+    [
+     "Money",
+     "i soldi, il denaro"
+    ],
+    [
+     "mushroom",
+     "il fungo"
+    ],
+    [
+     "mustard",
+     "la senape"
+    ],
+    [
+     "napkin",
+     "il tovagliolo"
+    ],
+    [
+     "oil",
+     "l'olio"
+    ],
+    [
+     "omelette",
+     "l'omelette, la frittata"
+    ],
+    [
+     "onion",
+     "la cipolla"
+    ],
+    [
+     "orange",
+     "l'arancia"
+    ],
+    [
+     "packet",
+     "il pacchetto"
+    ],
+    [
+     "pasta",
+     "la pasta"
+    ],
+    [
+     "pastries",
+     "le paste, i pasticcini"
+    ],
+    [
+     "peach",
+     "la pesca"
+    ],
+    [
+     "pear",
+     "la pera"
+    ],
+    [
+     "peas",
+     "i piselli"
+    ],
+    [
+     "pepper",
+     "il pepe"
+    ],
+    [
+     "pepper (vegetable)",
+     "il peperone"
+    ],
+    [
+     "pineapple",
+     "l'ananas"
+    ],
+    [
+     "pizza",
+     "la pizza"
+    ],
+    [
+     "pizzeria, pizza restaurant",
+     "la pizzeria"
+    ],
+    [
+     "place setting, cover charge",
+     "il coperto"
+    ],
+    [
+     "plate",
+     "il piatto"
+    ],
+    [
+     "plum",
+     "la prugna, la susina"
+    ],
+    [
+     "pork",
+     "il maiale"
+    ],
+    [
+     "portion",
+     "la porzione"
+    ],
+    [
+     "pot of coffee, tea",
+     "la caffettiera, la teiera"
+    ],
+    [
+     "potato",
+     "la patata"
+    ],
+    [
+     "prepared food/ready meal",
+     "il piatto pronto, il cibo pronto"
+    ],
+    [
+     "raspberry",
+     "il lampone"
+    ],
+    [
+     "restaurant",
+     "il ristorante"
+    ],
+    [
+     "rice",
+     "il riso"
+    ],
+    [
+     "roast",
+     "l'arrosto"
+    ],
+    [
+     "roll (bread)",
+     "il panino"
+    ],
+    [
+     "salad dressing",
+     "il condimento per insalata"
+    ],
+    [
+     "salt",
+     "il sale"
+    ],
+    [
+     "salty/savoury",
+     "salato/a"
+    ],
+    [
+     "sandwich",
+     "il tramezzino, il sandwich"
+    ],
+    [
+     "sausage",
+     "la salsiccia"
+    ],
+    [
+     "self-service",
+     "il self-service"
+    ],
+    [
+     "service",
+     "il servizio"
+    ],
+    [
+     "slice",
+     "la fetta"
+    ],
+    [
+     "snack",
+     "lo spuntino"
+    ],
+    [
+     "snack bar",
+     "la tavola calda, lo snack-bar"
+    ],
+    [
+     "soup",
+     "la minestra, la zuppa"
+    ],
+    [
+     "speciality",
+     "la specialità"
+    ],
+    [
+     "spoon",
+     "il cucchiaio"
+    ],
+    [
+     "starter",
+     "l'antipasto"
+    ],
+    [
+     "steak",
+     "la bistecca"
+    ],
+    [
+     "strawberry",
+     "la fragola"
+    ],
+    [
+     "sugar",
+     "lo zucchero"
+    ],
+    [
+     "sweet",
+     "la caramella, il dolce"
+    ],
+    [
+     "sweet (tasting)",
+     "dolce"
+    ],
+    [
+     "Table",
+     "il tavolo, la tavola"
+    ],
+    [
+     "table cloth",
+     "la tovaglia"
+    ],
+    [
+     "tart",
+     "la torta, la crostata"
+    ],
+    [
+     "tasty",
+     "buono/a, saporito/a"
+    ],
+    [
+     "tea",
+     "il tè"
+    ],
+    [
+     "tea room",
+     "la sala da tè"
+    ],
+    [
+     "tea spoon",
+     "il cucchiaino"
+    ],
+    [
+     "tea time snack",
+     "la merenda"
+    ],
+    [
+     "tip (money)",
+     "la mancia"
+    ],
+    [
+     "to ask",
+     "chiedere, domandare"
+    ],
+    [
+     "to drink",
+     "bere"
+    ],
+    [
+     "to eat",
+     "mangiare"
+    ],
+    [
+     "to order",
+     "ordinare"
+    ],
+    [
+     "to pay",
+     "pagare"
+    ],
+    [
+     "to serve",
+     "servire"
+    ],
+    [
+     "to taste",
+     "assaggiare"
+    ],
+    [
+     "to wait at table, to serve",
+     "servire (ai tavoli)"
+    ],
+    [
+     "tomato",
+     "il pomodoro"
+    ],
+    [
+     "tuna",
+     "il tonno"
+    ],
+    [
+     "vanilla",
+     "la vaniglia"
+    ],
+    [
+     "vegetable",
+     "la verdura"
+    ],
+    [
+     "vegetarian",
+     "vegetariano/a"
+    ],
+    [
+     "vinegar",
+     "l'aceto"
+    ],
+    [
+     "waiter/waitress",
+     "il cameriere, la cameriera"
+    ],
+    [
+     "water",
+     "l'acqua"
+    ],
+    [
+     "wine",
+     "il vino"
+    ],
+    [
+     "yoghurt",
+     "lo yogurt"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-29",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Daily life, food and drink, eating out > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "artichoke",
+     "il carciofo"
+    ],
+    [
+     "appetizing",
+     "appetitoso/a"
+    ],
+    [
+     "beer (from the pump)",
+     "la birra (alla spina)"
+    ],
+    [
+     "bitter",
+     "amaro/a"
+    ],
+    [
+     "boiled egg, hard-boiled egg",
+     "l'uovo alla coque, l'uovo sodo"
+    ],
+    [
+     "cucumber",
+     "il cetriolo"
+    ],
+    [
+     "drink before meal",
+     "l'aperitivo"
+    ],
+    [
+     "duck",
+     "l'anitra"
+    ],
+    [
+     "fried egg",
+     "l'uovo fritto"
+    ],
+    [
+     "fruit/herbal tea",
+     "la tisana"
+    ],
+    [
+     "full fat milk",
+     "il latte intero"
+    ],
+    [
+     "garlic",
+     "l'aglio"
+    ],
+    [
+     "goat’s cheese",
+     "il formaggio di capra"
+    ],
+    [
+     "goose",
+     "l'oca"
+    ],
+    [
+     "homemade",
+     "fatto/a in casa, artigianale"
+    ],
+    [
+     "honey",
+     "il miele"
+    ],
+    [
+     "leeks",
+     "i porri"
+    ],
+    [
+     "lettuce",
+     "la lattuga"
+    ],
+    [
+     "loaf",
+     "la pagnotta, il pancarrè"
+    ],
+    [
+     "medium (steak)",
+     "la cottura media (bistecca)"
+    ],
+    [
+     "organic food",
+     "il cibo biologico"
+    ],
+    [
+     "pistachio",
+     "il pistacchio"
+    ],
+    [
+     "rare (steak)",
+     "al sangue (bistecca)"
+    ],
+    [
+     "raw",
+     "crudo/a"
+    ],
+    [
+     "salmon",
+     "il salmone"
+    ],
+    [
+     "saucer",
+     "il piattino"
+    ],
+    [
+     "scrambled egg",
+     "l'uovo strapazzato"
+    ],
+    [
+     "sea food",
+     "i frutti di mare"
+    ],
+    [
+     "(semi-)skimmed milk",
+     "il latte (parzialmente) scremato"
+    ],
+    [
+     "smoked",
+     "affumicato/a"
+    ],
+    [
+     "spicy",
+     "piccante"
+    ],
+    [
+     "spinach",
+     "gli spinaci"
+    ],
+    [
+     "steamed (boiled)",
+     "al vapore (bollito/a)"
+    ],
+    [
+     "tasty",
+     "gustoso/a, saporito/a"
+    ],
+    [
+     "tray",
+     "il vassoio"
+    ],
+    [
+     "trout",
+     "la trota"
+    ],
+    [
+     "turkey",
+     "il tacchino"
+    ],
+    [
+     "veal",
+     "il vitello"
+    ],
+    [
+     "well-cooked",
+     "ben cotto/a"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-30",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Dress and style > Foundation tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "belt",
+     "la cintura"
+    ],
+    [
+     "big",
+     "grande"
+    ],
+    [
+     "boots",
+     "gli stivali"
+    ],
+    [
+     "boxer shorts",
+     "i boxer"
+    ],
+    [
+     "bra",
+     "il reggiseno"
+    ],
+    [
+     "bracelet",
+     "il braccialetto"
+    ],
+    [
+     "cap",
+     "il berretto"
+    ],
+    [
+     "changing room, fitting room",
+     "il camerino"
+    ],
+    [
+     "clothes",
+     "i vestiti/gli abiti, l'abbigliamento"
+    ],
+    [
+     "clothes shop",
+     "il negozio di abbigliamento"
+    ],
+    [
+     "coat/overcoat",
+     "il cappotto"
+    ],
+    [
+     "cotton (made of cotton)",
+     "(di/l'in) cotone"
+    ],
+    [
+     "dress",
+     "il vestito, l'abito"
+    ],
+    [
+     "earring",
+     "l'orecchino"
+    ],
+    [
+     "fashion",
+     "la moda"
+    ],
+    [
+     "fashionable",
+     "alla moda, di moda"
+    ],
+    [
+     "glove",
+     "il guanto"
+    ],
+    [
+     "handbag",
+     "la borsa"
+    ],
+    [
+     "hat",
+     "il cappello"
+    ],
+    [
+     "it fits/suits you",
+     "ti sta bene"
+    ],
+    [
+     "jacket",
+     "la giacca"
+    ],
+    [
+     "jeans",
+     "i jeans"
+    ],
+    [
+     "jeweller’s (shop), jewellery (craft)",
+     "la gioielleria"
+    ],
+    [
+     "jewels",
+     "i gioielli"
+    ],
+    [
+     "leather/made of leather",
+     "(di/in) pelle"
+    ],
+    [
+     "leggings",
+     "i leggings, i fuseaux"
+    ],
+    [
+     "linen (made of linen)",
+     "(di/l'in) lino"
+    ],
+    [
+     "lipstick",
+     "il rossetto"
+    ],
+    [
+     "loose (i.e. too big)",
+     "largo/a"
+    ],
+    [
+     "make, brand",
+     "la marca"
+    ],
+    [
+     "makeup",
+     "il trucco"
+    ],
+    [
+     "medium (size)",
+     "medio/a (misura)"
+    ],
+    [
+     "necklace",
+     "la collana"
+    ],
+    [
+     "nightdress",
+     "la camicia da notte"
+    ],
+    [
+     "old fashioned",
+     "antiquato/a, fuori moda"
+    ],
+    [
+     "old fashioned (vintage, retro style)",
+     "vecchio stile (vintage, rétro)"
+    ],
+    [
+     "pants, briefs",
+     "le mutande"
+    ],
+    [
+     "perfume",
+     "il profumo"
+    ],
+    [
+     "poloshirt",
+     "la polo"
+    ],
+    [
+     "pyjamas",
+     "il pigiama"
+    ],
+    [
+     "ring",
+     "l'anello"
+    ],
+    [
+     "scarf",
+     "la sciarpa"
+    ],
+    [
+     "shirt",
+     "la camicia"
+    ],
+    [
+     "shoe",
+     "la scarpa"
+    ],
+    [
+     "shoe shop",
+     "il negozio di scarpe, il negozio di calzature"
+    ],
+    [
+     "shorts",
+     "gli shorts, i pantaloncini, i pantaloni corti"
+    ],
+    [
+     "size (general), shoe size",
+     "la misura/la taglia, il numero (di scarpe)"
+    ],
+    [
+     "skirt",
+     "la gonna"
+    ],
+    [
+     "slipper",
+     "la pantofola, la ciabatta"
+    ],
+    [
+     "small",
+     "piccolo/a"
+    ],
+    [
+     "smart",
+     "elegante"
+    ],
+    [
+     "sock",
+     "la calza"
+    ],
+    [
+     "sports kit",
+     "il kit sportivo"
+    ],
+    [
+     "sports shirt",
+     "la maglia"
+    ],
+    [
+     "spotted",
+     "a pois"
+    ],
+    [
+     "striped",
+     "a righe"
+    ],
+    [
+     "style",
+     "lo stile"
+    ],
+    [
+     "suit",
+     "l'abito, il completo, il tailleur"
+    ],
+    [
+     "sweater, jumper",
+     "il maglione, il golf"
+    ],
+    [
+     "sweatshirt",
+     "la felpa"
+    ],
+    [
+     "swimming costume/trunks",
+     "il costume da bagno"
+    ],
+    [
+     "tattoo",
+     "il tatuaggio"
+    ],
+    [
+     "tee shirt",
+     "la maglietta, la T-shirt"
+    ],
+    [
+     "tie",
+     "la cravatta"
+    ],
+    [
+     "tights",
+     "i collant"
+    ],
+    [
+     "tracksuit",
+     "la tuta da ginnastica"
+    ],
+    [
+     "trainers",
+     "le scarpe da ginnastica"
+    ],
+    [
+     "trousers",
+     "i pantaloni"
+    ],
+    [
+     "umbrella",
+     "l'ombrello"
+    ],
+    [
+     "watch",
+     "l'orologio"
+    ],
+    [
+     "wool (woollen)",
+     "(di) lana"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-31",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Dress and style > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "cardigan",
+     "il cardigan"
+    ],
+    [
+     "dressing gown",
+     "la vestaglia"
+    ],
+    [
+     "dyed",
+     "tinto/a"
+    ],
+    [
+     "model",
+     "il modello"
+    ],
+    [
+     "silk (made of silk)",
+     "(di/in) seta"
+    ],
+    [
+     "straw hat",
+     "il cappello di paglia"
+    ],
+    [
+     "tight",
+     "stretto/a"
+    ],
+    [
+     "to have one’s hair cut",
+     "tagliarsi i capelli"
+    ],
+    [
+     "to have one’s hair done",
+     "andare dal parrucchiere"
+    ],
+    [
+     "to put on makeup",
+     "truccarsi"
+    ],
+    [
+     "velvet (made of velvet)",
+     "(di/l'in) velluto"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-32",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Relationships and personal characteristics > Foundation tier > Part 1 (A–M)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "Adolescent",
+     "adolescente"
+    ],
+    [
+     "adult, grown-up",
+     "l'adulto"
+    ],
+    [
+     "adventurous",
+     "avventuroso/a"
+    ],
+    [
+     "age",
+     "l'età"
+    ],
+    [
+     "alone",
+     "(da) solo/a"
+    ],
+    [
+     "armchair",
+     "la poltrona"
+    ],
+    [
+     "at home, at my/our house",
+     "a casa, a casa mia/nostra"
+    ],
+    [
+     "aunt",
+     "la zia"
+    ],
+    [
+     "baby",
+     "neonato/a, il bebè, bambino/a piccolo/a"
+    ],
+    [
+     "bald",
+     "calvo, pelato"
+    ],
+    [
+     "bathroom",
+     "il bagno"
+    ],
+    [
+     "beard, bearded",
+     "(con la) barba"
+    ],
+    [
+     "beautiful",
+     "bello/a"
+    ],
+    [
+     "bedroom",
+     "la camera da letto"
+    ],
+    [
+     "(date of) birth",
+     "(data di) nascita"
+    ],
+    [
+     "birthday",
+     "il compleanno"
+    ],
+    [
+     "birthplace",
+     "il luogo di nascita"
+    ],
+    [
+     "block (of flats)",
+     "il palazzo, l'edificio"
+    ],
+    [
+     "born",
+     "nato/a"
+    ],
+    [
+     "bossy",
+     "prepotente"
+    ],
+    [
+     "body piercing",
+     "il body piercing"
+    ],
+    [
+     "boy",
+     "il ragazzo"
+    ],
+    [
+     "boyfriend",
+     "il ragazzo, il fidanzato"
+    ],
+    [
+     "brother",
+     "il fratello"
+    ],
+    [
+     "brother-in-law, sister-in-l aw",
+     "il cognato, la cognata"
+    ],
+    [
+     "brothers and sisters, siblings",
+     "fratelli e sorelle, i fratelli"
+    ],
+    [
+     "cat",
+     "il gatto"
+    ],
+    [
+     "celebrity",
+     "la persona famosa, la celebrità"
+    ],
+    [
+     "chair",
+     "la sedia"
+    ],
+    [
+     "character, personality",
+     "il carattere, la personalità"
+    ],
+    [
+     "charming",
+     "affascinante"
+    ],
+    [
+     "chatty",
+     "chiacchierone/a"
+    ],
+    [
+     "child",
+     "bambino/a"
+    ],
+    [
+     "clothes",
+     "i vestiti, gli abiti"
+    ],
+    [
+     "comfortable (house, furniture)",
+     "confortevole, comodo/a"
+    ],
+    [
+     "cousin",
+     "il cugino, la cugina"
+    ],
+    [
+     "curly",
+     "riccio/a"
+    ],
+    [
+     "dad",
+     "il papà, il babbo"
+    ],
+    [
+     "daily/everyday life",
+     "la vita quotidiana"
+    ],
+    [
+     "daughter",
+     "la figlia"
+    ],
+    [
+     "dead",
+     "morto/a"
+    ],
+    [
+     "dining room",
+     "la sala da pranzo"
+    ],
+    [
+     "divorced",
+     "divorziato/a"
+    ],
+    [
+     "dog",
+     "il cane"
+    ],
+    [
+     "engaged",
+     "fidanzato/a"
+    ],
+    [
+     "eyes",
+     "gli occhi"
+    ],
+    [
+     "face",
+     "la faccia, il viso"
+    ],
+    [
+     "family",
+     "la famiglia"
+    ],
+    [
+     "famous",
+     "famoso/a"
+    ],
+    [
+     "father",
+     "il padre"
+    ],
+    [
+     "feeling",
+     "la sensazione, il sentimento"
+    ],
+    [
+     "first name",
+     "il nome (di battesimo)"
+    ],
+    [
+     "flat, apartment",
+     "l'appartamento"
+    ],
+    [
+     "foolish, silly",
+     "stupido/a"
+    ],
+    [
+     "friend",
+     "l'amico, l'amica"
+    ],
+    [
+     "friendly",
+     "amichevole"
+    ],
+    [
+     "friendship",
+     "l'amicizia"
+    ],
+    [
+     "furniture",
+     "i mobili"
+    ],
+    [
+     "garden",
+     "il giardino"
+    ],
+    [
+     "garage",
+     "il garage"
+    ],
+    [
+     "girl",
+     "la ragazza"
+    ],
+    [
+     "girlfriend",
+     "la ragazza, la fidanzata"
+    ],
+    [
+     "glasses",
+     "gli occhiali"
+    ],
+    [
+     "goldfish",
+     "il pesce rosso"
+    ],
+    [
+     "grandad, grandfather",
+     "il nonno"
+    ],
+    [
+     "grandchild",
+     "nipote"
+    ],
+    [
+     "grandma, granny, grandmother",
+     "la nonna"
+    ],
+    [
+     "grandparents",
+     "i nonni"
+    ],
+    [
+     "guinea pig",
+     "la cavia, il porcellino d’India"
+    ],
+    [
+     "guy, dude, bloke",
+     "il ragazzo, il tipo, il tizio"
+    ],
+    [
+     "hair",
+     "i capelli"
+    ],
+    [
+     "half-brother/step-brother, half-sister/step-sister",
+     "il fratellastro, la sorellastra"
+    ],
+    [
+     "hamster",
+     "il criceto"
+    ],
+    [
+     "home / house",
+     "la casa"
+    ],
+    [
+     "honest",
+     "onesto/a"
+    ],
+    [
+     "husband",
+     "il marito"
+    ],
+    [
+     "ideal",
+     "ideale"
+    ],
+    [
+     "identity",
+     "l'identità"
+    ],
+    [
+     "in love",
+     "innamorato/a"
+    ],
+    [
+     "intelligent",
+     "intelligente"
+    ],
+    [
+     "invitation",
+     "l'invito"
+    ],
+    [
+     "kind",
+     "gentile"
+    ],
+    [
+     "kitchen",
+     "la cucina"
+    ],
+    [
+     "kiss",
+     "il bacio"
+    ],
+    [
+     "lazy",
+     "pigro/a"
+    ],
+    [
+     "life",
+     "la vita"
+    ],
+    [
+     "lively",
+     "vivace"
+    ],
+    [
+     "living room, front room, lounge",
+     "il soggiorno, il salotto, la sala"
+    ],
+    [
+     "loft",
+     "la soffitta, il solaio"
+    ],
+    [
+     "man",
+     "l'uomo"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-33",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Relationships and personal characteristics > Foundation tier > Part 2 (M–Y)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "married",
+     "sposato/a"
+    ],
+    [
+     "mean, nasty",
+     "cattivo/a, odioso/a"
+    ],
+    [
+     "member of the family",
+     "il membro della famiglia, il familiare"
+    ],
+    [
+     "mood",
+     "l'umore"
+    ],
+    [
+     "mother",
+     "la madre"
+    ],
+    [
+     "moustache",
+     "i baffi"
+    ],
+    [
+     "mouth",
+     "la bocca"
+    ],
+    [
+     "multicultural",
+     "multiculturale"
+    ],
+    [
+     "mum",
+     "la mamma"
+    ],
+    [
+     "naughty",
+     "cattivo/a"
+    ],
+    [
+     "neighbour",
+     "vicino/a (di casa)"
+    ],
+    [
+     "nephew",
+     "il nipote"
+    ],
+    [
+     "nice, likeable",
+     "simpatico/a"
+    ],
+    [
+     "nickname",
+     "il soprannome"
+    ],
+    [
+     "niece",
+     "la nipote"
+    ],
+    [
+     "normal",
+     "normale"
+    ],
+    [
+     "old",
+     "vecchio/a, anziano/a"
+    ],
+    [
+     "old fashioned",
+     "antiquato/a"
+    ],
+    [
+     "older",
+     "più vecchio/a, più grande"
+    ],
+    [
+     "oldest (brother/sister)",
+     "il/la maggiore (fratello/sorella)"
+    ],
+    [
+     "only child",
+     "il figlio unico, la figlia unica"
+    ],
+    [
+     "opinion",
+     "l'opinione"
+    ],
+    [
+     "optimistic",
+     "ottimista"
+    ],
+    [
+     "parents",
+     "i genitori"
+    ],
+    [
+     "party",
+     "festa"
+    ],
+    [
+     "penfriend",
+     "amico/a di penna, corrispondente"
+    ],
+    [
+     "people",
+     "la gente"
+    ],
+    [
+     "person",
+     "la persona"
+    ],
+    [
+     "pessimistic",
+     "pessimista"
+    ],
+    [
+     "pet",
+     "l'animale domestico"
+    ],
+    [
+     "picture",
+     "il quadro"
+    ],
+    [
+     "place of residence",
+     "il luogo di residenza"
+    ],
+    [
+     "Postcode",
+     "il codice postale"
+    ],
+    [
+     "present, gift",
+     "il regalo"
+    ],
+    [
+     "Pretty",
+     "carino/a"
+    ],
+    [
+     "Rabbit",
+     "il coniglio"
+    ],
+    [
+     "Reasonable",
+     "ragionevole"
+    ],
+    [
+     "Relationship",
+     "il rapporto, la relazione"
+    ],
+    [
+     "Religion",
+     "la religione"
+    ],
+    [
+     "Selfish",
+     "egoist a"
+    ],
+    [
+     "semi-detached house",
+     "casa/la villetta bifamiliare"
+    ],
+    [
+     "sense of humour",
+     "il senso dell’umorismo"
+    ],
+    [
+     "separated",
+     "separato/a"
+    ],
+    [
+     "serious",
+     "serio/a"
+    ],
+    [
+     "short (height)",
+     "basso/a"
+    ],
+    [
+     "shy",
+     "timido/a"
+    ],
+    [
+     "single",
+     "single, nubile (donna non sposata), celibe (uomo non sposato)"
+    ],
+    [
+     "sister",
+     "la sorella"
+    ],
+    [
+     "sofa, settee",
+     "il divano, il sofà"
+    ],
+    [
+     "son",
+     "il figlio"
+    ],
+    [
+     "son-in-law, daughter-in-l aw",
+     "il genero, la nuora"
+    ],
+    [
+     "stepfather, stepmother",
+     "il patrigno, la matrigna"
+    ],
+    [
+     "straight (hair)",
+     "lisci"
+    ],
+    [
+     "study (room)",
+     "lo studio"
+    ],
+    [
+     "surname",
+     "il cognome"
+    ],
+    [
+     "survey",
+     "il sondaggio, l'inchiesta"
+    ],
+    [
+     "tall",
+     "alto/a"
+    ],
+    [
+     "telephone number",
+     "il numero di telefono"
+    ],
+    [
+     "terraced house",
+     "casa/la villetta a schiera"
+    ],
+    [
+     "thin, slim",
+     "magro/a, snello/a"
+    ],
+    [
+     "tidy, neat",
+     "ordinato/a"
+    ],
+    [
+     "to annoy",
+     "infastidire, disturbare"
+    ],
+    [
+     "to argue, to quarrel",
+     "litigare"
+    ],
+    [
+     "to babysit",
+     "fare da babysitter"
+    ],
+    [
+     "to be called",
+     "chiamarsi"
+    ],
+    [
+     "to be in a good / bad mood",
+     "essere di buon umore / di cattivo umore"
+    ],
+    [
+     "to care for, to look after",
+     "curare, occuparsi di"
+    ],
+    [
+     "to celebrate",
+     "festeggiare"
+    ],
+    [
+     "to chat, chatter",
+     "chiacchierare"
+    ],
+    [
+     "to chat (online)",
+     "chattare"
+    ],
+    [
+     "to get divorced",
+     "divorziare"
+    ],
+    [
+     "to get on (well) with",
+     "andare d'accordo con"
+    ],
+    [
+     "to look (e.g. angry/happy etc)",
+     "sembrare (arrabbiato/felice etc.)"
+    ],
+    [
+     "to respect",
+     "rispettare"
+    ],
+    [
+     "to separate, to split up",
+     "separarsi, dividersi"
+    ],
+    [
+     "tortoise",
+     "la tartaruga"
+    ],
+    [
+     "tropical fish",
+     "il pesce tropicale"
+    ],
+    [
+     "twins",
+     "gemelli/gemelle"
+    ],
+    [
+     "ugly",
+     "brutto/a"
+    ],
+    [
+     "uncle",
+     "lo zio"
+    ],
+    [
+     "unemployed",
+     "disoccupato/a"
+    ],
+    [
+     "unbearable",
+     "insopportabile"
+    ],
+    [
+     "untidy",
+     "disordinato/a"
+    ],
+    [
+     "visit",
+     "la visita"
+    ],
+    [
+     "well behaved",
+     "educato/a"
+    ],
+    [
+     "wife, woman",
+     "la moglie"
+    ],
+    [
+     "woman",
+     "la donna"
+    ],
+    [
+     "young/younger",
+     "giovane/più giovane"
+    ],
+    [
+     "youth (i.e the time of life)",
+     "la giovinezza"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-34",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Relationships and personal characteristics > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "acquaintance",
+     "conoscente"
+    ],
+    [
+     "adopted",
+     "adottato/a"
+    ],
+    [
+     "adventurous",
+     "avventuroso/a"
+    ],
+    [
+     "Annoying",
+     "fastidioso/a, irritante"
+    ],
+    [
+     "argument",
+     "il litigio"
+    ],
+    [
+     "Career",
+     "la carriera"
+    ],
+    [
+     "character trait",
+     "il tratto caratteriale, la caratteristica"
+    ],
+    [
+     "cheeky",
+     "sfacciato/a"
+    ],
+    [
+     "comfortable (at ease)",
+     "a proprio agio"
+    ],
+    [
+     "conceited",
+     "presuntuoso/a, pieno/a di sé"
+    ],
+    [
+     "depressed",
+     "depresso/a"
+    ],
+    [
+     "discrimination",
+     "la discriminazione"
+    ],
+    [
+     "faith (religious)",
+     "la fede"
+    ],
+    [
+     "fiancé(e)",
+     "il fidanzato, la fidanzata"
+    ],
+    [
+     "furnished",
+     "ammobiliato/a, arredato/a"
+    ],
+    [
+     "gang",
+     "la banda, il gruppo (di amici)"
+    ],
+    [
+     "gender, sex",
+     "il sesso"
+    ],
+    [
+     "generous",
+     "generoso/a"
+    ],
+    [
+     "hall (in house), lobby",
+     "l'entrata, l'ingresso"
+    ],
+    [
+     "identical twins",
+     "i gemelli identici"
+    ],
+    [
+     "independent",
+     "indipendente"
+    ],
+    [
+     "jealous",
+     "geloso/a"
+    ],
+    [
+     "loyal, faithful",
+     "leale, fedele"
+    ],
+    [
+     "mad, crazy",
+     "matto/a, pazzo/a"
+    ],
+    [
+     "meeting",
+     "la riunione, l'incontro"
+    ],
+    [
+     "old age/third age",
+     "vecchiaia/la terza età"
+    ],
+    [
+     "old people’s home",
+     "la casa di riposo"
+    ],
+    [
+     "pensioner, senior citizen",
+     "pensionato/a"
+    ],
+    [
+     "pretentious",
+     "pretenzioso/a"
+    ],
+    [
+     "priest",
+     "il prete, il sacerdote"
+    ],
+    [
+     "racist",
+     "razzista"
+    ],
+    [
+     "relationship",
+     "il rapporto, la relazione"
+    ],
+    [
+     "relative, relation",
+     "parente"
+    ],
+    [
+     "reliable",
+     "affidabile"
+    ],
+    [
+     "self-confident",
+     "sicuro/a di sé"
+    ],
+    [
+     "sensitive",
+     "sensibile"
+    ],
+    [
+     "sexist",
+     "sessista"
+    ],
+    [
+     "similar",
+     "simile"
+    ],
+    [
+     "single parent",
+     "il genitore single"
+    ],
+    [
+     "spoilt",
+     "viziato/a"
+    ],
+    [
+     "spot, pimple",
+     "il foruncolo, il brufolo"
+    ],
+    [
+     "stubborn",
+     "testardo/a"
+    ],
+    [
+     "to be disadvantaged",
+     "essere svantaggiato/emarginato"
+    ],
+    [
+     "to experience",
+     "sperimentare, provare"
+    ],
+    [
+     "to look after",
+     "badare a, curarsi di, prendersi cura di qc"
+    ],
+    [
+     "to pick on, to harass, to bully",
+     "prendere di mira, molestare, intimidire"
+    ],
+    [
+     "to resemble/look like",
+     "somigliare/assomigliare"
+    ],
+    [
+     "to suffer",
+     "soffrire"
+    ],
+    [
+     "to support",
+     "sostenere"
+    ],
+    [
+     "to thank",
+     "ringraziare"
+    ],
+    [
+     "underage",
+     "minorenne"
+    ],
+    [
+     "understanding",
+     "la comprensione"
+    ],
+    [
+     "well-balanced",
+     "equilibrato/a"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-35",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Cultural life > Foundation tier > Part 1 (A–L)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "activity",
+     "l'attività"
+    ],
+    [
+     "advantage",
+     "il vantaggio"
+    ],
+    [
+     "adventure film",
+     "il film d’avventura"
+    ],
+    [
+     "article",
+     "l'articolo"
+    ],
+    [
+     "athletics",
+     "l'atletica"
+    ],
+    [
+     "badminton",
+     "il badminton, il volano"
+    ],
+    [
+     "ball",
+     "la palla"
+    ],
+    [
+     "band/group",
+     "la band, il gruppo"
+    ],
+    [
+     "basketball",
+     "la pallacanestro, il basket"
+    ],
+    [
+     "body building",
+     "il body building"
+    ],
+    [
+     "book",
+     "il libro"
+    ],
+    [
+     "bowl",
+     "le bocce"
+    ],
+    [
+     "boxing",
+     "il pugilato, la boxe"
+    ],
+    [
+     "bridegroom",
+     "la sposa"
+    ],
+    [
+     "bridegroom",
+     "lo sposo"
+    ],
+    [
+     "camera",
+     "la macchina fotografica"
+    ],
+    [
+     "canoeing",
+     "la canoa"
+    ],
+    [
+     "cartoon",
+     "i cartoni animati"
+    ],
+    [
+     "CD (compact disc)",
+     "il CD (compact disc)"
+    ],
+    [
+     "celebration, party",
+     "la celebrazione/il festeggiamento, la festa"
+    ],
+    [
+     "changing rooms",
+     "gli spogliatoi"
+    ],
+    [
+     "chess",
+     "gli scacchi"
+    ],
+    [
+     "Christmas",
+     "il Natale"
+    ],
+    [
+     "Christmas Eve",
+     "la vigilia di Natale"
+    ],
+    [
+     "clarinet",
+     "il clarinetto"
+    ],
+    [
+     "classical, classic",
+     "classico/a"
+    ],
+    [
+     "climbing/rock climbing",
+     "la scalata/l'arrampicata"
+    ],
+    [
+     "club",
+     "il circolo, il club"
+    ],
+    [
+     "collection",
+     "la collezione"
+    ],
+    [
+     "comic (magazine)",
+     "il fumetto"
+    ],
+    [
+     "competition",
+     "la gara, il concorso"
+    ],
+    [
+     "computer game",
+     "il videogioco"
+    ],
+    [
+     "concert",
+     "il concerto"
+    ],
+    [
+     "cultural life",
+     "la vita culturale"
+    ],
+    [
+     "culture",
+     "la cultura"
+    ],
+    [
+     "custom/tradition",
+     "l'usanza/la tradizione"
+    ],
+    [
+     "cycling",
+     "il ciclismo"
+    ],
+    [
+     "dance/dancing",
+     "il ballo, la danza"
+    ],
+    [
+     "detective/police (book/film)",
+     "(libro/film) poliziesco/giallo"
+    ],
+    [
+     "disadvantage",
+     "lo svantaggio"
+    ],
+    [
+     "disco, nightclub",
+     "la discoteca"
+    ],
+    [
+     "documentary",
+     "il documentario"
+    ],
+    [
+     "drums",
+     "la batteria"
+    ],
+    [
+     "Easter",
+     "la Pasqua"
+    ],
+    [
+     "Easter Monday",
+     "il Lunedì dell’Angelo, la Pasquetta"
+    ],
+    [
+     "engagement",
+     "il fidanzamento, l'impegno"
+    ],
+    [
+     "entertainment",
+     "il divertimento"
+    ],
+    [
+     "equipment",
+     "l'attrezzatura"
+    ],
+    [
+     "extreme sports",
+     "gli sport estremi"
+    ],
+    [
+     "fanatical about",
+     "appassionato/a di qs"
+    ],
+    [
+     "fantasy film",
+     "il film fantasy"
+    ],
+    [
+     "festival",
+     "il festival, la sagra/la festa"
+    ],
+    [
+     "flute",
+     "il flauto"
+    ],
+    [
+     "film",
+     "il film"
+    ],
+    [
+     "folk music",
+     "la musica folk, la musica popolare"
+    ],
+    [
+     "football",
+     "il calcio"
+    ],
+    [
+     "free time / leisure",
+     "il tempo libero"
+    ],
+    [
+     "game",
+     "il gioco, la partita"
+    ],
+    [
+     "games console",
+     "la console (per videogiochi)"
+    ],
+    [
+     "Good Friday",
+     "il Venerdì Santo"
+    ],
+    [
+     "guitar",
+     "la chitarra"
+    ],
+    [
+     "gym",
+     "la palestra"
+    ],
+    [
+     "gymnastics",
+     "la ginnastica"
+    ],
+    [
+     "handball",
+     "la pallamano"
+    ],
+    [
+     "Happy birthday!",
+     "Buon compleanno!"
+    ],
+    [
+     "Happy New Year!",
+     "Buon anno!, Felice Anno Nuovo!"
+    ],
+    [
+     "hobby, leisure activity",
+     "l'hobby, attività del tempo libero"
+    ],
+    [
+     "hockey",
+     "l'hockey"
+    ],
+    [
+     "horror film",
+     "il film di orrore"
+    ],
+    [
+     "horse riding",
+     "l'equitazione"
+    ],
+    [
+     "ice skating",
+     "il pattinaggio su ghiaccio"
+    ],
+    [
+     "interest/hobby",
+     "l'interesse/il passatempo/l'hobby"
+    ],
+    [
+     "judo",
+     "il judo"
+    ],
+    [
+     "karate",
+     "il karate"
+    ],
+    [
+     "keyboard",
+     "la tastiera"
+    ],
+    [
+     "Lent (period leading up to Easter)",
+     "la Quaresima"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-36",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Cultural life > Foundation tier > Part 2 (L–Y)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "life",
+     "la vita"
+    ],
+    [
+     "magazine",
+     "la rivista/il giornalino"
+    ],
+    [
+     "marriage",
+     "il matrimonio"
+    ],
+    [
+     "martial arts",
+     "le arti marziali"
+    ],
+    [
+     "mobile phone",
+     "il cellulare"
+    ],
+    [
+     "Mothers’ day",
+     "la festa della mamma"
+    ],
+    [
+     "mountain bike",
+     "la mountain bike"
+    ],
+    [
+     "mountaineering",
+     "l'alpinismo"
+    ],
+    [
+     "MP3 player",
+     "il lettore MP3"
+    ],
+    [
+     "music",
+     "la musica"
+    ],
+    [
+     "netball",
+     "il netball"
+    ],
+    [
+     "New Year",
+     "l'anno nuovo, il Capodanno"
+    ],
+    [
+     "news",
+     "le notizie, il telegiornale"
+    ],
+    [
+     "orchestra",
+     "l'orchestra"
+    ],
+    [
+     "parachuting",
+     "il paracadutismo"
+    ],
+    [
+     "paragliding",
+     "il parapendio"
+    ],
+    [
+     "piano",
+     "il pianoforte, il piano"
+    ],
+    [
+     "play (theatre)",
+     "lo spettacolo (teatrale)"
+    ],
+    [
+     "player",
+     "il giocatore"
+    ],
+    [
+     "pleasure/amusement",
+     "il piacere, il divertimento"
+    ],
+    [
+     "pocket money",
+     "la paghetta (settimanale)"
+    ],
+    [
+     "pop music",
+     "la musica pop"
+    ],
+    [
+     "quiz show",
+     "il quiz (televisivo)"
+    ],
+    [
+     "race/racing",
+     "la corsa, la gara, la competizione"
+    ],
+    [
+     "rap",
+     "il rap"
+    ],
+    [
+     "reading",
+     "la lettura"
+    ],
+    [
+     "recorder (instrument)",
+     "il flauto dolce"
+    ],
+    [
+     "referee",
+     "l'arbitro"
+    ],
+    [
+     "rock music",
+     "la musica rock"
+    ],
+    [
+     "roller blading",
+     "il pattinaggio a rotelle"
+    ],
+    [
+     "role model",
+     "l'esempio, il modello"
+    ],
+    [
+     "romantic",
+     "romantico/a"
+    ],
+    [
+     "romantic film/love film",
+     "film romantico/il film d’amore"
+    ],
+    [
+     "rugby",
+     "il rugby"
+    ],
+    [
+     "sailing",
+     "la vela"
+    ],
+    [
+     "saxophone",
+     "il sassofono"
+    ],
+    [
+     "science fiction film",
+     "il film di fantascienza"
+    ],
+    [
+     "series",
+     "la serie"
+    ],
+    [
+     "shopping",
+     "le compere/gli acquisti, lo shopping"
+    ],
+    [
+     "show (theatre etc), TV show",
+     "lo spettacolo (teatrale etc.), lo spettacolo televisivo"
+    ],
+    [
+     "singer",
+     "cantante"
+    ],
+    [
+     "skate boarding",
+     "fare/andare in skate-board"
+    ],
+    [
+     "skiing",
+     "lo sci"
+    ],
+    [
+     "soap (opera)",
+     "la telenovela, la soap"
+    ],
+    [
+     "socialising",
+     "la socializzazione, socializzare"
+    ],
+    [
+     "social media",
+     "i social media, i media sociali"
+    ],
+    [
+     "song",
+     "la canzone"
+    ],
+    [
+     "sport",
+     "lo sport"
+    ],
+    [
+     "sports ground",
+     "il campo sportivo"
+    ],
+    [
+     "sporty",
+     "sportivo/a"
+    ],
+    [
+     "spy story",
+     "la storia di spionaggio"
+    ],
+    [
+     "squash",
+     "lo squash"
+    ],
+    [
+     "stage",
+     "il palcoscenico"
+    ],
+    [
+     "stereo system/music centre",
+     "(impianto) stereo"
+    ],
+    [
+     "surfing",
+     "il surf"
+    ],
+    [
+     "swimming",
+     "il nuoto"
+    ],
+    [
+     "table tennis",
+     "il ping pong, il tennis da tavolo"
+    ],
+    [
+     "team",
+     "la squadra"
+    ],
+    [
+     "technology",
+     "la tecnologia"
+    ],
+    [
+     "television",
+     "la televisione"
+    ],
+    [
+     "tennis",
+     "il tennis"
+    ],
+    [
+     "thriller",
+     "il thriller, il giallo"
+    ],
+    [
+     "toy",
+     "il giocattolo, il gioco"
+    ],
+    [
+     "trumpet",
+     "la tromba"
+    ],
+    [
+     "TV channel",
+     "canale TV/il canale televisivo"
+    ],
+    [
+     "TV programme",
+     "il programma televisivo"
+    ],
+    [
+     "Twelfth Night/Epiphany/6th January",
+     "l'Epifania, la Befana"
+    ],
+    [
+     "use of technology",
+     "l'uso, della tecnologia"
+    ],
+    [
+     "violin",
+     "il violino"
+    ],
+    [
+     "volleyball",
+     "la pallavolo, il volley-ball"
+    ],
+    [
+     "water skiing",
+     "lo sci d'acqua, lo sci nautico"
+    ],
+    [
+     "western (film etc)",
+     "western (film etc.)"
+    ],
+    [
+     "Windsurfing",
+     "il windsurf"
+    ],
+    [
+     "X box",
+     "la X-box"
+    ],
+    [
+     "youth club",
+     "il circolo giovanile"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-37",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Cultural life > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "archery",
+     "il tiro con l'arco"
+    ],
+    [
+     "board game, electronic game",
+     "il gioco da tavolo, il gioco elettronico"
+    ],
+    [
+     "cable TV",
+     "la TV via cavo"
+    ],
+    [
+     "camcorder/video camera",
+     "la videocamera, la camcorder"
+    ],
+    [
+     "championship",
+     "il campionato"
+    ],
+    [
+     "do it yourself, DIY",
+     "il fai-da-te, il bricolage"
+    ],
+    [
+     "drama (TV etc)",
+     "il dramma (TV etc.)"
+    ],
+    [
+     "dubbed (film)",
+     "(film) doppiato"
+    ],
+    [
+     "earphones",
+     "gli auricolari, le cuffie"
+    ],
+    [
+     "fencing",
+     "la scherma"
+    ],
+    [
+     "fishing rod",
+     "la canna da pesca"
+    ],
+    [
+     "goal",
+     "il goal, la rete"
+    ],
+    [
+     "half-time",
+     "l'intervallo (della partita)"
+    ],
+    [
+     "knowledge",
+     "la conoscenza"
+    ],
+    [
+     "league, division (sports)",
+     "la serie, la divisione (sportiva)"
+    ],
+    [
+     "marriage ceremony, wedding",
+     "la cerimonia di nozze, il matrimonio"
+    ],
+    [
+     "melody/tune",
+     "la melodia/la canzone"
+    ],
+    [
+     "musical comedy (a musical)",
+     "il musical, la commedia musicale"
+    ],
+    [
+     "original version",
+     "la versione originale"
+    ],
+    [
+     "remote control",
+     "il telecomando"
+    ],
+    [
+     "rowing",
+     "il canottaggio"
+    ],
+    [
+     "sailing boat",
+     "la barca a vela"
+    ],
+    [
+     "satellite TV",
+     "la TV satellitare"
+    ],
+    [
+     "scuba diving",
+     "il nuoto subacqueo"
+    ],
+    [
+     "sitcom",
+     "la sitcom"
+    ],
+    [
+     "sports equipment",
+     "l'attrezzatura sportiva"
+    ],
+    [
+     "subtitles",
+     "i sottotitoli"
+    ],
+    [
+     "tournament",
+     "il torneo"
+    ],
+    [
+     "viewer/audience",
+     "lo spettatore, il pubblico"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-38",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Cultural life verbs",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "to be a member of",
+     "essere iscritto a, essere membro di"
+    ],
+    [
+     "to collect",
+     "collezionare"
+    ],
+    [
+     "to congratulate",
+     "congratularsi"
+    ],
+    [
+     "to cycle, go cycling",
+     "andare in bicicletta, fare ciclismo"
+    ],
+    [
+     "to dance",
+     "ballare"
+    ],
+    [
+     "to do gymnastics",
+     "fare ginnastica"
+    ],
+    [
+     "to do sport",
+     "fare sport"
+    ],
+    [
+     "to exercise",
+     "fare esercizio, fare moto"
+    ],
+    [
+     "to fish/go fishing",
+     "pescare/andare a pesca"
+    ],
+    [
+     "to get married",
+     "sposarsi"
+    ],
+    [
+     "to go bowling (tenpin)",
+     "giocare a bowling"
+    ],
+    [
+     "to go for a walk/stroll",
+     "andare a fare una passeggiata/passeggiare"
+    ],
+    [
+     "to go horse riding",
+     "andare a cavallo, fare equitazione"
+    ],
+    [
+     "to hike, ramble",
+     "fare un’escursione, fare una camminata"
+    ],
+    [
+     "to play (a game/sport)",
+     "giocare (a qc)"
+    ],
+    [
+     "to play (an instrument)",
+     "suonare (uno strumento)"
+    ],
+    [
+     "to roller-skate",
+     "andare sui pattini a rotelle, pattinare (con i pattini a rotelle)"
+    ],
+    [
+     "to sail",
+     "fare vela, andare in barca a vela"
+    ],
+    [
+     "to score a goal",
+     "segnare un goal"
+    ],
+    [
+     "to shoot",
+     "sparare, andare a caccia"
+    ],
+    [
+     "to skateboard",
+     "fare skate-board"
+    ],
+    [
+     "to ski, to snowboard",
+     "sciare, fare snowboard"
+    ],
+    [
+     "to swim",
+     "nuotare"
+    ],
+    [
+     "to take out for a walk (the dog)",
+     "portare fuori (il cane), uscire con (il cane)"
+    ],
+    [
+     "to take part (in)",
+     "partecipare, prendere parte (a)"
+    ],
+    [
+     "to train",
+     "allenarsi"
+    ],
+    [
+     "to walk",
+     "camminare"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-39",
+   "label": "Section 2: Topic-specific vocabulary > Theme 1: Identity and culture > Social media > Foundation tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "blog",
+     "il blog, il diario in rete"
+    ],
+    [
+     "chatroom",
+     "la chat room"
+    ],
+    [
+     "computer",
+     "il computer"
+    ],
+    [
+     "connection",
+     "la connessione, il collegamento"
+    ],
+    [
+     "cyber bullying",
+     "il cyberbullismo/il ciberbullismo, il bullismo online"
+    ],
+    [
+     "digital",
+     "digitale"
+    ],
+    [
+     "disk",
+     "il disco"
+    ],
+    [
+     "email",
+     "l'email, la posta elettronica"
+    ],
+    [
+     "homepage",
+     "l'homepage, la pagina iniziale"
+    ],
+    [
+     "internet",
+     "l'internet"
+    ],
+    [
+     "internet page",
+     "la pagina di internet"
+    ],
+    [
+     "key (of keyboard)",
+     "il tasto"
+    ],
+    [
+     "keyboard",
+     "la tastiera"
+    ],
+    [
+     "social media",
+     "i media sociali"
+    ],
+    [
+     "mouse",
+     "il mouse"
+    ],
+    [
+     "new technology",
+     "la nuova tecnologia"
+    ],
+    [
+     "password",
+     "la password, la parola d'ordine"
+    ],
+    [
+     "printer",
+     "la stampante"
+    ],
+    [
+     "programmer",
+     "il programmatore"
+    ],
+    [
+     "risk",
+     "il rischio"
+    ],
+    [
+     "screen",
+     "lo schermo"
+    ],
+    [
+     "security",
+     "la sicurezza"
+    ],
+    [
+     "social network",
+     "il social network, la rete sociale"
+    ],
+    [
+     "software",
+     "il software"
+    ],
+    [
+     "to burn",
+     "masterizzare"
+    ],
+    [
+     "to chat on line",
+     "chattare (online)"
+    ],
+    [
+     "to download",
+     "scaricare"
+    ],
+    [
+     "to erase, delete",
+     "cancellare, elimin are"
+    ],
+    [
+     "to load / to upload",
+     "caricare"
+    ],
+    [
+     "to publish",
+     "pubblicare"
+    ],
+    [
+     "to print",
+     "stampare"
+    ],
+    [
+     "to save, to store",
+     "salvare, archiviare"
+    ],
+    [
+     "to surf (the net)",
+     "navigare (in rete)"
+    ],
+    [
+     "to type",
+     "scrivere al computer, digitare"
+    ],
+    [
+     "virus",
+     "il virus"
+    ],
+    [
+     "web",
+     "la rete, il web"
+    ],
+    [
+     "web page",
+     "la pagina web"
+    ],
+    [
+     "webcam",
+     "la videocamera digitale, la webcam"
+    ],
+    [
+     "website",
+     "il sito web, il website"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-40",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Places, holidays and travel > Foundation tier > Part 1 (A–G)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "abroad",
+     "all’estero"
+    ],
+    [
+     "accommodation",
+     "l'alloggio, la sistemazione"
+    ],
+    [
+     "adult",
+     "l'adulto"
+    ],
+    [
+     "advertisement, advert",
+     "l'annuncio"
+    ],
+    [
+     "air conditioning/air-con",
+     "l'aria condizionata"
+    ],
+    [
+     "airport",
+     "l'aeroporto"
+    ],
+    [
+     "appointment",
+     "l'appuntamento"
+    ],
+    [
+     "area (in town)",
+     "il quartiere, la zona"
+    ],
+    [
+     "arrival",
+     "l'arrivo"
+    ],
+    [
+     "art gallery",
+     "la galleria d'arte"
+    ],
+    [
+     "asking for help",
+     "chiedere aiuto"
+    ],
+    [
+     "bakery",
+     "la panetteria"
+    ],
+    [
+     "balcony",
+     "il balcone"
+    ],
+    [
+     "bank",
+     "la banca"
+    ],
+    [
+     "bar",
+     "il bar"
+    ],
+    [
+     "basement",
+     "il seminterrato"
+    ],
+    [
+     "bath / bathroom",
+     "il bagno"
+    ],
+    [
+     "bath tub",
+     "la vasca da bagno"
+    ],
+    [
+     "beach",
+     "la spiaggia"
+    ],
+    [
+     "bed",
+     "il letto"
+    ],
+    [
+     "bed and breakfast accommodation",
+     "il bed and breakfast, la pensione"
+    ],
+    [
+     "bed linen",
+     "le lenzuola"
+    ],
+    [
+     "bicycle/bike",
+     "la bicicletta/bici"
+    ],
+    [
+     "bike/car hire",
+     "noleggio biciclette/l'auto"
+    ],
+    [
+     "boat",
+     "la barca"
+    ],
+    [
+     "bowling alley",
+     "il bowling"
+    ],
+    [
+     "brand/make",
+     "la marca"
+    ],
+    [
+     "bridge",
+     "il ponte"
+    ],
+    [
+     "brochure/leaflet",
+     "l'opuscolo, il depliant"
+    ],
+    [
+     "building",
+     "l'edificio"
+    ],
+    [
+     "bus (by bus)",
+     "l'autobus (in autobus)"
+    ],
+    [
+     "bus stop",
+     "la fermata dell’autobus"
+    ],
+    [
+     "bus/coach station",
+     "stazione degli autobus, delle corriere/dei pullman"
+    ],
+    [
+     "business/trade",
+     "il commercio"
+    ],
+    [
+     "butcher’s shop",
+     "la macelleria"
+    ],
+    [
+     "café",
+     "il bar, il caffè"
+    ],
+    [
+     "calm/peaceful",
+     "calmo/a, tranquillo/a"
+    ],
+    [
+     "campsite",
+     "il campeggio, il camping"
+    ],
+    [
+     "capital city",
+     "la capitale"
+    ],
+    [
+     "car",
+     "la macchina, l'automobile"
+    ],
+    [
+     "car park",
+     "il parcheggio"
+    ],
+    [
+     "caravan",
+     "la roulotte"
+    ],
+    [
+     "carriage (train)",
+     "la carrozza, il vagone"
+    ],
+    [
+     "castle",
+     "il castello"
+    ],
+    [
+     "cathedral",
+     "il duomo, la cattedrale"
+    ],
+    [
+     "chemist's",
+     "la farmacia"
+    ],
+    [
+     "church",
+     "la chiesa"
+    ],
+    [
+     "cinema",
+     "il cinema"
+    ],
+    [
+     "city/town / town",
+     "la città"
+    ],
+    [
+     "closed",
+     "chiuso/a"
+    ],
+    [
+     "coach",
+     "la corriera, il pullman"
+    ],
+    [
+     "coast",
+     "la costa"
+    ],
+    [
+     "comfortable",
+     "comodo/a"
+    ],
+    [
+     "commercial",
+     "commerciale"
+    ],
+    [
+     "compartment",
+     "lo scompartimento"
+    ],
+    [
+     "concert",
+     "il concerto"
+    ],
+    [
+     "connection",
+     "la coincidenza"
+    ],
+    [
+     "corner",
+     "l'angolo"
+    ],
+    [
+     "country",
+     "la campagna"
+    ],
+    [
+     "country (i.e. nation)",
+     "il Paese, la nazione"
+    ],
+    [
+     "countryside, scenery",
+     "il paesaggio"
+    ],
+    [
+     "crossroads",
+     "l'incrocio"
+    ],
+    [
+     "cycle path",
+     "la pista ciclabile"
+    ],
+    [
+     "dealing with problems",
+     "affrontare problemi"
+    ],
+    [
+     "degree (temperature)",
+     "il grado"
+    ],
+    [
+     "delay",
+     "il ritardo"
+    ],
+    [
+     "department store",
+     "il grande magazzino"
+    ],
+    [
+     "departure",
+     "la partenza"
+    ],
+    [
+     "destination",
+     "la destinazione"
+    ],
+    [
+     "diesel (fuel)",
+     "il diesel (gasolio)"
+    ],
+    [
+     "direct",
+     "diretto/a"
+    ],
+    [
+     "direction",
+     "la direzione"
+    ],
+    [
+     "directions",
+     "le indicazioni (stradali)"
+    ],
+    [
+     "disco / night club",
+     "la discoteca"
+    ],
+    [
+     "diversion, detour",
+     "la deviazione"
+    ],
+    [
+     "double room",
+     "camera doppia/la matrimoniale"
+    ],
+    [
+     "driver",
+     "autista"
+    ],
+    [
+     "driving licence",
+     "la patente di guida"
+    ],
+    [
+     "eating out",
+     "mangiare fuori"
+    ],
+    [
+     "electrical goods (retailer)",
+     "il negozio di elettrodomestici"
+    ],
+    [
+     "emergency",
+     "l'emergenza"
+    ],
+    [
+     "enjoy your stay!",
+     "buon soggiorno!"
+    ],
+    [
+     "entertainment, things to do",
+     "i divertimenti, le cose da fare"
+    ],
+    [
+     "entrance",
+     "l'entrata"
+    ],
+    [
+     "exhibition",
+     "la mostra"
+    ],
+    [
+     "exit / way out/exit",
+     "l'uscita"
+    ],
+    [
+     "experience",
+     "l'esperianza"
+    ],
+    [
+     "factory",
+     "la fabbrica"
+    ],
+    [
+     "farm",
+     "la fattoria"
+    ],
+    [
+     "Ferry",
+     "il traghetto"
+    ],
+    [
+     "field",
+     "il campo"
+    ],
+    [
+     "fishmonger's",
+     "la pescheria"
+    ],
+    [
+     "flat, apartment",
+     "l'appartamento"
+    ],
+    [
+     "flight",
+     "il volo"
+    ],
+    [
+     "floor (on the floor)",
+     "il pavimento (per terra)"
+    ],
+    [
+     "floor, storey (1st, 2nd)",
+     "il piano (primo, secondo)"
+    ],
+    [
+     "(it is) forbidden to…",
+     "(è) vietato..."
+    ],
+    [
+     "foreigner",
+     "lo straniero"
+    ],
+    [
+     "form",
+     "il modulo"
+    ],
+    [
+     "free (available, vacant)",
+     "libero/a (disponibile)"
+    ],
+    [
+     "full (hotel etc)",
+     "pieno/a, esaurito/a"
+    ],
+    [
+     "full board (all meals included)",
+     "la pensione completa"
+    ],
+    [
+     "games room",
+     "la sala giochi"
+    ],
+    [
+     "garage, service station, petrol station",
+     "il garage, la stazione di servizio, il distributore di benzina"
+    ],
+    [
+     "greengrocer's",
+     "il fruttivendolo"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-41",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Places, holidays and travel > Foundation tier > Part 2 (G–R)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "grocery, grocer’s shop",
+     "il negozio di alimentari"
+    ],
+    [
+     "ground floor",
+     "il piano terra, il pianterreno"
+    ],
+    [
+     "guest (in a hotel), customer",
+     "l'ospite (di albergo), cliente"
+    ],
+    [
+     "guided tour",
+     "la visita guidata, il tour guidato"
+    ],
+    [
+     "half board (B and B and evening meal)",
+     "la mezza pensione"
+    ],
+    [
+     "heating",
+     "il riscaldamento"
+    ],
+    [
+     "hill",
+     "la collina"
+    ],
+    [
+     "hire of/hiring/renting (e.g. bike, house)",
+     "il noleggio (for es. bicicletta), l'affitto (casa)"
+    ],
+    [
+     "historic",
+     "storico/a"
+    ],
+    [
+     "holiday, fair/festival",
+     "la vacanza, la festa, il festival"
+    ],
+    [
+     "holidays",
+     "le vacanze"
+    ],
+    [
+     "hospital",
+     "l'ospedale"
+    ],
+    [
+     "hotel",
+     "l'albergo, l'hotel"
+    ],
+    [
+     "household goods shop (cleaning materials etc)",
+     "il negozio di casalinghi"
+    ],
+    [
+     "hypermarket",
+     "l'ipermercato"
+    ],
+    [
+     "ice rink",
+     "la pista di pattinaggio su ghiaccio"
+    ],
+    [
+     "identification, ID",
+     "il documento d'identità, la carta d'identità"
+    ],
+    [
+     "in advance",
+     "in anticipo"
+    ],
+    [
+     "included",
+     "incluso/a, compreso/a"
+    ],
+    [
+     "indoor swimming pool",
+     "la piscina coperta"
+    ],
+    [
+     "industrial",
+     "industriale"
+    ],
+    [
+     "industry",
+     "l'industria"
+    ],
+    [
+     "information office",
+     "l'ufficio informazioni"
+    ],
+    [
+     "inhabitant",
+     "l'abitante"
+    ],
+    [
+     "inside",
+     "dentro, all'interno"
+    ],
+    [
+     "island",
+     "l'isola"
+    ],
+    [
+     "journey / travel",
+     "il viaggio"
+    ],
+    [
+     "key",
+     "la chiave"
+    ],
+    [
+     "lake",
+     "il lago"
+    ],
+    [
+     "left luggage office/locker",
+     "il deposito bagagli"
+    ],
+    [
+     "leisure centre",
+     "il centro ricreativo"
+    ],
+    [
+     "library",
+     "la biblioteca"
+    ],
+    [
+     "lift",
+     "l'ascensore"
+    ],
+    [
+     "line/route",
+     "la linea, il percorso"
+    ],
+    [
+     "litter/rubbish bin",
+     "il cestino dei rifiuti"
+    ],
+    [
+     "lively",
+     "vivace"
+    ],
+    [
+     "local area",
+     "la zona locale"
+    ],
+    [
+     "lorry",
+     "il camion"
+    ],
+    [
+     "lost property office",
+     "l'ufficio oggetti smarriti"
+    ],
+    [
+     "luggage",
+     "il bagaglio"
+    ],
+    [
+     "luxurious",
+     "lussuoso/a, di lusso"
+    ],
+    [
+     "map (of a country, road map)",
+     "la cartina"
+    ],
+    [
+     "map (of the town)",
+     "la piantina (della città)"
+    ],
+    [
+     "market",
+     "il mercato"
+    ],
+    [
+     "means of transport",
+     "i mezzi di trasporto"
+    ],
+    [
+     "Media",
+     "i media, i mezzi di comunicazione di massa"
+    ],
+    [
+     "metro/underground",
+     "la metropolitana/metro"
+    ],
+    [
+     "Monument",
+     "il monumento"
+    ],
+    [
+     "Moped",
+     "il motorino"
+    ],
+    [
+     "motorbike/bike",
+     "la motocicletta/moto"
+    ],
+    [
+     "Motorway",
+     "l'autostrada"
+    ],
+    [
+     "Mountain",
+     "la montagna"
+    ],
+    [
+     "Museum",
+     "il museo"
+    ],
+    [
+     "Nature",
+     "la natura"
+    ],
+    [
+     "newspaper",
+     "il giornale"
+    ],
+    [
+     "newspaper stall",
+     "l'edicola, il giornalaio"
+    ],
+    [
+     "occupied/taken",
+     "occupato/a"
+    ],
+    [
+     "office",
+     "l'ufficio"
+    ],
+    [
+     "on foot",
+     "a piedi"
+    ],
+    [
+     "on the left",
+     "a sinistra"
+    ],
+    [
+     "on the right",
+     "a destra"
+    ],
+    [
+     "one way street",
+     "la strada a senso unico"
+    ],
+    [
+     "open",
+     "aperto/a"
+    ],
+    [
+     "opening hours/times",
+     "l'orario di apertura"
+    ],
+    [
+     "organiser",
+     "organizzatore"
+    ],
+    [
+     "outing, trip",
+     "la gita, l'escursione"
+    ],
+    [
+     "outside",
+     "fuori"
+    ],
+    [
+     "outside/in the open air",
+     "fuori/all’aperto"
+    ],
+    [
+     "outskirts, suburb (of town)",
+     "periferia (della città)"
+    ],
+    [
+     "owner",
+     "proprietario/a"
+    ],
+    [
+     "palace",
+     "il palazzo"
+    ],
+    [
+     "park",
+     "il parco"
+    ],
+    [
+     "passenger",
+     "passeggero/a"
+    ],
+    [
+     "passport",
+     "il passaporto"
+    ],
+    [
+     "passport control",
+     "il controllo passaporti"
+    ],
+    [
+     "pavement",
+     "il marciapiede"
+    ],
+    [
+     "pedestrian",
+     "pedonale"
+    ],
+    [
+     "pedestrian area",
+     "la zona pedonale"
+    ],
+    [
+     "pedestrian crossing",
+     "l'attraversamento pedonale, il passaggio pedonale"
+    ],
+    [
+     "petrol",
+     "la benzina"
+    ],
+    [
+     "petrol station",
+     "il distributore di benzina"
+    ],
+    [
+     "picturesque",
+     "pittoresco/a"
+    ],
+    [
+     "pillow",
+     "il cuscino"
+    ],
+    [
+     "pitch (for tent)",
+     "la piazzola (per tenda)"
+    ],
+    [
+     "place",
+     "il posto, il luogo"
+    ],
+    [
+     "places to see",
+     "i posti da vedere"
+    ],
+    [
+     "plane",
+     "l'aereo"
+    ],
+    [
+     "platform / track, platform (railway)",
+     "il binario"
+    ],
+    [
+     "playground",
+     "il parco giochi"
+    ],
+    [
+     "police station",
+     "la stazione di polizia, la questura"
+    ],
+    [
+     "policeman/wo man",
+     "il poliziotto, la poliziotta"
+    ],
+    [
+     "port",
+     "il porto"
+    ],
+    [
+     "post office",
+     "l'ufficio postale, la posta"
+    ],
+    [
+     "postcard",
+     "la cartolina"
+    ],
+    [
+     "poster, notice",
+     "il poster, l'avviso, il cartello"
+    ],
+    [
+     "preference",
+     "la preferenza"
+    ],
+    [
+     "price list",
+     "il listino prezzi"
+    ],
+    [
+     "problem",
+     "il problema"
+    ],
+    [
+     "province",
+     "la provincia"
+    ],
+    [
+     "public holiday",
+     "la festa (nazionale)"
+    ],
+    [
+     "public transport",
+     "i trasporti pubblici"
+    ],
+    [
+     "public/municipal",
+     "pubblico/a, comunale"
+    ],
+    [
+     "railway",
+     "la ferrovia"
+    ],
+    [
+     "reception",
+     "la reception"
+    ],
+    [
+     "receptionist",
+     "receptionist"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-42",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Places, holidays and travel > Foundation tier > Part 3 (R–Y)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "reduction",
+     "la riduzione"
+    ],
+    [
+     "region, area",
+     "la regione, la zona"
+    ],
+    [
+     "rent, rental",
+     "l'affitto, il noleggio"
+    ],
+    [
+     "reservation",
+     "la prenotazione"
+    ],
+    [
+     "return ticket",
+     "il biglietto di andata e ritorno"
+    ],
+    [
+     "river",
+     "il fiume"
+    ],
+    [
+     "road map",
+     "la cartina stradale"
+    ],
+    [
+     "road/street",
+     "la via, la strada"
+    ],
+    [
+     "(bed) room (in a hotel)",
+     "la camera (di albergo)"
+    ],
+    [
+     "sea",
+     "il mare"
+    ],
+    [
+     "(at the) seaside",
+     "al mare"
+    ],
+    [
+     "season",
+     "la stagione"
+    ],
+    [
+     "seat (train, plane)",
+     "il posto"
+    ],
+    [
+     "service station",
+     "la stazione di servizio"
+    ],
+    [
+     "sheet",
+     "il lenzuolo"
+    ],
+    [
+     "ship",
+     "la nave"
+    ],
+    [
+     "shop",
+     "il negozio"
+    ],
+    [
+     "(shop) window",
+     "la vetrina (di negozio)"
+    ],
+    [
+     "shopping centre",
+     "lo shopping centre, il centro commerciale"
+    ],
+    [
+     "show",
+     "la mostra, lo spettacolo"
+    ],
+    [
+     "shower",
+     "la doccia"
+    ],
+    [
+     "sight, place of interest",
+     "il luogo di interesse"
+    ],
+    [
+     "sign (road sign)",
+     "il cartello stradale"
+    ],
+    [
+     "single room",
+     "la camera singola"
+    ],
+    [
+     "single ticket",
+     "il biglietto di andata"
+    ],
+    [
+     "ski resort",
+     "la località sciistica"
+    ],
+    [
+     "sleeping bag",
+     "il sacco a pelo"
+    ],
+    [
+     "sleeping car (in a train)",
+     "il vagone letto"
+    ],
+    [
+     "snack bar",
+     "la tavola calda, lo snack-bar"
+    ],
+    [
+     "snack bar, buffet (on a train)",
+     "il buffet, il vagone ristorante"
+    ],
+    [
+     "soap",
+     "il sapone"
+    ],
+    [
+     "souvenir",
+     "il souvenir, il ricordo"
+    ],
+    [
+     "spacious",
+     "spazioso/a"
+    ],
+    [
+     "sports centre",
+     "il centro sportivo"
+    ],
+    [
+     "square (in town)",
+     "la piazza"
+    ],
+    [
+     "stadium",
+     "lo stadio"
+    ],
+    [
+     "stairs, staircase",
+     "la scala, le scale"
+    ],
+    [
+     "star",
+     "la stella"
+    ],
+    [
+     "station (railway)",
+     "la stazione (ferroviaria)"
+    ],
+    [
+     "stop (bus, tram etc)",
+     "la fermata (autobus, tram etc.)"
+    ],
+    [
+     "suburb, outskirts of town",
+     "la periferia (della città)"
+    ],
+    [
+     "suitable for drinking",
+     "potabile"
+    ],
+    [
+     "suitcase",
+     "la valigia"
+    ],
+    [
+     "summer camp",
+     "il campo estivo"
+    ],
+    [
+     "supermarket",
+     "il supermercato"
+    ],
+    [
+     "supplement",
+     "il supplemento"
+    ],
+    [
+     "swimming pool",
+     "la piscina"
+    ],
+    [
+     "taxi",
+     "il taxi"
+    ],
+    [
+     "television set",
+     "il televisore"
+    ],
+    [
+     "tennis court",
+     "il campo da tennis"
+    ],
+    [
+     "tent",
+     "la tenda"
+    ],
+    [
+     "theatre",
+     "il teatro"
+    ],
+    [
+     "things to do",
+     "le cose da fare"
+    ],
+    [
+     "ticket inspector",
+     "il controllore"
+    ],
+    [
+     "ticket office",
+     "la biglietteria"
+    ],
+    [
+     "ticket, tram, bus or metro ticket",
+     "il biglietto (del tram, dell'autobus o della metropolitana)"
+    ],
+    [
+     "till, cash desk",
+     "la cassa"
+    ],
+    [
+     "Timetable",
+     "l'orario"
+    ],
+    [
+     "to be situated",
+     "essere situato/a, trovarsi"
+    ],
+    [
+     "to camp (in a tent)",
+     "fare campeggio"
+    ],
+    [
+     "to cross",
+     "attraversare"
+    ],
+    [
+     "to continue, carry on",
+     "continuare"
+    ],
+    [
+     "to follow",
+     "seguire"
+    ],
+    [
+     "to function, to work",
+     "funzionare"
+    ],
+    [
+     "to hire, to rent",
+     "noleggiare, affittare"
+    ],
+    [
+     "to miss (train, bus etc.)",
+     "perdere"
+    ],
+    [
+     "to pack/unpack (cases)",
+     "fare/disfare le valigie"
+    ],
+    [
+     "to park",
+     "parcheggiare"
+    ],
+    [
+     "to turn/switch off",
+     "spegnere"
+    ],
+    [
+     "to turn/switch on",
+     "accendere"
+    ],
+    [
+     "tobacconist’s shop",
+     "la tabaccheria"
+    ],
+    [
+     "toilet paper",
+     "la carta igienica"
+    ],
+    [
+     "toilets",
+     "i bagni, la toilette"
+    ],
+    [
+     "toothbrush",
+     "lo spazzolino da denti"
+    ],
+    [
+     "toothpaste",
+     "il dentifricio"
+    ],
+    [
+     "tour",
+     "il giro, il tour"
+    ],
+    [
+     "tourist",
+     "turista"
+    ],
+    [
+     "tourist attraction",
+     "l'attrazione turistica"
+    ],
+    [
+     "tourist information office",
+     "l'ufficio turistico, l'ufficio di turismo"
+    ],
+    [
+     "(tourist) transactions",
+     "le transazioni (turistiche)"
+    ],
+    [
+     "tower",
+     "la torre"
+    ],
+    [
+     "town centre",
+     "il centro città, il centro della città"
+    ],
+    [
+     "town hall",
+     "il municipio"
+    ],
+    [
+     "traffic",
+     "il traffico"
+    ],
+    [
+     "traffic jam",
+     "l'ingorgo (stradale)"
+    ],
+    [
+     "traffic lights",
+     "il semaforo"
+    ],
+    [
+     "train",
+     "il treno"
+    ],
+    [
+     "tram",
+     "il tram"
+    ],
+    [
+     "travel agency",
+     "l'agenzia di viaggi"
+    ],
+    [
+     "traveller",
+     "il viaggiatore"
+    ],
+    [
+     "twin room",
+     "camera doppia/a due letti"
+    ],
+    [
+     "underground station",
+     "la stazione della metropolitana"
+    ],
+    [
+     "unleaded petrol",
+     "la benzina senza piombo"
+    ],
+    [
+     "view (over, of)",
+     "la vista (su, di)"
+    ],
+    [
+     "village",
+     "il paese, il villaggio"
+    ],
+    [
+     "visit",
+     "la visita"
+    ],
+    [
+     "waiting room",
+     "la sala d’attesa"
+    ],
+    [
+     "wardrobe",
+     "l'armadio"
+    ],
+    [
+     "wash basin",
+     "il lavabo, il lavandino"
+    ],
+    [
+     "weather",
+     "il tempo (meteorologico)"
+    ],
+    [
+     "welcome",
+     "benvenuto/a"
+    ],
+    [
+     "window",
+     "la finestra"
+    ],
+    [
+     "wood, forest",
+     "il bosco, la foresta"
+    ],
+    [
+     "youth hostel",
+     "l'ostello della gioventù"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-43",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Places, holidays and travel > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "ATM/ cash point",
+     "lo sportello bancomat, il bancomat"
+    ],
+    [
+     "brakes",
+     "i freni"
+    ],
+    [
+     "canal",
+     "il canale"
+    ],
+    [
+     "customs (i.e. at border crossing)",
+     "la dogana"
+    ],
+    [
+     "door (of train etc)",
+     "la porta (di treno etc.)"
+    ],
+    [
+     "dry cleaner’s, dry cleaning",
+     "il lavasecco, la tintoria"
+    ],
+    [
+     "emergency exit",
+     "l'uscita d’emergenza"
+    ],
+    [
+     "event",
+     "l'evento, l'avvenimento"
+    ],
+    [
+     "experience",
+     "l'esperienza"
+    ],
+    [
+     "fast train",
+     "il treno rapido"
+    ],
+    [
+     "fireworks",
+     "i fuochi d'artificio, i fuochi artificiali"
+    ],
+    [
+     "fountain",
+     "la fontana"
+    ],
+    [
+     "helicopter",
+     "l'elicottero"
+    ],
+    [
+     "hospitality",
+     "l'ospitalità"
+    ],
+    [
+     "ironmonger’s/hardware shop",
+     "il ferramenta"
+    ],
+    [
+     "level crossing",
+     "il passaggio a livello"
+    ],
+    [
+     "motorway junction",
+     "il raccordo autostradale"
+    ],
+    [
+     "no entry (when driving)",
+     "il divieto di accesso"
+    ],
+    [
+     "no parking",
+     "il divieto di parcheggio"
+    ],
+    [
+     "Noise",
+     "il rumore"
+    ],
+    [
+     "package holiday",
+     "il pacchetto vacanze, il viaggio organizzato"
+    ],
+    [
+     "procession",
+     "la processione"
+    ],
+    [
+     "registration/check in",
+     "la registrazione, il check in"
+    ],
+    [
+     "roundabout (in road)",
+     "la rotatoria, la rotonda"
+    ],
+    [
+     "rush hour",
+     "l'ora di punta"
+    ],
+    [
+     "savings bank",
+     "la cassa di risparmio"
+    ],
+    [
+     "seaside resort",
+     "la località balneare"
+    ],
+    [
+     "seat belt",
+     "la cintura di sicurezza"
+    ],
+    [
+     "speed (limit)",
+     "(limite di) velocità"
+    ],
+    [
+     "surrounding area, vicinity",
+     "l'area circostante, le vicinanze"
+    ],
+    [
+     "to board, embark (plane, boat)",
+     "imbarcarsi (aereo, nave)"
+    ],
+    [
+     "to brake",
+     "frenare"
+    ],
+    [
+     "to confirm",
+     "confermare"
+    ],
+    [
+     "to overtake",
+     "superare, sorpassare"
+    ],
+    [
+     "to put someone up, accommodate",
+     "sistemare qn, alloggiare"
+    ],
+    [
+     "to run over (traffic accident)",
+     "investire"
+    ],
+    [
+     "to stay (for a holiday)",
+     "stare, soggiornare"
+    ],
+    [
+     "to take place, occur",
+     "aver luogo, avvenire"
+    ],
+    [
+     "to validate a ticket (e.g. train, tram)",
+     "convalidare/timbrare il biglietto (treno, tram)"
+    ],
+    [
+     "toll",
+     "il pedaggio, il casello"
+    ],
+    [
+     "unleaded (petrol)",
+     "(benzina) senza piombo"
+    ],
+    [
+     "vehicle",
+     "il veicolo"
+    ],
+    [
+     "winter/skiing holidays",
+     "le vacanze invernali/le sciistiche, la settimana bianca"
+    ],
+    [
+     "zoo",
+     "lo zoo, il parco zoologico"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-44",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Weather > Foundation tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "bad (weather)",
+     "brutto"
+    ],
+    [
+     "Bright",
+     "soleggiato, (fa) bel tempo"
+    ],
+    [
+     "climate",
+     "il clima"
+    ],
+    [
+     "Cloud",
+     "la nuvola"
+    ],
+    [
+     "(it is) cloudy",
+     "(è) nuvoloso"
+    ],
+    [
+     "(it is) cold",
+     "(fa) freddo"
+    ],
+    [
+     "degree (temperature)",
+     "il grado"
+    ],
+    [
+     "Dry",
+     "secco/a"
+    ],
+    [
+     "Fog",
+     "la nebbia"
+    ],
+    [
+     "(it is) foggy",
+     "nebbioso, c'è nebbia"
+    ],
+    [
+     "heat",
+     "il calore"
+    ],
+    [
+     "highest temperature",
+     "la temperatura più alta"
+    ],
+    [
+     "(it is) hot",
+     "(fa) caldo"
+    ],
+    [
+     "(in the) east, eastern",
+     "(a) est/(a) oriente, orientale"
+    ],
+    [
+     "(in the) north, northern",
+     "(a/nel) nord/(nel) settentrione, settentrionale"
+    ],
+    [
+     "(in the) south, southern",
+     "(a/nel) sud/(nel) meridione, meridionale"
+    ],
+    [
+     "(in the) west, western",
+     "(a) ovest/(a) oriente, orientale"
+    ],
+    [
+     "it is freezing",
+     "fa freddissimo, è gelido"
+    ],
+    [
+     "it is lightning",
+     "lampeggia"
+    ],
+    [
+     "it is raining",
+     "piove"
+    ],
+    [
+     "it is snowing",
+     "nevica"
+    ],
+    [
+     "it is thundering",
+     "tuona"
+    ],
+    [
+     "lightining",
+     "il lampo"
+    ],
+    [
+     "lowest temperature",
+     "la temperatura più bassa"
+    ],
+    [
+     "mist",
+     "la foschia"
+    ],
+    [
+     "nice (weather)",
+     "bello (bel tempo)"
+    ],
+    [
+     "overcast",
+     "coperto, nuvoloso"
+    ],
+    [
+     "rain",
+     "la pioggia"
+    ],
+    [
+     "season",
+     "la stagione"
+    ],
+    [
+     "sky",
+     "il cielo"
+    ],
+    [
+     "snow",
+     "la neve"
+    ],
+    [
+     "storm, thunderstorm",
+     "la tempesta, il temporale"
+    ],
+    [
+     "sun",
+     "il sole"
+    ],
+    [
+     "sunny, the sun is shining",
+     "soleggiato, c’è il sole"
+    ],
+    [
+     "thunder",
+     "il tuono"
+    ],
+    [
+     "to change",
+     "cambiare"
+    ],
+    [
+     "to freeze",
+     "gelare"
+    ],
+    [
+     "to rain",
+     "piovere"
+    ],
+    [
+     "to shine",
+     "brillare"
+    ],
+    [
+     "to snow",
+     "nevicare"
+    ],
+    [
+     "weather",
+     "tempo (meteorologico)"
+    ],
+    [
+     "weather forecast, weather report",
+     "le previsioni del tempo, le previsioni meteo"
+    ],
+    [
+     "wind",
+     "il vento"
+    ],
+    [
+     "(it is) windy",
+     "ventoso (c’è vento)"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-45",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Weather > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "average temperature",
+     "la temperatura media"
+    ],
+    [
+     "bright spell",
+     "la schiarita"
+    ],
+    [
+     "changeable",
+     "variabile"
+    ],
+    [
+     "hail",
+     "la grandine"
+    ],
+    [
+     "misty",
+     "nebbioso/a"
+    ],
+    [
+     "rainy",
+     "piovoso/a"
+    ],
+    [
+     "shower (rain)",
+     "l'acquazzone"
+    ],
+    [
+     "stormy",
+     "temporalesco/a"
+    ],
+    [
+     "to brighten up",
+     "rischiararsi"
+    ],
+    [
+     "to hail",
+     "grandinare"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-46",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Directions",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "are you going on foot/in a car?",
+     "vai/va a piedi/in macchin a?"
+    ],
+    [
+     "as far as",
+     "fino a"
+    ],
+    [
+     "continue",
+     "continua/continui"
+    ],
+    [
+     "cross (over)",
+     "attraversa/attraversi"
+    ],
+    [
+     "go straight on",
+     "va/vada sempre dritto"
+    ],
+    [
+     "high street/main street",
+     "strada principale"
+    ],
+    [
+     "how do I get to?",
+     "per andare a…?"
+    ],
+    [
+     "it is 100 metres away",
+     "è a 100 metri (di distanza)"
+    ],
+    [
+     "it is very close",
+     "è molto vicino"
+    ],
+    [
+     "take the first road on the left",
+     "prendi/prenda la prima a sinistra"
+    ],
+    [
+     "turn left",
+     "gira/giri a sinistra"
+    ],
+    [
+     "turn right",
+     "gira/giri a destra"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-47",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Dealing with problems > Foundation tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "Address",
+     "l'indirizzo"
+    ],
+    [
+     "Bill",
+     "il conto"
+    ],
+    [
+     "bill (invoice)",
+     "la fattura"
+    ],
+    [
+     "Breakdown",
+     "guasto"
+    ],
+    [
+     "Broken",
+     "rotto/a"
+    ],
+    [
+     "Colour",
+     "il colore"
+    ],
+    [
+     "complaint",
+     "il reclamo"
+    ],
+    [
+     "correct number",
+     "numero corretto/il giusto"
+    ],
+    [
+     "customer",
+     "cliente"
+    ],
+    [
+     "customer service",
+     "il servizio clienti"
+    ],
+    [
+     "damage",
+     "il danno"
+    ],
+    [
+     "delivery",
+     "la consegna"
+    ],
+    [
+     "email address",
+     "l'indirizzo email"
+    ],
+    [
+     "form",
+     "il modulo"
+    ],
+    [
+     "guarantee",
+     "la garanzia"
+    ],
+    [
+     "mistake",
+     "l'errore"
+    ],
+    [
+     "payment method",
+     "il metodo di pagamento"
+    ],
+    [
+     "purse",
+     "il portamonete, il borsellino"
+    ],
+    [
+     "quantity",
+     "la quantità"
+    ],
+    [
+     "receipt",
+     "la ricevuta, lo scontrino"
+    ],
+    [
+     "reduction",
+     "la riduzione"
+    ],
+    [
+     "repair",
+     "la riparazione"
+    ],
+    [
+     "replacement (part)",
+     "(pezzo di) ricambio"
+    ],
+    [
+     "service",
+     "il servizio"
+    ],
+    [
+     "size",
+     "la misura, la taglia"
+    ],
+    [
+     "telephone number",
+     "il numero di telefono"
+    ],
+    [
+     "theft, robbery",
+     "il furto, la rapina"
+    ],
+    [
+     "to complain",
+     "reclamare, protestare"
+    ],
+    [
+     "to deliver",
+     "consegnare"
+    ],
+    [
+     "to exchange",
+     "Cambiare"
+    ],
+    [
+     "to guarantee",
+     "garantire"
+    ],
+    [
+     "to pay",
+     "pagare"
+    ],
+    [
+     "to repair",
+     "riparare"
+    ],
+    [
+     "to replace",
+     "sostituire"
+    ],
+    [
+     "to work, function",
+     "funzionare"
+    ],
+    [
+     "waiting time",
+     "il tempo d'attesa"
+    ],
+    [
+     "wallet",
+     "il portafoglio"
+    ],
+    [
+     "wrong number",
+     "il numero sbagliato"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-48",
+   "label": "Section 2: Topic-specific vocabulary > Theme 2: Local area, holiday and travel > Dealing with problems > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "instructions for use",
+     "le istruzioni per l’uso"
+    ],
+    [
+     "insurance",
+     "l'assicurazione"
+    ],
+    [
+     "progress, improvement",
+     "il progresso, il miglioramento"
+    ],
+    [
+     "to bring back, take back",
+     "portare indietro"
+    ],
+    [
+     "to return/give back",
+     "restituire/rendere"
+    ],
+    [
+     "to insure",
+     "assicurare"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-49",
+   "label": "Section 2: Topic-specific vocabulary > Theme 3: School > Foundation tier > Part 1 (A–P)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "absent",
+     "assente"
+    ],
+    [
+     "A levels (equivalent)",
+     "esame di maturità/il di livello avanzato (GB)"
+    ],
+    [
+     "achievement, performance",
+     "i risultati, il profitto"
+    ],
+    [
+     "answer",
+     "la risposta"
+    ],
+    [
+     "art",
+     "l'arte"
+    ],
+    [
+     "biology",
+     "biologia"
+    ],
+    [
+     "board (blackboard, whiteboard etc)",
+     "la lavagna (tradizionale, lavagna bianca etc)"
+    ],
+    [
+     "book",
+     "il libro"
+    ],
+    [
+     "break",
+     "la pausa, l'intervallo"
+    ],
+    [
+     "calculator",
+     "la calcolatrice, il calcolatore"
+    ],
+    [
+     "canteen",
+     "la mensa"
+    ],
+    [
+     "careers adviser",
+     "consulente di formazione"
+    ],
+    [
+     "caretaker",
+     "custode"
+    ],
+    [
+     "celebrating success",
+     "celebrare/festeggiare unsuccesso/un buon risultato"
+    ],
+    [
+     "changing room",
+     "lo spogliatoio"
+    ],
+    [
+     "chemistry",
+     "la chimica"
+    ],
+    [
+     "choir",
+     "il coro"
+    ],
+    [
+     "class test, assessment",
+     "la verifica, il compito in classe"
+    ],
+    [
+     "classroom",
+     "l'aula, la classe"
+    ],
+    [
+     "clever",
+     "intelligente"
+    ],
+    [
+     "copy, script (exam paper)",
+     "la copia, il testo (d’esame)"
+    ],
+    [
+     "corridor",
+     "il corridoio"
+    ],
+    [
+     "desk",
+     "il banco"
+    ],
+    [
+     "detention",
+     "punizione (alunno trattenuto oltre la fine delle lezioni)"
+    ],
+    [
+     "dictionary",
+     "il dizionario"
+    ],
+    [
+     "drama",
+     "il teatro, il dramma"
+    ],
+    [
+     "drama group, acting group",
+     "il gruppo teatrale, il gruppo di attori"
+    ],
+    [
+     "DT (design technology)",
+     "la grafica computerizzata"
+    ],
+    [
+     "education",
+     "l'istruzione"
+    ],
+    [
+     "English",
+     "l'inglese"
+    ],
+    [
+     "examination",
+     "l'esame"
+    ],
+    [
+     "exchange",
+     "lo scambio"
+    ],
+    [
+     "exercise book",
+     "il quaderno"
+    ],
+    [
+     "exercise, practice",
+     "l'esercizio, la pratica"
+    ],
+    [
+     "experiment",
+     "l'esperimento"
+    ],
+    [
+     "fair",
+     "giusto/a, equo/a"
+    ],
+    [
+     "felt tip",
+     "il pennarello"
+    ],
+    [
+     "first day back at school",
+     "il primo giorno di scuola"
+    ],
+    [
+     "food technology",
+     "la tecnologia alimentare"
+    ],
+    [
+     "foreign languages",
+     "le lingue straniere"
+    ],
+    [
+     "fountain pen",
+     "la penna stilografica"
+    ],
+    [
+     "French",
+     "il francese"
+    ],
+    [
+     "future plans",
+     "i progetti per il futuro"
+    ],
+    [
+     "GCSE equivalent",
+     "l'esame di licenza media"
+    ],
+    [
+     "geography",
+     "la geografia"
+    ],
+    [
+     "German",
+     "il tedesco"
+    ],
+    [
+     "glue",
+     "la colla"
+    ],
+    [
+     "gym / sports hall, gym",
+     "la palestra"
+    ],
+    [
+     "gymnastics",
+     "la ginnastica"
+    ],
+    [
+     "half-term",
+     "la vacanza di metà trimestre"
+    ],
+    [
+     "hardworking",
+     "diligente"
+    ],
+    [
+     "headteacher",
+     "il direttore, la direttrice, preside"
+    ],
+    [
+     "history",
+     "la storia"
+    ],
+    [
+     "humanities",
+     "le materie umanistiche"
+    ],
+    [
+     "(school) holidays",
+     "le vacanze (scolastiche)"
+    ],
+    [
+     "homework",
+     "il compito/i compiti"
+    ],
+    [
+     "ICT",
+     "l'informatica"
+    ],
+    [
+     "Italian",
+     "l'italiano"
+    ],
+    [
+     "kindergarten, nursery school",
+     "la scuola materna, l'asilo"
+    ],
+    [
+     "laboratory",
+     "il laboratorio"
+    ],
+    [
+     "(modern) languages",
+     "le lingue (moderne)"
+    ],
+    [
+     "language lab",
+     "il laboratorio linguistico"
+    ],
+    [
+     "latin",
+     "il latino"
+    ],
+    [
+     "lesson, hour",
+     "la lezione, l'ora"
+    ],
+    [
+     "library",
+     "la biblioteca"
+    ],
+    [
+     "lunch break",
+     "la pausa pranzo"
+    ],
+    [
+     "mark, grade",
+     "il voto"
+    ],
+    [
+     "maths",
+     "la matematica"
+    ],
+    [
+     "media studies",
+     "le scienze della comunicazione"
+    ],
+    [
+     "mixed",
+     "misto/a"
+    ],
+    [
+     "music",
+     "la musica"
+    ],
+    [
+     "oral",
+     "orale"
+    ],
+    [
+     "pad of paper",
+     "il blocco/il bloc-notes"
+    ],
+    [
+     "page",
+     "la pagina"
+    ],
+    [
+     "PE",
+     "l'educazione fisica"
+    ],
+    [
+     "pen",
+     "la penna"
+    ],
+    [
+     "pencil",
+     "la matita"
+    ],
+    [
+     "pencil case",
+     "l'astuccio"
+    ],
+    [
+     "physics",
+     "la fisica"
+    ],
+    [
+     "plan, project",
+     "il piano, il progetto"
+    ],
+    [
+     "playground",
+     "il parco giochi"
+    ],
+    [
+     "present (in school)",
+     "presente (a scuola)"
+    ],
+    [
+     "pressure",
+     "la pressione"
+    ],
+    [
+     "primary school",
+     "scuola primaria/la scuola elementare"
+    ],
+    [
+     "private school",
+     "la scuola privata"
+    ],
+    [
+     "progress",
+     "il progresso"
+    ],
+    [
+     "projector",
+     "il proiettore"
+    ],
+    [
+     "personal and social education (PSE)",
+     "l'educazione civica"
+    ],
+    [
+     "pupil",
+     "alunno/a, allievo/a"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-50",
+   "label": "Section 2: Topic-specific vocabulary > Theme 3: School > Foundation tier > Part 2 (Q–Y)",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "qualification",
+     "la qualifica"
+    ],
+    [
+     "question",
+     "la domanda"
+    ],
+    [
+     "religion, Religious Studies",
+     "la religione"
+    ],
+    [
+     "report",
+     "la pagella, il giudizio"
+    ],
+    [
+     "result",
+     "il risultato"
+    ],
+    [
+     "rubber",
+     "la gomma"
+    ],
+    [
+     "rule",
+     "la regola"
+    ],
+    [
+     "ruler",
+     "il righello"
+    ],
+    [
+     "secondary school",
+     "la scuola secondaria, la scuola media"
+    ],
+    [
+     "school",
+     "la scuola"
+    ],
+    [
+     "school activities",
+     "le attività scolastiche"
+    ],
+    [
+     "school bag",
+     "la cartella"
+    ],
+    [
+     "school book",
+     "il libro scolastico"
+    ],
+    [
+     "school bus",
+     "lo scuolabus"
+    ],
+    [
+     "school day",
+     "il giorno di scuola"
+    ],
+    [
+     "school exchange",
+     "lo scambio (scolastico)"
+    ],
+    [
+     "school event",
+     "evento scolastico"
+    ],
+    [
+     "school group/party",
+     "il gruppo scolastico"
+    ],
+    [
+     "school hall",
+     "il salone della scuola, la sala delle assemblee"
+    ],
+    [
+     "school keeper, caretaker",
+     "custode, bidello/a"
+    ],
+    [
+     "school leaving certificate",
+     "il diploma di maturità"
+    ],
+    [
+     "school report, certificate",
+     "la pagella, il diploma"
+    ],
+    [
+     "school trip",
+     "la gita scolastica"
+    ],
+    [
+     "school year",
+     "l'anno scolastico"
+    ],
+    [
+     "sciences",
+     "le scienze"
+    ],
+    [
+     "scissors",
+     "le forbici"
+    ],
+    [
+     "serious (hardworking)",
+     "serio/a, diligente"
+    ],
+    [
+     "semester",
+     "il semestre"
+    ],
+    [
+     "sharpener",
+     "il temperamatite"
+    ],
+    [
+     "sixth form",
+     "la scuola superiore (ultimi due anni in Gran Bretagna)"
+    ],
+    [
+     "sociology",
+     "la sociologia"
+    ],
+    [
+     "Spanish",
+     "lo spagnolo"
+    ],
+    [
+     "sports field",
+     "il campo sportivo"
+    ],
+    [
+     "staff room",
+     "la sala professori"
+    ],
+    [
+     "state",
+     "lo stato"
+    ],
+    [
+     "state school",
+     "la scuola statale"
+    ],
+    [
+     "strict",
+     "severo/a"
+    ],
+    [
+     "strong, good at (subject)",
+     "bravo/a (in)"
+    ],
+    [
+     "student",
+     "lo studente, la studentessa"
+    ],
+    [
+     "subject",
+     "la materia"
+    ],
+    [
+     "success",
+     "il successo"
+    ],
+    [
+     "successful",
+     "di successo"
+    ],
+    [
+     "summer holidays",
+     "le vacanze estive"
+    ],
+    [
+     "supply teacher, cover teacher",
+     "supplente"
+    ],
+    [
+     "team",
+     "la squadra, il gruppo"
+    ],
+    [
+     "technology",
+     "la tecnologia"
+    ],
+    [
+     "term",
+     "il trimestre"
+    ],
+    [
+     "test",
+     "la prova, la verifica"
+    ],
+    [
+     "tie",
+     "la cravatta"
+    ],
+    [
+     "timetable",
+     "l'orario"
+    ],
+    [
+     "to answer",
+     "rispondere"
+    ],
+    [
+     "to attend (school)",
+     "frequentare"
+    ],
+    [
+     "to calculate",
+     "calcolare"
+    ],
+    [
+     "to carry on",
+     "continuare"
+    ],
+    [
+     "to copy",
+     "copiare"
+    ],
+    [
+     "to correct",
+     "correggere"
+    ],
+    [
+     "to discuss",
+     "discutere"
+    ],
+    [
+     "to draw",
+     "disegnare"
+    ],
+    [
+     "to fail (an exam)",
+     "essere bocciato (a un esame)/non passare (un esame)"
+    ],
+    [
+     "to fill out",
+     "riempire, compilare"
+    ],
+    [
+     "to pass (exam)",
+     "passare/superare (esame)"
+    ],
+    [
+     "to pay attention, to be careful",
+     "fare attenzione, stare attento"
+    ],
+    [
+     "to practise",
+     "fare pratica, esercitarsi"
+    ],
+    [
+     "to read",
+     "leggere"
+    ],
+    [
+     "to repeat",
+     "ripetere"
+    ],
+    [
+     "to repeat a year",
+     "ripetere un anno"
+    ],
+    [
+     "to revise",
+     "ripassare"
+    ],
+    [
+     "to sing",
+     "cantare"
+    ],
+    [
+     "to sit an exam",
+     "sostenere un esame"
+    ],
+    [
+     "to study",
+     "studiare"
+    ],
+    [
+     "to teach",
+     "insegnare"
+    ],
+    [
+     "to understand",
+     "capire"
+    ],
+    [
+     "to work hard",
+     "lavorare sodo, impegnarsi"
+    ],
+    [
+     "training, education",
+     "formazione, istruzione"
+    ],
+    [
+     "type of school",
+     "il tipo, di scuola"
+    ],
+    [
+     "unfair",
+     "ingiusto"
+    ],
+    [
+     "uniform",
+     "la divisa, l'uniforme"
+    ],
+    [
+     "vocational school, technical college",
+     "la scuola professionale, l'istituto tecnico"
+    ],
+    [
+     "weak, bad at (subject)",
+     "non bravo/a, scarso/a in (materia)"
+    ],
+    [
+     "what school is like",
+     "com'è la scuola"
+    ],
+    [
+     "worksheet",
+     "il foglio (di lavoro)"
+    ],
+    [
+     "yr 7",
+     "prima media (anno 7)"
+    ],
+    [
+     "yr 8",
+     "seconda media (anno 8)"
+    ],
+    [
+     "yr 9",
+     "terza media (anno 9)"
+    ],
+    [
+     "yr 10",
+     "primo anno della scuola superiore (anno 10)"
+    ],
+    [
+     "yr 11",
+     "secondo anno della scuola superiore (anno 11)"
+    ],
+    [
+     "yr 12",
+     "terzo anno della scuola superiore (anno12)"
+    ],
+    [
+     "yr 13",
+     "quarto anno della scuola superiore (anno13)"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-51",
+   "label": "Section 2: Topic-specific vocabulary > Theme 3: School > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "ballpoint pen",
+     "la penna a sfera"
+    ],
+    [
+     "biology",
+     "la biologia"
+    ],
+    [
+     "boarding school",
+     "il collegio"
+    ],
+    [
+     "business studies",
+     "gli studi aziendali"
+    ],
+    [
+     "class register",
+     "il registro di classe"
+    ],
+    [
+     "core/compulsory subject",
+     "la materia obbligatoria"
+    ],
+    [
+     "degree (university)",
+     "la laurea (universitaria)"
+    ],
+    [
+     "distance (i.e. distance learning)",
+     "a distanza"
+    ],
+    [
+     "earphones",
+     "gli auricolari, le cuffie"
+    ],
+    [
+     "economics",
+     "l'economia"
+    ],
+    [
+     "essay",
+     "il tema"
+    ],
+    [
+     "final exam",
+     "l'esame finale"
+    ],
+    [
+     "foreign language assistant",
+     "assistente di lingua straniera"
+    ],
+    [
+     "gifted",
+     "dotato/a"
+    ],
+    [
+     "headphones",
+     "la cuffia"
+    ],
+    [
+     "ink cartridge",
+     "la cartuccia d’inchiostro"
+    ],
+    [
+     "meeting, discussion",
+     "l'incontro, la riunione, la discussione"
+    ],
+    [
+     "necessary",
+     "necessario/a"
+    ],
+    [
+     "optional (subject)",
+     "facoltativo/a"
+    ],
+    [
+     "Permission",
+     "il permesso"
+    ],
+    [
+     "physics and chemistry",
+     "la fisica, l'e chimica"
+    ],
+    [
+     "pressure",
+     "la pressione"
+    ],
+    [
+     "pronunciation",
+     "la pronuncia"
+    ],
+    [
+     "sociology",
+     "la sociologia"
+    ],
+    [
+     "studies",
+     "gli studi"
+    ],
+    [
+     "supervisor",
+     "il supervisore"
+    ],
+    [
+     "text book",
+     "il libro di testo"
+    ],
+    [
+     "to agree (with) something",
+     "essere d'accordo su qs"
+    ],
+    [
+     "to ask a question",
+     "fare una domanda"
+    ],
+    [
+     "to be cancelled (lessons)",
+     "essere cancellato"
+    ],
+    [
+     "to copy",
+     "copiare"
+    ],
+    [
+     "to drop a subject",
+     "lasciare una materia"
+    ],
+    [
+     "to explain",
+     "spiegare"
+    ],
+    [
+     "to follow",
+     "seguire"
+    ],
+    [
+     "to have a detention",
+     "avere una punizione"
+    ],
+    [
+     "to improve (one’s knowledge/skills in)",
+     "migliorare (la propria conoscenza/le proprie competenze in)"
+    ],
+    [
+     "to move up (to the next form/year)",
+     "passare (alla classe/all'/anno successivo)"
+    ],
+    [
+     "to pronounce",
+     "pronunciare"
+    ],
+    [
+     "to skive/to skip/bunk lessons",
+     "saltare le lezioni"
+    ],
+    [
+     "to spell",
+     "scrivere"
+    ],
+    [
+     "to teach",
+     "insegnare"
+    ],
+    [
+     "to translate",
+     "tradurre"
+    ],
+    [
+     "training centre",
+     "il centro di formazione"
+    ],
+    [
+     "translation",
+     "la traduzione"
+    ],
+    [
+     "university",
+     "l'università"
+    ],
+    [
+     "waste of time",
+     "la perdita di tempo"
+    ],
+    [
+     "(to do a) written punishment, lines",
+     "il compito (scritto) di punizione"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-52",
+   "label": "Section 2: Topic-specific vocabulary > Theme 4: Future aspirations, study and work > Foundation tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "actor, actress",
+     "l'attore, l'attrice"
+    ],
+    [
+     "advertisement",
+     "l'annuncio, l'inserzione, la pubblicità"
+    ],
+    [
+     "air hostess/air steward",
+     "assistente di volo, l'hostess, lo steward"
+    ],
+    [
+     "ambition",
+     "l'ambizione"
+    ],
+    [
+     "answerphone",
+     "la segreteria telefonica"
+    ],
+    [
+     "apprenticeship",
+     "l'apprendistato"
+    ],
+    [
+     "architect",
+     "l'architetto"
+    ],
+    [
+     "artist",
+     "artista"
+    ],
+    [
+     "aspiration",
+     "l'aspirazione"
+    ],
+    [
+     "badly paid",
+     "mal pagato/a"
+    ],
+    [
+     "baker",
+     "fornaio/a, panettiere/a"
+    ],
+    [
+     "beyond the classroom",
+     "al di fuori della classe"
+    ],
+    [
+     "builder",
+     "il costruttore, l'imprenditore edile"
+    ],
+    [
+     "building relationships",
+     "instaurare relazioni"
+    ],
+    [
+     "business/shop",
+     "l'impresa, il negozio"
+    ],
+    [
+     "busy",
+     "impegnato/a, occupato/a"
+    ],
+    [
+     "butcher",
+     "macellaio/a"
+    ],
+    [
+     "Career",
+     "la carriera"
+    ],
+    [
+     "cashier",
+     "cassiere/a"
+    ],
+    [
+     "charity",
+     "l'associazione di beneficenza, l'ente di beneficenza"
+    ],
+    [
+     "civil servant",
+     "funzionario/a statale, , impiegato/a statale"
+    ],
+    [
+     "coffee (tea/lunch) break",
+     "pausa caffè (tè/pranzo)"
+    ],
+    [
+     "colleague",
+     "collega"
+    ],
+    [
+     "computer science",
+     "informatica di beneficenza"
+    ],
+    [
+     "computer scientist",
+     "l'informatico (tecnico)"
+    ],
+    [
+     "conference",
+     "conferenza di beneficenza"
+    ],
+    [
+     "cook",
+     "cuoco/a"
+    ],
+    [
+     "degree (university)",
+     "la laurea (universitaria)"
+    ],
+    [
+     "dentist",
+     "dentista"
+    ],
+    [
+     "designer",
+     "progettista"
+    ],
+    [
+     "doctor",
+     "il dottore, la dottoressa"
+    ],
+    [
+     "drama",
+     "il teatro, il dramma, l'opera drammatica"
+    ],
+    [
+     "dream",
+     "il sogno"
+    ],
+    [
+     "driver",
+     "conducente, autista, macchinista"
+    ],
+    [
+     "educational",
+     "didattico/a, formativo/a"
+    ],
+    [
+     "electrician",
+     "elettricista"
+    ],
+    [
+     "(bank) employee",
+     "impiegato/a di banca, bancario/a"
+    ],
+    [
+     "employer",
+     "il datore di lavoro"
+    ],
+    [
+     "employment",
+     "l'impiego, il lavoro, l'occupazione"
+    ],
+    [
+     "engineer",
+     "l'ingegnere, il tecnico"
+    ],
+    [
+     "experienced",
+     "esperto/a"
+    ],
+    [
+     "farmer",
+     "l'agricoltore"
+    ],
+    [
+     "farm worker",
+     "il bracciante agricolo"
+    ],
+    [
+     "fashion",
+     "la moda"
+    ],
+    [
+     "file",
+     "il dossier, la pratica, il file"
+    ],
+    [
+     "fireman",
+     "il vigile del fuoco, il pompiere"
+    ],
+    [
+     "folder",
+     "la cartella"
+    ],
+    [
+     "form",
+     "il modulo"
+    ],
+    [
+     "further study",
+     "gli studi ulteriori"
+    ],
+    [
+     "future",
+     "il futuro"
+    ],
+    [
+     "interview (job)",
+     "il colloquio (di lavoro)"
+    ],
+    [
+     "interview (TV or magazine)",
+     "l'intervista (TV o rivista)"
+    ],
+    [
+     "job / work",
+     "il lavoro, l'occupazione"
+    ],
+    [
+     "journalist",
+     "giornalista"
+    ],
+    [
+     "language",
+     "la lingua"
+    ],
+    [
+     "manager",
+     "il manager, responsabile, dirigente"
+    ],
+    [
+     "marketing",
+     "il marketing, la commercializzazione"
+    ],
+    [
+     "mechanic",
+     "il meccanico"
+    ],
+    [
+     "meeting",
+     "la riunione, l'incontro"
+    ],
+    [
+     "message",
+     "il messaggio"
+    ],
+    [
+     "musician",
+     "musicista"
+    ],
+    [
+     "nurse",
+     "infermiere/a"
+    ],
+    [
+     "part time",
+     "part-time, a tempo parziale"
+    ],
+    [
+     "per hour",
+     "l'orario, per ora"
+    ],
+    [
+     "pharmacist",
+     "farmacista"
+    ],
+    [
+     "plan, project",
+     "il piano, il progetto"
+    ],
+    [
+     "planned",
+     "programmato/a, pianificato/a"
+    ],
+    [
+     "plumber",
+     "l'idraulico"
+    ],
+    [
+     "poet",
+     "poeta"
+    ],
+    [
+     "police officer",
+     "il poliziotto, la poliziotta"
+    ],
+    [
+     "profession",
+     "la professione"
+    ],
+    [
+     "programmer",
+     "il programmatore, la programmatrice"
+    ],
+    [
+     "sales representative, rep",
+     "rappresentante, il venditore, la venditrice"
+    ],
+    [
+     "salary",
+     "il salario"
+    ],
+    [
+     "sewing, tailoring",
+     "il cucito, la sartoria"
+    ],
+    [
+     "situation wanted",
+     "la domande di impiego"
+    ],
+    [
+     "skills",
+     "le abilità, le competenze"
+    ],
+    [
+     "society/company",
+     "la società, l'azienda, la ditta"
+    ],
+    [
+     "student",
+     "lo studente, la studentessa"
+    ],
+    [
+     "study",
+     "lo studio"
+    ],
+    [
+     "teacher",
+     "insegnante, il professore, la professoressa, docente"
+    ],
+    [
+     "teacher (primary)",
+     "maestro/a"
+    ],
+    [
+     "technician",
+     "il tecnico"
+    ],
+    [
+     "telephone call",
+     "la telefonata"
+    ],
+    [
+     "terms of employment",
+     "le condizioni d’impiego"
+    ],
+    [
+     "to apply for a job",
+     "fare domanda (di lavoro), candidarsi per un lavoro"
+    ],
+    [
+     "to cut, cut off (phone)",
+     "tagliare, cadere (la linea)"
+    ],
+    [
+     "to dial the number",
+     "fare il numero"
+    ],
+    [
+     "to do a course",
+     "fare un corso"
+    ],
+    [
+     "to fill in a form",
+     "compilare un modulo"
+    ],
+    [
+     "to file",
+     "archiviare"
+    ],
+    [
+     "to hang up",
+     "attaccare"
+    ],
+    [
+     "to organise",
+     "organizzare"
+    ],
+    [
+     "to print",
+     "stampare"
+    ],
+    [
+     "to represent",
+     "rappresentare"
+    ],
+    [
+     "to study",
+     "studiare"
+    ],
+    [
+     "training",
+     "la formazione"
+    ],
+    [
+     "travel agency",
+     "l'agenzia di viaggi"
+    ],
+    [
+     "unemployment",
+     "la disoccupazione"
+    ],
+    [
+     "university",
+     "l'università"
+    ],
+    [
+     "voluntarily/without pay/as a volunteer",
+     "su base volontaria/come volontario"
+    ],
+    [
+     "volunteering",
+     "il volontariato"
+    ],
+    [
+     "waiter/waitress",
+     "il cameriere, la cameriera"
+    ],
+    [
+     "well paid",
+     "ben pagato/a"
+    ],
+    [
+     "work experience",
+     "l'esperienza di lavoro"
+    ]
+   ]
+  },
+  {
+   "id": "it-gcse-edexcel-53",
+   "label": "Section 2: Topic-specific vocabulary > Theme 4: Future aspirations, study and work > Higher tier",
+   "nativeLang": "en",
+   "targetLang": "it",
+   "pairs": [
+    [
+     "(data) file",
+     "il file (dati)"
+    ],
+    [
+     "aim, goal",
+     "lo scopo, l'obiettivo"
+    ],
+    [
+     "to apply at/go to/ask at reception",
+     "informarsi presso/rivolgersi a/domandare alla reception"
+    ],
+    [
+     "apply, enrol",
+     "fare domanda, iscriversi"
+    ],
+    [
+     "appointment",
+     "l'appuntamento"
+    ],
+    [
+     "apprentice",
+     "apprendista"
+    ],
+    [
+     "charity sale (e.g. bake sale)",
+     "vendita di beneficenza (es., vendita di dolci per beneficenza)"
+    ],
+    [
+     "data base",
+     "il database"
+    ],
+    [
+     "enclosed",
+     "allegato/a"
+    ],
+    [
+     "hard disk",
+     "il disco fisso, l'hard disk"
+    ],
+    [
+     "higher education",
+     "l'istruzione superiore"
+    ],
+    [
+     "impression",
+     "l'impressione"
+    ],
+    [
+     "in aid of",
+     "a sostegno di"
+    ],
+    [
+     "internship",
+     "lo stage, il tirocinio"
+    ],
+    [
+     "job advert, vacancy",
+     "l'annuncio di lavoro, il posto di lavoro"
+    ],
+    [
+     "job, position",
+     "il lavoro, l'impiego, la posizione"
+    ],
+    [
+     "key (on keyboard)",
+     "il tasto (su tastiera)"
+    ],
+    [
+     "keyboard",
+     "la tastiera"
+    ],
+    [
+     "law (study of the subject)",
+     "la legge"
+    ],
+    [
+     "letter of application",
+     "la lettera di domanda"
+    ],
+    [
+     "link",
+     "il collegamento, il link"
+    ],
+    [
+     "medicine (study of the subject)",
+     "la medicina"
+    ],
+    [
+     "memory card",
+     "la scheda di memoria"
+    ],
+    [
+     "mouse",
+     "il mouse"
+    ],
+    [
+     "printer",
+     "la stampante"
+    ],
+    [
+     "profession, job, occupation",
+     "la professione, il lavoro, l'occupazione"
+    ],
+    [
+     "promotion prospects",
+     "le prospettive di promozione"
+    ],
+    [
+     "qualification",
+     "la qualifica"
+    ],
+    [
+     "qualified",
+     "qualificato/a"
+    ],
+    [
+     "school education",
+     "l'istruzione scolastica"
+    ],
+    [
+     "signature",
+     "la firma"
+    ],
+    [
+     "success",
+     "il successo"
+    ],
+    [
+     "successful",
+     "di successo"
+    ],
+    [
+     "teaching, education (as a subject)",
+     "l'insegnamento, l'istruzione"
+    ],
+    [
+     "to enclose, to attach",
+     "allegare"
+    ],
+    [
+     "to introduce oneself",
+     "presentarsi"
+    ],
+    [
+     "to send",
+     "mandare, inviare"
+    ],
+    [
+     "to volunteer",
+     "lavorare come volontario"
+    ],
+    [
+     "touch screen",
+     "touch screen"
+    ],
+    [
+     "underscore",
+     "il trattino basso"
+    ],
+    [
+     "university",
+     "l'università"
+    ],
+    [
+     "voluntary work",
+     "il volontariato"
+    ],
+    [
+     "volunteer",
+     "il volontario"
+    ],
+    [
+     "webmail",
+     "la webmail"
+    ],
+    [
+     "word processing",
+     "il word processing, l'elaborazione testi"
+    ]
+   ]
+  }
+ ]
+}

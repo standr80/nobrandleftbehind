@@ -70,6 +70,17 @@ export const LIBRARIES: LibraryMeta[] = [
     deckCount: 12,
     wordCount: 244,
   },
+  {
+    id: "it-gcse-edexcel",
+    title: "GCSE Italian (Edexcel)",
+    description:
+      "The Pearson Edexcel GCSE Italian (1IN0) vocabulary list — high-frequency language, then topic vocabulary by theme, with Foundation and Higher tiers as separate decks.",
+    nativeLang: "en",
+    targetLang: "it",
+    manifestUrl: "/repeatafterme/library/it-gcse-edexcel.json",
+    deckCount: 53,
+    wordCount: 2476,
+  },
 ];
 
 // ---------- podcasts ----------
