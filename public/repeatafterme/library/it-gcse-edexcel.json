@@ -31,7 +31,7 @@
      "permettere"
     ],
     [
-     "to answer/to reply",
+     "to answer, to reply",
      "rispondere"
     ],
     [
@@ -48,7 +48,7 @@
     ],
     [
      "to ask",
-     "chiedere/domandare"
+     "chiedere, domandare"
     ],
     [
      "to ask a question",
@@ -72,7 +72,7 @@
     ],
     [
      "to be about to (do)",
-     "stare per (fare)"
+     "stare per fare"
     ],
     [
      "to be born",
@@ -84,11 +84,11 @@
     ],
     [
      "to be careful",
-     "stare attento/fare attenzione"
+     "stare attento, fare attenzione"
     ],
     [
-     "to be hot/cold",
-     "avere caldo/freddo"
+     "to be hot, to be cold",
+     "avere caldo, avere freddo"
     ],
     [
      "to be hungry",
@@ -100,7 +100,7 @@
     ],
     [
      "to be interested in",
-     "interessarsi a/essere interessato a"
+     "interessarsi a, essere interessato a"
     ],
     [
      "to be keen to",
@@ -108,11 +108,11 @@
     ],
     [
      "to be located",
-     "trovarsi/essere situato"
+     "trovarsi, essere situato"
     ],
     [
      "to be lucky",
-     "essere fortunato/avere fortuna"
+     "essere fortunato, avere fortuna"
     ],
     [
      "to be sleepy",
@@ -128,19 +128,19 @@
     ],
     [
      "to borrow",
-     "prendere in prestito/prestare"
+     "prendere in prestito, prestare"
     ],
     [
      "to break",
      "rompere"
     ],
     [
-     "to bring / to carry",
+     "to bring, to carry",
      "portare"
     ],
     [
      "to brush (teeth, hair)",
-     "spazzolarsi (i denti, i capelli)"
+     "spazzolarsi i denti, spazzolarsi i capelli"
     ],
     [
      "to buy",
@@ -176,10 +176,10 @@
     ],
     [
      "to click",
-     "cliccare/fare clic"
+     "cliccare, fare clic"
     ],
     [
-     "to climb/go up",
+     "to climb, to go up",
      "salire, arrampicarsi"
     ],
     [
@@ -187,7 +187,7 @@
      "chiudere"
     ],
     [
-     "to collide/to crash",
+     "to collide, to crash",
      "scontrarsi"
     ],
     [
@@ -203,7 +203,7 @@
      "contattare"
     ],
     [
-     "to continue/carry on",
+     "to continue, to carry on",
      "continuare"
     ],
     [
@@ -279,7 +279,7 @@
      "disegnare"
     ],
     [
-     "to dress / to get dressed",
+     "to dress, to get dressed",
      "vestirsi"
     ],
     [
@@ -303,12 +303,12 @@
      "divertirsi"
     ],
     [
-     "to enter/go in",
+     "to enter, to go in",
      "entrare"
     ],
     [
      "to escape",
-     "scappare/fuggire"
+     "scappare, fuggire"
     ],
     [
      "to explain",
@@ -320,7 +320,7 @@
     ],
     [
      "to fail (an exam)",
-     "essere bocciato (in un esame)"
+     "essere bocciato in un esame"
     ],
     [
      "to fall",
@@ -336,7 +336,7 @@
     ],
     [
      "to feel",
-     "sentire/sentirsi"
+     "sentire, sentirsi"
     ],
     [
      "to fill",
@@ -344,7 +344,7 @@
     ],
     [
      "to fill out (a form)",
-     "riempire (un modulo)"
+     "riempire un modulo"
     ]
    ]
   },
@@ -372,15 +372,15 @@
     ],
     [
      "to forget",
-     "dimenticare/dimenticarsi"
+     "dimenticare, dimenticarsi"
     ],
     [
      "to forgive",
      "perdonare"
     ],
     [
-     "to get a good/bad mark",
-     "prendere un bel/brutto voto"
+     "to get a good mark, to get a bad mark",
+     "prendere un bel voto, prendere un brutto voto"
     ],
     [
      "to get angry",
@@ -416,7 +416,7 @@
     ],
     [
      "to go down, get out of (bus, car, train)",
-     "scendere (da)"
+     "scendere da"
     ],
     [
      "to go for a walk",
@@ -428,7 +428,7 @@
     ],
     [
      "to go shopping",
-     "andare a fare shopping/fare compere"
+     "andare a fare shopping, fare compere"
     ],
     [
      "to go to bed",
@@ -436,11 +436,11 @@
     ],
     [
      "to go up, get onto (bus, car, train)",
-     "salire (su)"
+     "salire su"
     ],
     [
-     "to harm/damage",
-     "fare male a/danneggiare"
+     "to harm, damage",
+     "fare male a, danneggiare"
     ],
     [
      "to hate",
@@ -463,7 +463,7 @@
      "pranzare"
     ],
     [
-     "to have to/must",
+     "to have to, must",
      "dovere"
     ],
     [
@@ -532,7 +532,7 @@
     ],
     [
      "to knock, hit",
-     "bussare (alla porta), colpire"
+     "bussare alla porta, colpire"
     ],
     [
      "to know (a fact)",
@@ -555,8 +555,8 @@
      "ridere"
     ],
     [
-     "to lay/to clear the table",
-     "apparecchiare/sparecchiare (la tavola)"
+     "to lay the table, to clear the table",
+     "apparecchiare la tavola, sparecchiare la tavola"
     ],
     [
      "to learn",
@@ -572,7 +572,7 @@
     ],
     [
      "to lend",
-     "prestare/dare in prestito"
+     "prestare, dare in prestito"
     ],
     [
      "to light, turn on",
@@ -595,7 +595,7 @@
      "abitare"
     ],
     [
-     "to look after/mind (child, dog)",
+     "to look after, to mind (a child or dog)",
      "prendersi cura di, occuparsi"
     ],
     [
@@ -607,7 +607,7 @@
      "assomigliare"
     ],
     [
-     "to lose / to miss (train, bus etc)",
+     "to lose, to miss (train, bus etc)",
      "perdere"
     ],
     [
@@ -623,8 +623,8 @@
      "dirigere, gestire"
     ],
     [
-     "to mean/to signify",
-     "significare/voler dire"
+     "to mean, to signify",
+     "significare, voler dire"
     ],
     [
      "to meet",
@@ -664,7 +664,7 @@
     ],
     [
      "to pass (an exam)",
-     "passare/superare un esame"
+     "passare un esame, superare un esame"
     ],
     [
      "to persuade",
@@ -703,7 +703,7 @@
      "produrre"
     ],
     [
-     "to pull / to throw",
+     "to pull, to throw",
      "tirare"
     ],
     [
@@ -748,11 +748,11 @@
     ],
     [
      "to remember",
-     "ricordare/ricordarsi"
+     "ricordare, ricordarsi"
     ],
     [
-     "to rent/to hire",
-     "affittare/noleggiare"
+     "to rent, to hire",
+     "affittare, noleggiare"
     ],
     [
      "to repair",
@@ -767,7 +767,7 @@
      "sostituire"
     ],
     [
-     "to reserve/to book",
+     "to reserve, to book",
      "prenotare"
     ],
     [
@@ -776,19 +776,19 @@
     ],
     [
      "to return, to go back",
-     "tornare/ritornare"
+     "tornare, ritornare"
     ],
     [
      "to revise",
      "ripassare"
     ],
     [
-     "to ride a bicycle/a horse",
-     "andare in bicicletta/a cavallo"
+     "to ride a bicycle, to ride a horse",
+     "andare in bicicletta, andare a cavallo"
     ],
     [
      "to ring",
-     "chiamare (al telefono), suonare"
+     "chiamare al telefono, suonare"
     ],
     [
      "to run",
@@ -875,11 +875,11 @@
      "passare"
     ],
     [
-     "to start/to begin",
-     "cominciare/iniziare"
+     "to start, to begin",
+     "cominciare, iniziare"
     ],
     [
-     "to stay/to remain",
+     "to stay, to remain",
      "stare, restare, rimanere"
     ],
     [
@@ -931,7 +931,7 @@
      "fare fotografie"
     ],
     [
-     "to tell/recount",
+     "to tell, recount",
      "raccontare"
     ],
     [
@@ -1040,7 +1040,7 @@
    "pairs": [
     [
      "active",
-     "attivo/a"
+     "attivo, attiva"
     ],
     [
      "alike, similar",
@@ -1048,11 +1048,11 @@
     ],
     [
      "all",
-     "tutto/a"
+     "tutto, tutta"
     ],
     [
      "angry",
-     "arrabbiato/a"
+     "arrabbiato, arrabbiata"
     ],
     [
      "awful",
@@ -1060,43 +1060,43 @@
     ],
     [
      "beautiful",
-     "bello/a"
+     "bello, bella"
     ],
     [
-     "big / great / large",
+     "big, great, large",
      "grande"
     ],
     [
      "boring",
-     "noioso/a"
+     "noioso, noiosa"
     ],
     [
      "brave",
-     "coraggioso/a"
+     "coraggioso, coraggiosa"
     ],
     [
      "broken",
-     "rotto/a"
+     "rotto, rotta"
     ],
     [
      "clean",
-     "pulito/a"
+     "pulito, pulita"
     ],
     [
      "close (nearby)",
-     "vicino/a"
+     "vicino, vicina"
     ],
     [
      "closed",
-     "chiuso/a"
+     "chiuso, chiusa"
     ],
     [
      "comfortable",
-     "comodo/a"
+     "comodo, comoda"
     ],
     [
      "delicious",
-     "delizioso/a"
+     "delizioso, deliziosa"
     ],
     [
      "difficult",
@@ -1104,11 +1104,11 @@
     ],
     [
      "dirty",
-     "sporco/a"
+     "sporco, sporca"
     ],
     [
      "disgusting",
-     "disgustoso/a, schifoso/a"
+     "disgustoso, disgustosa, schifoso, schifosa"
     ],
     [
      "easy",
@@ -1116,7 +1116,7 @@
     ],
     [
      "expensive",
-     "caro/a, costoso/a"
+     "caro, cara, costoso, costosa"
     ],
     [
      "exciting",
@@ -1124,39 +1124,39 @@
     ],
     [
      "fabulous",
-     "favoloso/a"
+     "favoloso, favolosa"
     ],
     [
      "fair",
-     "giusto/a"
+     "giusto, giusta"
     ],
     [
      "false",
-     "falso/a"
+     "falso, falsa"
     ],
     [
      "famous",
-     "famoso/a"
+     "famoso, famosa"
     ],
     [
      "fantastic",
-     "fantastico/a"
+     "fantastico, fantastica"
     ],
     [
      "fashionable",
-     "alla moda/di moda"
+     "alla moda, di moda"
     ],
     [
      "fast",
-     "veloce, rapido/a"
+     "veloce, rapido, rapida"
     ],
     [
      "fat",
-     "grasso/a"
+     "grasso, grassa"
     ],
     [
      "favourite",
-     "preferito/a"
+     "preferito, preferita"
     ],
     [
      "flexible",
@@ -1164,11 +1164,11 @@
     ],
     [
      "free (at no cost)",
-     "gratuito/a, gratis"
+     "gratuito, gratuita, gratis"
     ],
     [
      "free (unoccupied, available)",
-     "libero/a, disponibile"
+     "libero, libera, disponibile"
     ],
     [
      "friendly",
@@ -1176,47 +1176,47 @@
     ],
     [
      "frightening",
-     "spaventoso/a"
+     "spaventoso, spaventosa"
     ],
     [
      "full",
-     "pieno/a"
+     "pieno, piena"
     ],
     [
-     "funny/entertaining/amusing",
+     "funny, entertaining, amusing",
      "divertente"
     ],
     [
      "funny (comical)",
-     "buffo/a, comico/a"
+     "buffo, buffa, comico, comica"
     ],
     [
      "generous",
-     "generoso/a"
+     "generoso, generosa"
     ],
     [
      "good",
-     "buono/a"
+     "buono, buona"
     ],
     [
      "good (well-behaved, good at something)",
-     "bravo/a"
+     "bravo, brava"
     ],
     [
      "grateful",
-     "grato/a"
+     "grato, grata"
     ],
     [
      "great (marvellous)",
-     "stupendo/a, fantastico/a"
+     "stupendo, stupenda, fantastico, fantastica"
     ],
     [
      "happy, cheerful",
-     "felice, allegro/a"
+     "felice, allegro, allegra"
     ],
     [
      "hard",
-     "duro/a"
+     "duro, dura"
     ],
     [
      "hardworking",
@@ -1224,7 +1224,7 @@
     ],
     [
      "healthy",
-     "sano/a"
+     "sano, sana"
     ],
     [
      "heavy",
@@ -1232,15 +1232,15 @@
     ],
     [
      "high, tall",
-     "alto/a"
+     "alto, alta"
     ],
     [
      "honest",
-     "onesto/a"
+     "onesto, onesta"
     ],
     [
      "hot",
-     "caldo/a"
+     "caldo, calda"
     ],
     [
      "ideal",
@@ -1267,56 +1267,56 @@
      "gentile"
     ],
     [
-     "last/latest",
-     "ultimo/a"
+     "last, latest",
+     "ultimo, ultima"
     ],
     [
      "lazy",
-     "pigro/a"
+     "pigro, pigra"
     ],
     [
      "light",
-     "leggero/a"
+     "leggero, leggera"
     ],
     [
      "long",
-     "lungo/a"
+     "lungo, lunga"
     ],
     [
      "lost",
-     "perduto/a, smarrito/a"
+     "perduto, perduta, smarrito, smarrita"
     ],
     [
      "magnificent",
-     "magnifico/a"
+     "magnifico, magnifica"
     ],
     [
      "marvellous",
-     "meraviglioso/a"
+     "meraviglioso, meravigliosa"
     ],
     [
-     "mature / ripe",
-     "maturo/a"
+     "mature, ripe",
+     "maturo, matura"
     ],
     [
      "modern",
-     "moderno/a"
+     "moderno, moderna"
     ],
     [
      "narrow",
-     "stretto/a"
+     "stretto, stretta"
     ],
     [
      "naughty",
-     "cattivo/a"
+     "cattivo, cattiva"
     ],
     [
      "necessary",
-     "necessario/a"
+     "necessario, necessaria"
     ],
     [
      "negative",
-     "negativo/a"
+     "negativo, negativa"
     ]
    ]
   },
@@ -1328,19 +1328,19 @@
    "pairs": [
     [
      "new",
-     "nuovo/a"
+     "nuovo, nuova"
     ],
     [
      "next",
-     "prossimo/a"
+     "prossimo, prossima"
     ],
     [
      "nice, likeable (person)",
-     "simpatico/a"
+     "simpatico, simpatica"
     ],
     [
      "noisy",
-     "rumoroso/a"
+     "rumoroso, rumorosa"
     ],
     [
      "normal",
@@ -1348,11 +1348,11 @@
     ],
     [
      "numerous",
-     "numeroso/a"
+     "numeroso, numerosa"
     ],
     [
      "old",
-     "vecchio/a, (grande)"
+     "vecchio, vecchia, grande"
     ],
     [
      "old (former)",
@@ -1360,11 +1360,11 @@
     ],
     [
      "old fashioned",
-     "antiquato/a, fuori moda"
+     "antiquato, antiquata, fuori moda"
     ],
     [
      "open",
-     "aperto/a"
+     "aperto, aperta"
     ],
     [
      "optimistic",
@@ -1372,23 +1372,23 @@
     ],
     [
      "other",
-     "altro/a"
+     "altro, altra"
     ],
     [
      "own",
-     "proprio/a"
+     "proprio, propria"
     ],
     [
-     "(im)patient",
-     "(im)paziente"
+     "patient, impatient",
+     "paziente, impaziente"
     ],
     [
      "peaceful",
-     "calmo/a, tranquillo/a"
+     "calmo, calma, tranquillo, tranquilla"
     ],
     [
      "perfect",
-     "perfetto/a"
+     "perfetto, perfetta"
     ],
     [
      "pessimistic",
@@ -1396,15 +1396,15 @@
     ],
     [
      "pleased",
-     "contento/a"
+     "contento, contenta"
     ],
     [
      "pleasant",
      "piacevole"
     ],
     [
-     "(im)polite",
-     "(mal)educato/a"
+     "polite, impolite",
+     "educato, educata, maleducato, maleducata"
     ],
     [
      "popular",
@@ -1412,23 +1412,23 @@
     ],
     [
      "positive",
-     "positivo/a"
+     "positivo, positiva"
     ],
     [
      "practical",
-     "pratico/a"
+     "pratico, pratica"
     ],
     [
      "pretty",
-     "carino/a"
+     "carino, carina"
     ],
     [
      "quiet",
-     "tranquillo/a, silenzioso/a"
+     "tranquillo, tranquilla, silenzioso, silenziosa"
     ],
     [
      "ready",
-     "pronto/a"
+     "pronto, pronta"
     ],
     [
      "real",
@@ -1444,15 +1444,15 @@
     ],
     [
      "rich",
-     "ricco/a"
+     "ricco, ricca"
     ],
     [
      "ridiculous",
-     "ridicolo/a"
+     "ridicolo, ridicola"
     ],
     [
      "rotten",
-     "marcio/a"
+     "marcio, marcia"
     ],
     [
      "sad",
@@ -1460,15 +1460,15 @@
     ],
     [
      "safe",
-     "sicuro/a"
+     "sicuro, sicura"
     ],
     [
      "same",
-     "stesso/a"
+     "stesso, stessa"
     ],
     [
      "satisfied",
-     "soddisfatto/a"
+     "soddisfatto, soddisfatta"
     ],
     [
      "selfish",
@@ -1480,35 +1480,35 @@
     ],
     [
      "serious",
-     "serio/a"
+     "serio, seria"
     ],
     [
      "short",
-     "corto/a, basso/a (persona)"
+     "corto, corta, basso, bassa"
     ],
     [
      "shy",
-     "timido/a"
+     "timido, timida"
     ],
     [
      "silent",
-     "silenzioso/a"
+     "silenzioso, silenziosa"
     ],
     [
      "silly, stupid",
-     "stupido/a, sciocco/a"
+     "stupido, stupida, sciocco, sciocca"
     ],
     [
      "slim",
-     "snello/a"
+     "snello, snella"
     ],
     [
      "small",
-     "piccolo/a"
+     "piccolo, piccola"
     ],
     [
      "strict",
-     "severo/a"
+     "severo, severa"
     ],
     [
      "strong",
@@ -1516,31 +1516,31 @@
     ],
     [
      "superb",
-     "superbo/a"
+     "superbo, superba"
     ],
     [
      "surprised",
-     "sorpreso/a"
+     "sorpreso, sorpresa"
     ],
     [
      "talkative",
-     "chiacchierone/a"
+     "chiacchierone, chiacchierona"
     ],
     [
      "thin (person)",
-     "magro/a"
+     "magro, magra"
     ],
     [
      "tidy",
-     "ordinato/a"
+     "ordinato, ordinata"
     ],
     [
      "tired",
-     "stanco/a"
+     "stanco, stanca"
     ],
     [
      "tiring",
-     "faticoso/a, stancante"
+     "faticoso, faticosa, stancante"
     ],
     [
      "traditional",
@@ -1548,15 +1548,15 @@
     ],
     [
      "true",
-     "vero/a"
+     "vero, vera"
     ],
     [
      "typical",
-     "tipico/a"
+     "tipico, tipica"
     ],
     [
      "ugly",
-     "brutto/a"
+     "brutto, brutta"
     ],
     [
      "unbelievable",
@@ -1564,7 +1564,7 @@
     ],
     [
      "unfair",
-     "ingiusto/a"
+     "ingiusto, ingiusta"
     ],
     [
      "unhappy",
@@ -1572,11 +1572,11 @@
     ],
     [
      "unhealthy",
-     "non sano/a, dannoso/a"
+     "non sano, non sana, dannoso, dannosa"
     ],
     [
      "unpleasant (person)",
-     "antipatico/a"
+     "antipatico, antipatica"
     ],
     [
      "useful",
@@ -1588,11 +1588,11 @@
     ],
     [
      "valid",
-     "valido/a"
+     "valido, valida"
     ],
     [
      "valuable",
-     "prezioso/a, di valore"
+     "prezioso, preziosa, di valore"
     ],
     [
      "weak",
@@ -1600,7 +1600,7 @@
     ],
     [
      "worried",
-     "preoccupato/a"
+     "preoccupato, preoccupata"
     ],
     [
      "young",
@@ -1635,7 +1635,7 @@
      "già"
     ],
     [
-     "also/too",
+     "also, too",
      "anche"
     ],
     [
@@ -1664,11 +1664,11 @@
     ],
     [
      "generally",
-     "in generale/generalmente"
+     "in generale, generalmente"
     ],
     [
      "here",
-     "qui/qua"
+     "qui, qua"
     ],
     [
      "immediately",
@@ -1676,7 +1676,7 @@
     ],
     [
      "never",
-     "(non) mai"
+     "mai"
     ],
     [
      "nowhere",
@@ -1731,7 +1731,7 @@
      "immediatamente, subito"
     ],
     [
-     "th ere",
+     "there",
      "là, lì"
     ],
     [
@@ -1776,7 +1776,7 @@
    "pairs": [
     [
      "about, approximately",
-     "su/di/riguardo a, circa"
+     "su, di, riguardo a, circa"
     ],
     [
      "according to",
@@ -1795,16 +1795,16 @@
      "contro"
     ],
     [
-     "among / between",
-     "tra/fra"
+     "among, between",
+     "tra, fra"
     ],
     [
      "around",
-     "intorno (a)"
+     "intorno a"
     ],
     [
      "at (someone’s house)",
-     "a (casa di qn)"
+     "a casa di qualcuno"
     ],
     [
      "at the end of",
@@ -1820,7 +1820,7 @@
     ],
     [
      "behind",
-     "dietro (a)"
+     "dietro a"
     ],
     [
      "during",
@@ -1832,7 +1832,7 @@
     ],
     [
      "far (from)",
-     "lontano (da)"
+     "lontano da"
     ],
     [
      "for, in order to",
@@ -1840,7 +1840,7 @@
     ],
     [
      "from",
-     "da (di)"
+     "da, di"
     ],
     [
      "in",
@@ -1852,7 +1852,7 @@
     ],
     [
      "in the middle (of)",
-     "nel mezzo (di)"
+     "nel mezzo di"
     ],
     [
      "inside",
@@ -1860,15 +1860,15 @@
     ],
     [
      "near",
-     "vicino (a)"
+     "vicino a"
     ],
     [
      "next to",
-     "accanto (a), di fianco (a)"
+     "accanto a, di fianco a"
     ],
     [
      "on",
-     "su (sopra a)"
+     "su, sopra a"
     ],
     [
      "on the corner of",
@@ -1879,8 +1879,8 @@
      "di fronte a"
     ],
     [
-     "outside/out of",
-     "fuori (da)"
+     "outside, out of",
+     "fuori da"
     ],
     [
      "through",
@@ -1908,11 +1908,11 @@
    "pairs": [
     [
      "black",
-     "nero/a"
+     "nero, nera"
     ],
     [
      "blue",
-     "azzurro/a"
+     "azzurro, azzurra"
     ],
     [
      "brown",
@@ -1924,11 +1924,11 @@
     ],
     [
      "chestnut brown",
-     "castano/a"
+     "castano, castana"
     ],
     [
      "dark (hair, skin, colour)",
-     "scuro/a"
+     "scuro, scura"
     ],
     [
      "green",
@@ -1936,11 +1936,11 @@
     ],
     [
      "grey",
-     "grigio/a"
+     "grigio, grigia"
     ],
     [
      "light",
-     "chiaro/a"
+     "chiaro, chiara"
     ],
     [
      "navy-blue",
@@ -1956,7 +1956,7 @@
     ],
     [
      "red",
-     "rosso/a"
+     "rosso, rossa"
     ],
     [
      "violet",
@@ -1964,11 +1964,11 @@
     ],
     [
      "white",
-     "bianco/a"
+     "bianco, bianca"
     ],
     [
      "yellow",
-     "giallo/a"
+     "giallo, gialla"
     ]
    ]
   },
@@ -2068,7 +2068,7 @@
     ],
     [
      "23",
-     "ventitre"
+     "ventitré"
     ],
     [
      "24",
@@ -2103,8 +2103,8 @@
      "trentuno"
     ],
     [
-     "32 etc.",
-     "trentadue etc."
+     "32",
+     "trentadue"
     ],
     [
      "40",
@@ -2136,7 +2136,7 @@
     ],
     [
      "101",
-     "centouno"
+     "centuno"
     ],
     [
      "120",
@@ -2184,43 +2184,43 @@
    "pairs": [
     [
      "first",
-     "primo/a"
+     "primo, prima"
     ],
     [
      "second",
-     "secondo/a"
+     "secondo, seconda"
     ],
     [
      "third",
-     "terzo/a"
+     "terzo, terza"
     ],
     [
      "fourth",
-     "quarto/a"
+     "quarto, quarta"
     ],
     [
      "fifth",
-     "quinto/a"
+     "quinto, quinta"
     ],
     [
      "sixth",
-     "sesto/a"
+     "sesto, sesta"
     ],
     [
      "seventh",
-     "settimo/a"
+     "settimo, settima"
     ],
     [
      "eighth",
-     "ottavo/a"
+     "ottavo, ottava"
     ],
     [
      "ninth",
-     "nono/a"
+     "nono, nona"
     ],
     [
      "tenth",
-     "decimo/a"
+     "decimo, decima"
     ],
     [
      "eleventh",
@@ -2228,11 +2228,11 @@
     ],
     [
      "twelfth (etc.)",
-     "dodicesimo/a (etc.)"
+     "dodicesimo, dodicesima"
     ],
     [
      "twenty first",
-     "ventunesimo/a"
+     "ventunesimo, ventunesima"
     ]
    ]
   },
@@ -2244,11 +2244,11 @@
    "pairs": [
     [
      "a bottle (of)",
-     "una bottiglia (di)"
+     "una bottiglia di"
     ],
     [
      "a box (of)",
-     "una scatola (di)"
+     "una scatola di"
     ],
     [
      "a dozen",
@@ -2256,43 +2256,43 @@
     ],
     [
      "a jar (of)",
-     "un vasetto/barattolo (di)"
+     "un vasetto di, un barattolo di"
     ],
     [
      "a kilo (of)",
-     "un chilo (di)"
+     "un chilo di"
     ],
     [
      "a litre (of)",
-     "un litro (di)"
+     "un litro di"
     ],
     [
      "a little (of)",
-     "un po' (di)"
+     "un po' di"
     ],
     [
      "a packet (of)",
-     "un pacchetto (di)"
+     "un pacchetto di"
     ],
     [
      "a part (of)",
-     "una parte (di)"
+     "una parte di"
     ],
     [
      "a piece (of)",
-     "un pezzo (di)"
+     "un pezzo di"
     ],
     [
      "a quarter (of)",
-     "un quarto (di)"
+     "un quarto di"
     ],
     [
      "a slice (of)",
-     "una fetta (di)"
+     "una fetta di"
     ],
     [
      "a third (of)",
-     "un terzo (di)"
+     "un terzo di"
     ],
     [
      "centilitre",
@@ -2351,8 +2351,8 @@
      "più"
     ],
     [
-     "much/many, a lot of",
-     "molto/molta, molti/molte"
+     "much, many, a lot of",
+     "molto, molta, molti, molte"
     ],
     [
      "nothing",
@@ -2360,7 +2360,7 @@
     ],
     [
      "only",
-     "solo/solamente"
+     "solo, solamente"
     ],
     [
      "quantity",
@@ -2368,19 +2368,19 @@
     ],
     [
      "several",
-     "parecchi/parecchie, vari/varie"
+     "parecchi, parecchie, vari, varie"
     ],
     [
      "some",
-     "alcuni/alcune, qualche"
+     "alcuni, alcune, qualche"
     ],
     [
      "tin, box (of)",
-     "scatola (di)"
+     "scatola di"
     ],
     [
      "too much, too many",
-     "troppo/troppa, troppi/troppe"
+     "troppo, troppa, troppi, troppe"
     ],
     [
      "weight",
@@ -2452,7 +2452,7 @@
     ],
     [
      "Or",
-     "oppure/o"
+     "oppure, o"
     ],
     [
      "perhaps",
@@ -2496,7 +2496,7 @@
     ],
     [
      "as soon as",
-     "(non) appena"
+     "appena, non appena"
     ],
     [
      "at the same time",
@@ -2519,11 +2519,11 @@
    "targetLang": "it",
    "pairs": [
     [
-     "during/for",
-     "durante/per"
+     "during, for",
+     "durante, per"
     ],
     [
-     "early / soon",
+     "early, soon",
      "presto"
     ],
     [
@@ -2539,7 +2539,7 @@
      "due settimane, quindici giorni"
     ],
     [
-     "from / since",
+     "from, since",
      "da"
     ],
     [
@@ -2548,7 +2548,7 @@
     ],
     [
      "last (i.e. last year)",
-     "scorso, passato (i.e. l'anno scorso)"
+     "scorso, passato, l'anno scorso"
     ],
     [
      "last night (during the night)",
@@ -2580,7 +2580,7 @@
     ],
     [
      "morning, in the morning",
-     "mattina/il mattino, la mattina"
+     "mattina, il mattino, la mattina"
     ],
     [
      "next",
@@ -2588,7 +2588,7 @@
     ],
     [
      "night, at night",
-     "la notte, la notte/di notte"
+     "la notte, di notte"
     ],
     [
      "now",
@@ -2676,19 +2676,19 @@
     ],
     [
      "at two o'clock, etc.",
-     "alle due etc."
+     "alle due"
     ],
     [
      "five past, etc.",
-     "e cique, etc."
+     "e cinque"
     ],
     [
      "five to, etc.",
-     "meno cinque, etc."
+     "meno cinque"
     ],
     [
      "half past",
-     "e mezzo/e mezza"
+     "e mezzo, e mezza"
     ],
     [
      "hour",
@@ -2712,7 +2712,7 @@
     ],
     [
      "it's two o'clock, etc.",
-     "sono le due, etc."
+     "sono le due"
     ],
     [
      "midday, noon",
@@ -2780,7 +2780,7 @@
     ],
     [
      "on Mondays",
-     "al/il lunedì"
+     "al lunedì, il lunedì"
     ],
     [
      "every Monday",
@@ -2852,19 +2852,19 @@
     ],
     [
      "(in) autumn",
-     "(in) autunno"
+     "in autunno"
     ],
     [
      "(in) spring",
-     "(in) primavera"
+     "in primavera"
     ],
     [
      "(in) summer",
-     "(in/d') estate"
+     "in estate, d'estate"
     ],
     [
      "(in) winter",
-     "(in/il d') inverno"
+     "in inverno, d'inverno"
     ]
    ]
   },
@@ -2880,7 +2880,7 @@
     ],
     [
      "how much, how many?",
-     "quanto?/quanta?, quanti/quante?"
+     "quanto?, quanta?, quanti?, quante?"
     ],
     [
      "how?",
@@ -2891,8 +2891,8 @@
      "che colore?"
     ],
     [
-     "what/which?",
-     "che/quale?"
+     "what, which?",
+     "che?, quale?"
     ],
     [
      "what?",
@@ -2908,7 +2908,7 @@
     ],
     [
      "which one (s)?",
-     "quale (quali)?"
+     "quale?, quali?"
     ],
     [
      "who?",
@@ -2935,7 +2935,7 @@
      "buona fortuna"
     ],
     [
-     "here you are/here it is",
+     "here you are, here it is",
      "ecco"
     ],
     [
@@ -2944,10 +2944,10 @@
     ],
     [
      "I don’t know",
-     "non (lo) so"
+     "non so, non lo so"
     ],
     [
-     "I don’t mind / it doesn’t matter",
+     "I don’t mind, it doesn’t matter",
      "non importa"
     ],
     [
@@ -2999,7 +2999,7 @@
      "personalmente"
     ],
     [
-     "so, so",
+     "so",
      "così così"
     ],
     [
@@ -3008,15 +3008,15 @@
     ],
     [
      "that’s enough",
-     "basta/basta così"
+     "basta, basta così"
     ],
     [
-     "there is/are",
+     "there is, there are",
      "c’è, ci sono"
     ],
     [
      "what a shame",
-     "(che) peccato"
+     "che peccato"
     ],
     [
      "what does that mean?",
@@ -3052,19 +3052,19 @@
     ],
     [
      "for example",
-     "per/ad esempio"
+     "per esempio, ad esempio"
     ],
     [
      "Miss",
-     "la Signorina (Sig.na)"
+     "la Signorina"
     ],
     [
      "Mr (also Sir)",
-     "il Signor (Sig.)"
+     "il Signor"
     ],
     [
      "Mrs (also Madam)",
-     "la Signora (Sig.ra)"
+     "la Signora"
     ],
     [
      "no",
@@ -3099,23 +3099,23 @@
      "qualcosa"
     ],
     [
-     "that/those",
-     "quello/quella/quelli/quelle"
+     "that, those",
+     "quello, quella, quelli, quelle"
     ],
     [
      "thing",
      "la cosa"
     ],
     [
-     "this/these",
-     "questo/questa/questi/queste"
+     "this, these",
+     "questo, questa, questi, queste"
     ],
     [
      "time (i.e. once)",
      "la volta"
     ],
     [
-     "type/kind/sort",
+     "type, kind, sort",
      "il tipo, la specie"
     ],
     [
@@ -3276,11 +3276,11 @@
    "pairs": [
     [
      "American",
-     "americano/a"
+     "americano, americana"
     ],
     [
      "Austrian",
-     "austriaco/a"
+     "austriaco, austriaca"
     ],
     [
      "Belgian",
@@ -3288,7 +3288,7 @@
     ],
     [
      "British",
-     "britannico/a"
+     "britannico, britannica"
     ],
     [
      "Canadian",
@@ -3312,7 +3312,7 @@
     ],
     [
      "European",
-     "europeo/a"
+     "europeo, europea"
     ],
     [
      "French",
@@ -3320,15 +3320,15 @@
     ],
     [
      "German",
-     "tedesco/a"
+     "tedesco, tedesca"
     ],
     [
      "Greek",
-     "greco/a"
+     "greco, greca"
     ],
     [
      "Indian",
-     "indiano/a"
+     "indiano, indiana"
     ],
     [
      "Irish",
@@ -3336,11 +3336,11 @@
     ],
     [
      "Italian",
-     "italiano/a"
+     "italiano, italiana"
     ],
     [
      "Russian",
-     "russo/a"
+     "russo, russa"
     ],
     [
      "Scottish",
@@ -3348,15 +3348,15 @@
     ],
     [
      "Spanish",
-     "spagnolo/a"
+     "spagnolo, spagnola"
     ],
     [
      "Swiss",
-     "svizzero/a"
+     "svizzero, svizzera"
     ],
     [
      "Turkish",
-     "turco/a"
+     "turco, turca"
     ],
     [
      "Welsh",
@@ -3424,31 +3424,31 @@
    "pairs": [
     [
      "European Union",
-     "UE (Unione Europea)"
+     "l'Unione Europea"
     ],
     [
      "high speed train",
-     "TAV (Treno ad alta velocità)"
+     "il treno ad alta velocità"
     ],
     [
      "Italian national railway company",
-     "FS (Ferrovie dello Stato)"
+     "le Ferrovie dello Stato"
     ],
     [
      "Italian national statistics institute",
-     "ISTAT (Istituto nazionale di statistica)"
+     "l'Istituto nazionale di statistica"
     ],
     [
      "Italian public TV and radio channels",
-     "RAI (Radiotelevisione italiana)"
+     "la Rai, Radiotelevisione italiana"
     ],
     [
-     "postcode (abbrev.)",
-     "CAP (Codice di avviamento postale)"
+     "postcode",
+     "il codice di avviamento postale"
     ],
     [
      "United Nations Organization",
-     "ONU (Organizzazione delle Nazioni Unite)"
+     "l'Organizzazione delle Nazioni Unite"
     ]
    ]
   },
@@ -3467,7 +3467,7 @@
      "prego"
     ],
     [
-     "enjoy yourself/yourselves!",
+     "enjoy yourself!, enjoy yourselves!",
      "buon divertimento!"
     ],
     [
@@ -3487,8 +3487,8 @@
      "buon viaggio"
     ],
     [
-     "have a good day/evening",
-     "buona giornata/serata"
+     "have a good day, have a good evening",
+     "buona giornata, buona serata"
     ],
     [
      "hello (on the telephone)",
@@ -3508,7 +3508,7 @@
     ],
     [
      "I beg your pardon? Pardon?",
-     "scusa?/scusi?, come?"
+     "scusa?, scusi?, come?"
     ],
     [
      "It’s a pleasure",
@@ -3540,7 +3540,7 @@
     ],
     [
      "sorry (apology)",
-     "scusa/scusi"
+     "scusa, scusi"
     ],
     [
      "(I’m) sorry",
@@ -3548,7 +3548,7 @@
     ],
     [
      "thank you (very much)",
-     "(molte) grazie"
+     "grazie, molte grazie"
     ]
    ]
   },
@@ -3564,15 +3564,15 @@
     ],
     [
      "area code",
-     "il prefisso (telefonico)"
+     "il prefisso telefonico"
     ],
     [
-     "call me (informal/formal)",
-     "chiamami/mi chiami"
+     "call me (informal, formal)",
+     "chiamami, mi chiami"
     ],
     [
-     "dear Sir/Madam",
-     "Egregio Signore / Gentile Signora"
+     "dear Sir, dear Madam",
+     "Egregio Signore, Gentile Signora"
     ],
     [
      "dial the number",
@@ -3587,8 +3587,8 @@
      "alla cortese attenzione di"
     ],
     [
-     "further to/following",
-     "a seguito di/con riferimento a"
+     "further to, following",
+     "a seguito di, con riferimento a"
     ],
     [
      "following",
@@ -3596,7 +3596,7 @@
     ],
     [
      "I will put you through",
-     "te lo/la passo, glielo/gliela passo"
+     "te lo passo, te la passo, glielo passo, gliela passo"
     ],
     [
      "I’ll be right back",
@@ -3619,12 +3619,12 @@
      "il momento, l'attimo"
     ],
     [
-     "on the line/speaking",
+     "on the line, speaking",
      "in linea"
     ],
     [
      "please repeat that",
-     "puoi/può ripetere?"
+     "puoi ripetere?, può ripetere?"
     ],
     [
      "point",
@@ -3632,7 +3632,7 @@
     ],
     [
      "postcode",
-     "il codice postale (CAP)"
+     "il codice postale"
     ],
     [
      "receiver (telephone)",
@@ -3644,7 +3644,7 @@
     ],
     [
      "stay on the line",
-     "resta/resti in linea"
+     "resta in linea, resti in linea"
     ],
     [
      "telephone",
@@ -3791,8 +3791,8 @@
      "la scelta"
     ],
     [
-     "chop (e.g. pork/lamb)",
-     "braciola (es. maiale), costoletta (es.agnello)"
+     "chop (pork or lamb)",
+     "braciola di maiale, costoletta di agnello"
     ],
     [
      "cider",
@@ -3800,7 +3800,7 @@
     ],
     [
      "closed (on Mondays)",
-     "chiuso/a (il lunedì)"
+     "chiuso il lunedì, chiusa il lunedì"
     ],
     [
      "cocoa",
@@ -3816,7 +3816,7 @@
     ],
     [
      "cooked, boiled",
-     "cotto/a, bollito/a"
+     "cotto, cotta, bollito, bollita"
     ],
     [
      "cream",
@@ -3840,7 +3840,7 @@
     ],
     [
      "delicious",
-     "delizioso/a"
+     "delizioso, deliziosa"
     ],
     [
      "dessert",
@@ -3860,7 +3860,7 @@
     ],
     [
      "egg",
-     "l'uovo, le pl le uova"
+     "l'uovo, le uova"
     ],
     [
      "enjoy your meal!",
@@ -4016,7 +4016,7 @@
     ],
     [
      "meatball",
-     "la polpetta (di carne)"
+     "la polpetta di carne"
     ],
     [
      "melon",
@@ -4052,7 +4052,7 @@
     ],
     [
      "mixed",
-     "misto/a"
+     "misto, mista"
     ],
     [
      "Money",
@@ -4159,7 +4159,7 @@
      "la patata"
     ],
     [
-     "prepared food/ready meal",
+     "prepared food, ready meal",
      "il piatto pronto, il cibo pronto"
     ],
     [
@@ -4191,8 +4191,8 @@
      "il sale"
     ],
     [
-     "salty/savoury",
-     "salato/a"
+     "salty, savoury",
+     "salato, salata"
     ],
     [
      "sandwich",
@@ -4272,7 +4272,7 @@
     ],
     [
      "tasty",
-     "buono/a, saporito/a"
+     "buono, buona, saporito, saporita"
     ],
     [
      "tea",
@@ -4324,7 +4324,7 @@
     ],
     [
      "to wait at table, to serve",
-     "servire (ai tavoli)"
+     "servire ai tavoli"
     ],
     [
      "tomato",
@@ -4344,14 +4344,14 @@
     ],
     [
      "vegetarian",
-     "vegetariano/a"
+     "vegetariano, vegetariana"
     ],
     [
      "vinegar",
      "l'aceto"
     ],
     [
-     "waiter/waitress",
+     "waiter, waitress",
      "il cameriere, la cameriera"
     ],
     [
@@ -4380,15 +4380,15 @@
     ],
     [
      "appetizing",
-     "appetitoso/a"
+     "appetitoso, appetitosa"
     ],
     [
      "beer (from the pump)",
-     "la birra (alla spina)"
+     "la birra alla spina"
     ],
     [
      "bitter",
-     "amaro/a"
+     "amaro, amara"
     ],
     [
      "boiled egg, hard-boiled egg",
@@ -4411,7 +4411,7 @@
      "l'uovo fritto"
     ],
     [
-     "fruit/herbal tea",
+     "fruit tea, herbal tea",
      "la tisana"
     ],
     [
@@ -4432,7 +4432,7 @@
     ],
     [
      "homemade",
-     "fatto/a in casa, artigianale"
+     "fatto in casa, fatta in casa, artigianale"
     ],
     [
      "honey",
@@ -4452,7 +4452,7 @@
     ],
     [
      "medium (steak)",
-     "la cottura media (bistecca)"
+     "la cottura media"
     ],
     [
      "organic food",
@@ -4464,11 +4464,11 @@
     ],
     [
      "rare (steak)",
-     "al sangue (bistecca)"
+     "al sangue"
     ],
     [
      "raw",
-     "crudo/a"
+     "crudo, cruda"
     ],
     [
      "salmon",
@@ -4487,12 +4487,12 @@
      "i frutti di mare"
     ],
     [
-     "(semi-)skimmed milk",
-     "il latte (parzialmente) scremato"
+     "semi-skimmed milk, skimmed milk",
+     "il latte parzialmente scremato, il latte scremato"
     ],
     [
      "smoked",
-     "affumicato/a"
+     "affumicato, affumicata"
     ],
     [
      "spicy",
@@ -4504,11 +4504,11 @@
     ],
     [
      "steamed (boiled)",
-     "al vapore (bollito/a)"
+     "al vapore, bollito, bollita"
     ],
     [
      "tasty",
-     "gustoso/a, saporito/a"
+     "gustoso, gustosa, saporito, saporita"
     ],
     [
      "tray",
@@ -4528,7 +4528,7 @@
     ],
     [
      "well-cooked",
-     "ben cotto/a"
+     "ben cotto, ben cotta"
     ]
    ]
   },
@@ -4572,19 +4572,19 @@
     ],
     [
      "clothes",
-     "i vestiti/gli abiti, l'abbigliamento"
+     "i vestiti, gli abiti, l'abbigliamento"
     ],
     [
      "clothes shop",
      "il negozio di abbigliamento"
     ],
     [
-     "coat/overcoat",
+     "coat, overcoat",
      "il cappotto"
     ],
     [
      "cotton (made of cotton)",
-     "(di/l'in) cotone"
+     "di cotone, in cotone"
     ],
     [
      "dress",
@@ -4615,7 +4615,7 @@
      "il cappello"
     ],
     [
-     "it fits/suits you",
+     "it fits, suits you",
      "ti sta bene"
     ],
     [
@@ -4635,8 +4635,8 @@
      "i gioielli"
     ],
     [
-     "leather/made of leather",
-     "(di/in) pelle"
+     "leather, made of leather",
+     "di pelle, in pelle"
     ],
     [
      "leggings",
@@ -4644,7 +4644,7 @@
     ],
     [
      "linen (made of linen)",
-     "(di/l'in) lino"
+     "di lino, in lino"
     ],
     [
      "lipstick",
@@ -4652,7 +4652,7 @@
     ],
     [
      "loose (i.e. too big)",
-     "largo/a"
+     "largo, larga"
     ],
     [
      "make, brand",
@@ -4664,7 +4664,7 @@
     ],
     [
      "medium (size)",
-     "medio/a (misura)"
+     "medio, media"
     ],
     [
      "necklace",
@@ -4676,11 +4676,11 @@
     ],
     [
      "old fashioned",
-     "antiquato/a, fuori moda"
+     "antiquato, antiquata, fuori moda"
     ],
     [
      "old fashioned (vintage, retro style)",
-     "vecchio stile (vintage, rétro)"
+     "vecchio stile, vintage, rétro"
     ],
     [
      "pants, briefs",
@@ -4724,7 +4724,7 @@
     ],
     [
      "size (general), shoe size",
-     "la misura/la taglia, il numero (di scarpe)"
+     "la misura, la taglia, il numero di scarpe"
     ],
     [
      "skirt",
@@ -4736,7 +4736,7 @@
     ],
     [
      "small",
-     "piccolo/a"
+     "piccolo, piccola"
     ],
     [
      "smart",
@@ -4779,7 +4779,7 @@
      "la felpa"
     ],
     [
-     "swimming costume/trunks",
+     "swimming costume, trunks",
      "il costume da bagno"
     ],
     [
@@ -4820,7 +4820,7 @@
     ],
     [
      "wool (woollen)",
-     "(di) lana"
+     "di lana"
     ]
    ]
   },
@@ -4840,7 +4840,7 @@
     ],
     [
      "dyed",
-     "tinto/a"
+     "tinto, tinta"
     ],
     [
      "model",
@@ -4848,7 +4848,7 @@
     ],
     [
      "silk (made of silk)",
-     "(di/in) seta"
+     "di seta, in seta"
     ],
     [
      "straw hat",
@@ -4856,7 +4856,7 @@
     ],
     [
      "tight",
-     "stretto/a"
+     "stretto, stretta"
     ],
     [
      "to have one’s hair cut",
@@ -4872,7 +4872,7 @@
     ],
     [
      "velvet (made of velvet)",
-     "(di/l'in) velluto"
+     "di velluto, in velluto"
     ]
    ]
   },
@@ -4892,7 +4892,7 @@
     ],
     [
      "adventurous",
-     "avventuroso/a"
+     "avventuroso, avventurosa"
     ],
     [
      "age",
@@ -4900,15 +4900,15 @@
     ],
     [
      "alone",
-     "(da) solo/a"
+     "solo, sola, da solo, da sola"
     ],
     [
      "armchair",
      "la poltrona"
     ],
     [
-     "at home, at my/our house",
-     "a casa, a casa mia/nostra"
+     "at home, at my house, at our house",
+     "a casa, a casa mia, a casa nostra"
     ],
     [
      "aunt",
@@ -4916,7 +4916,7 @@
     ],
     [
      "baby",
-     "neonato/a, il bebè, bambino/a piccolo/a"
+     "neonato, neonata, il bebè, bambino piccolo, bambina piccola"
     ],
     [
      "bald",
@@ -4928,11 +4928,11 @@
     ],
     [
      "beard, bearded",
-     "(con la) barba"
+     "la barba, con la barba"
     ],
     [
      "beautiful",
-     "bello/a"
+     "bello, bella"
     ],
     [
      "bedroom",
@@ -4940,7 +4940,7 @@
     ],
     [
      "(date of) birth",
-     "(data di) nascita"
+     "la nascita, la data di nascita"
     ],
     [
      "birthday",
@@ -4956,7 +4956,7 @@
     ],
     [
      "born",
-     "nato/a"
+     "nato, nata"
     ],
     [
      "bossy",
@@ -5008,11 +5008,11 @@
     ],
     [
      "chatty",
-     "chiacchierone/a"
+     "chiacchierone, chiacchierona"
     ],
     [
      "child",
-     "bambino/a"
+     "bambino, bambina"
     ],
     [
      "clothes",
@@ -5020,7 +5020,7 @@
     ],
     [
      "comfortable (house, furniture)",
-     "confortevole, comodo/a"
+     "confortevole, comodo, comoda"
     ],
     [
      "cousin",
@@ -5028,14 +5028,14 @@
     ],
     [
      "curly",
-     "riccio/a"
+     "riccio, riccia"
     ],
     [
      "dad",
      "il papà, il babbo"
     ],
     [
-     "daily/everyday life",
+     "daily, everyday life",
      "la vita quotidiana"
     ],
     [
@@ -5044,7 +5044,7 @@
     ],
     [
      "dead",
-     "morto/a"
+     "morto, morta"
     ],
     [
      "dining room",
@@ -5052,7 +5052,7 @@
     ],
     [
      "divorced",
-     "divorziato/a"
+     "divorziato, divorziata"
     ],
     [
      "dog",
@@ -5060,7 +5060,7 @@
     ],
     [
      "engaged",
-     "fidanzato/a"
+     "fidanzato, fidanzata"
     ],
     [
      "eyes",
@@ -5076,7 +5076,7 @@
     ],
     [
      "famous",
-     "famoso/a"
+     "famoso, famosa"
     ],
     [
      "father",
@@ -5088,7 +5088,7 @@
     ],
     [
      "first name",
-     "il nome (di battesimo)"
+     "il nome, il nome di battesimo"
     ],
     [
      "flat, apartment",
@@ -5096,7 +5096,7 @@
     ],
     [
      "foolish, silly",
-     "stupido/a"
+     "stupido, stupida"
     ],
     [
      "friend",
@@ -5167,7 +5167,7 @@
      "i capelli"
     ],
     [
-     "half-brother/step-brother, half-sister/step-sister",
+     "half-brother, step-brother, half-sister, step-sister",
      "il fratellastro, la sorellastra"
     ],
     [
@@ -5175,12 +5175,12 @@
      "il criceto"
     ],
     [
-     "home / house",
+     "home, house",
      "la casa"
     ],
     [
      "honest",
-     "onesto/a"
+     "onesto, onesta"
     ],
     [
      "husband",
@@ -5196,7 +5196,7 @@
     ],
     [
      "in love",
-     "innamorato/a"
+     "innamorato, innamorata"
     ],
     [
      "intelligent",
@@ -5220,7 +5220,7 @@
     ],
     [
      "lazy",
-     "pigro/a"
+     "pigro, pigra"
     ],
     [
      "life",
@@ -5252,11 +5252,11 @@
    "pairs": [
     [
      "married",
-     "sposato/a"
+     "sposato, sposata"
     ],
     [
      "mean, nasty",
-     "cattivo/a, odioso/a"
+     "cattivo, cattiva, odioso, odiosa"
     ],
     [
      "member of the family",
@@ -5288,11 +5288,11 @@
     ],
     [
      "naughty",
-     "cattivo/a"
+     "cattivo, cattiva"
     ],
     [
      "neighbour",
-     "vicino/a (di casa)"
+     "vicino di casa, vicina di casa"
     ],
     [
      "nephew",
@@ -5300,7 +5300,7 @@
     ],
     [
      "nice, likeable",
-     "simpatico/a"
+     "simpatico, simpatica"
     ],
     [
      "nickname",
@@ -5316,19 +5316,19 @@
     ],
     [
      "old",
-     "vecchio/a, anziano/a"
+     "vecchio, vecchia, anziano, anziana"
     ],
     [
      "old fashioned",
-     "antiquato/a"
+     "antiquato, antiquata"
     ],
     [
      "older",
-     "più vecchio/a, più grande"
+     "più vecchio, più vecchia, più grande"
     ],
     [
-     "oldest (brother/sister)",
-     "il/la maggiore (fratello/sorella)"
+     "oldest brother, oldest sister",
+     "il fratello maggiore, la sorella maggiore"
     ],
     [
      "only child",
@@ -5352,7 +5352,7 @@
     ],
     [
      "penfriend",
-     "amico/a di penna, corrispondente"
+     "amico di penna, amica di penna, corrispondente"
     ],
     [
      "people",
@@ -5388,7 +5388,7 @@
     ],
     [
      "Pretty",
-     "carino/a"
+     "carino, carina"
     ],
     [
      "Rabbit",
@@ -5408,11 +5408,11 @@
     ],
     [
      "Selfish",
-     "egoist a"
+     "egoista"
     ],
     [
      "semi-detached house",
-     "casa/la villetta bifamiliare"
+     "la casa bifamiliare, la villetta bifamiliare"
     ],
     [
      "sense of humour",
@@ -5420,23 +5420,23 @@
     ],
     [
      "separated",
-     "separato/a"
+     "separato, separata"
     ],
     [
      "serious",
-     "serio/a"
+     "serio, seria"
     ],
     [
      "short (height)",
-     "basso/a"
+     "basso, bassa"
     ],
     [
      "shy",
-     "timido/a"
+     "timido, timida"
     ],
     [
      "single",
-     "single, nubile (donna non sposata), celibe (uomo non sposato)"
+     "single, nubile, celibe"
     ],
     [
      "sister",
@@ -5476,7 +5476,7 @@
     ],
     [
      "tall",
-     "alto/a"
+     "alto, alta"
     ],
     [
      "telephone number",
@@ -5484,15 +5484,15 @@
     ],
     [
      "terraced house",
-     "casa/la villetta a schiera"
+     "la casa a schiera, la villetta a schiera"
     ],
     [
      "thin, slim",
-     "magro/a, snello/a"
+     "magro, magra, snello, snella"
     ],
     [
      "tidy, neat",
-     "ordinato/a"
+     "ordinato, ordinata"
     ],
     [
      "to annoy",
@@ -5511,8 +5511,8 @@
      "chiamarsi"
     ],
     [
-     "to be in a good / bad mood",
-     "essere di buon umore / di cattivo umore"
+     "to be in a good mood, to be in a bad mood",
+     "essere di buon umore, essere di cattivo umore"
     ],
     [
      "to care for, to look after",
@@ -5539,8 +5539,8 @@
      "andare d'accordo con"
     ],
     [
-     "to look (e.g. angry/happy etc)",
-     "sembrare (arrabbiato/felice etc.)"
+     "to look (angry, happy)",
+     "sembrare, sembrare arrabbiato, sembrare felice"
     ],
     [
      "to respect",
@@ -5560,11 +5560,11 @@
     ],
     [
      "twins",
-     "gemelli/gemelle"
+     "gemelli, gemelle"
     ],
     [
      "ugly",
-     "brutto/a"
+     "brutto, brutta"
     ],
     [
      "uncle",
@@ -5572,7 +5572,7 @@
     ],
     [
      "unemployed",
-     "disoccupato/a"
+     "disoccupato, disoccupata"
     ],
     [
      "unbearable",
@@ -5580,7 +5580,7 @@
     ],
     [
      "untidy",
-     "disordinato/a"
+     "disordinato, disordinata"
     ],
     [
      "visit",
@@ -5588,7 +5588,7 @@
     ],
     [
      "well behaved",
-     "educato/a"
+     "educato, educata"
     ],
     [
      "wife, woman",
@@ -5599,8 +5599,8 @@
      "la donna"
     ],
     [
-     "young/younger",
-     "giovane/più giovane"
+     "young, younger",
+     "giovane, più giovane"
     ],
     [
      "youth (i.e the time of life)",
@@ -5620,15 +5620,15 @@
     ],
     [
      "adopted",
-     "adottato/a"
+     "adottato, adottata"
     ],
     [
      "adventurous",
-     "avventuroso/a"
+     "avventuroso, avventurosa"
     ],
     [
      "Annoying",
-     "fastidioso/a, irritante"
+     "fastidioso, fastidiosa, irritante"
     ],
     [
      "argument",
@@ -5644,7 +5644,7 @@
     ],
     [
      "cheeky",
-     "sfacciato/a"
+     "sfacciato, sfacciata"
     ],
     [
      "comfortable (at ease)",
@@ -5652,11 +5652,11 @@
     ],
     [
      "conceited",
-     "presuntuoso/a, pieno/a di sé"
+     "presuntuoso, presuntuosa, pieno di sé, piena di sé"
     ],
     [
      "depressed",
-     "depresso/a"
+     "depresso, depressa"
     ],
     [
      "discrimination",
@@ -5667,16 +5667,16 @@
      "la fede"
     ],
     [
-     "fiancé(e)",
+     "fiancé",
      "il fidanzato, la fidanzata"
     ],
     [
      "furnished",
-     "ammobiliato/a, arredato/a"
+     "ammobiliato, ammobiliata, arredato, arredata"
     ],
     [
      "gang",
-     "la banda, il gruppo (di amici)"
+     "la banda, il gruppo di amici"
     ],
     [
      "gender, sex",
@@ -5684,7 +5684,7 @@
     ],
     [
      "generous",
-     "generoso/a"
+     "generoso, generosa"
     ],
     [
      "hall (in house), lobby",
@@ -5700,7 +5700,7 @@
     ],
     [
      "jealous",
-     "geloso/a"
+     "geloso, gelosa"
     ],
     [
      "loyal, faithful",
@@ -5708,15 +5708,15 @@
     ],
     [
      "mad, crazy",
-     "matto/a, pazzo/a"
+     "matto, matta, pazzo, pazza"
     ],
     [
      "meeting",
      "la riunione, l'incontro"
     ],
     [
-     "old age/third age",
-     "vecchiaia/la terza età"
+     "old age, third age",
+     "la vecchiaia, la terza età"
     ],
     [
      "old people’s home",
@@ -5724,11 +5724,11 @@
     ],
     [
      "pensioner, senior citizen",
-     "pensionato/a"
+     "pensionato, pensionata"
     ],
     [
      "pretentious",
-     "pretenzioso/a"
+     "pretenzioso, pretenziosa"
     ],
     [
      "priest",
@@ -5752,7 +5752,7 @@
     ],
     [
      "self-confident",
-     "sicuro/a di sé"
+     "sicuro di sé, sicura di sé"
     ],
     [
      "sensitive",
@@ -5772,7 +5772,7 @@
     ],
     [
      "spoilt",
-     "viziato/a"
+     "viziato, viziata"
     ],
     [
      "spot, pimple",
@@ -5780,11 +5780,11 @@
     ],
     [
      "stubborn",
-     "testardo/a"
+     "testardo, testarda"
     ],
     [
      "to be disadvantaged",
-     "essere svantaggiato/emarginato"
+     "essere svantaggiato, essere emarginato"
     ],
     [
      "to experience",
@@ -5792,15 +5792,15 @@
     ],
     [
      "to look after",
-     "badare a, curarsi di, prendersi cura di qc"
+     "badare a, curarsi di, prendersi cura di qualcosa"
     ],
     [
      "to pick on, to harass, to bully",
      "prendere di mira, molestare, intimidire"
     ],
     [
-     "to resemble/look like",
-     "somigliare/assomigliare"
+     "to resemble, look like",
+     "somigliare, assomigliare"
     ],
     [
      "to suffer",
@@ -5824,7 +5824,7 @@
     ],
     [
      "well-balanced",
-     "equilibrato/a"
+     "equilibrato, equilibrata"
     ]
    ]
   },
@@ -5863,7 +5863,7 @@
      "la palla"
     ],
     [
-     "band/group",
+     "band, group",
      "la band, il gruppo"
     ],
     [
@@ -5908,11 +5908,11 @@
     ],
     [
      "CD (compact disc)",
-     "il CD (compact disc)"
+     "il CD, il compact disc"
     ],
     [
      "celebration, party",
-     "la celebrazione/il festeggiamento, la festa"
+     "la celebrazione, il festeggiamento, la festa"
     ],
     [
      "changing rooms",
@@ -5936,11 +5936,11 @@
     ],
     [
      "classical, classic",
-     "classico/a"
+     "classico, classica"
     ],
     [
-     "climbing/rock climbing",
-     "la scalata/l'arrampicata"
+     "climbing, rock climbing",
+     "la scalata, l'arrampicata"
     ],
     [
      "club",
@@ -5975,20 +5975,20 @@
      "la cultura"
     ],
     [
-     "custom/tradition",
-     "l'usanza/la tradizione"
+     "custom, tradition",
+     "l'usanza, la tradizione"
     ],
     [
      "cycling",
      "il ciclismo"
     ],
     [
-     "dance/dancing",
+     "dance, dancing",
      "il ballo, la danza"
     ],
     [
-     "detective/police (book/film)",
-     "(libro/film) poliziesco/giallo"
+     "detective or police book or film",
+     "il libro poliziesco, il film poliziesco, il giallo"
     ],
     [
      "disadvantage",
@@ -6032,7 +6032,7 @@
     ],
     [
      "fanatical about",
-     "appassionato/a di qs"
+     "appassionato di, appassionata di"
     ],
     [
      "fantasy film",
@@ -6040,7 +6040,7 @@
     ],
     [
      "festival",
-     "il festival, la sagra/la festa"
+     "il festival, la sagra, la festa"
     ],
     [
      "flute",
@@ -6059,7 +6059,7 @@
      "il calcio"
     ],
     [
-     "free time / leisure",
+     "free time, leisure",
      "il tempo libero"
     ],
     [
@@ -6068,7 +6068,7 @@
     ],
     [
      "games console",
-     "la console (per videogiochi)"
+     "la console per videogiochi"
     ],
     [
      "Good Friday",
@@ -6119,8 +6119,8 @@
      "il pattinaggio su ghiaccio"
     ],
     [
-     "interest/hobby",
-     "l'interesse/il passatempo/l'hobby"
+     "interest, hobby",
+     "l'interesse, il passatempo, l'hobby"
     ],
     [
      "judo",
@@ -6152,7 +6152,7 @@
     ],
     [
      "magazine",
-     "la rivista/il giornalino"
+     "la rivista, il giornalino"
     ],
     [
      "marriage",
@@ -6216,19 +6216,19 @@
     ],
     [
      "play (theatre)",
-     "lo spettacolo (teatrale)"
+     "lo spettacolo teatrale"
     ],
     [
      "player",
      "il giocatore"
     ],
     [
-     "pleasure/amusement",
+     "pleasure, amusement",
      "il piacere, il divertimento"
     ],
     [
      "pocket money",
-     "la paghetta (settimanale)"
+     "la paghetta, la paghetta settimanale"
     ],
     [
      "pop music",
@@ -6236,10 +6236,10 @@
     ],
     [
      "quiz show",
-     "il quiz (televisivo)"
+     "il quiz televisivo"
     ],
     [
-     "race/racing",
+     "race, racing",
      "la corsa, la gara, la competizione"
     ],
     [
@@ -6272,11 +6272,11 @@
     ],
     [
      "romantic",
-     "romantico/a"
+     "romantico, romantica"
     ],
     [
-     "romantic film/love film",
-     "film romantico/il film d’amore"
+     "romantic film, love film",
+     "il film romantico, il film d'amore"
     ],
     [
      "rugby",
@@ -6300,11 +6300,11 @@
     ],
     [
      "shopping",
-     "le compere/gli acquisti, lo shopping"
+     "le compere, gli acquisti, lo shopping"
     ],
     [
      "show (theatre etc), TV show",
-     "lo spettacolo (teatrale etc.), lo spettacolo televisivo"
+     "lo spettacolo teatrale, lo spettacolo televisivo"
     ],
     [
      "singer",
@@ -6312,7 +6312,7 @@
     ],
     [
      "skate boarding",
-     "fare/andare in skate-board"
+     "fare skateboard, andare in skateboard"
     ],
     [
      "skiing",
@@ -6344,7 +6344,7 @@
     ],
     [
      "sporty",
-     "sportivo/a"
+     "sportivo, sportiva"
     ],
     [
      "spy story",
@@ -6359,8 +6359,8 @@
      "il palcoscenico"
     ],
     [
-     "stereo system/music centre",
-     "(impianto) stereo"
+     "stereo system, music centre",
+     "lo stereo, l'impianto stereo"
     ],
     [
      "surfing",
@@ -6404,14 +6404,14 @@
     ],
     [
      "TV channel",
-     "canale TV/il canale televisivo"
+     "il canale TV, il canale televisivo"
     ],
     [
      "TV programme",
      "il programma televisivo"
     ],
     [
-     "Twelfth Night/Epiphany/6th January",
+     "Twelfth Night, Epiphany, 6th January",
      "l'Epifania, la Befana"
     ],
     [
@@ -6432,7 +6432,7 @@
     ],
     [
      "western (film etc)",
-     "western (film etc.)"
+     "il western, il film western"
     ],
     [
      "Windsurfing",
@@ -6467,7 +6467,7 @@
      "la TV via cavo"
     ],
     [
-     "camcorder/video camera",
+     "camcorder, video camera",
      "la videocamera, la camcorder"
     ],
     [
@@ -6480,11 +6480,11 @@
     ],
     [
      "drama (TV etc)",
-     "il dramma (TV etc.)"
+     "il dramma"
     ],
     [
      "dubbed (film)",
-     "(film) doppiato"
+     "doppiato, il film doppiato"
     ],
     [
      "earphones",
@@ -6504,7 +6504,7 @@
     ],
     [
      "half-time",
-     "l'intervallo (della partita)"
+     "l'intervallo, l'intervallo della partita"
     ],
     [
      "knowledge",
@@ -6512,15 +6512,15 @@
     ],
     [
      "league, division (sports)",
-     "la serie, la divisione (sportiva)"
+     "la serie, la divisione sportiva"
     ],
     [
      "marriage ceremony, wedding",
      "la cerimonia di nozze, il matrimonio"
     ],
     [
-     "melody/tune",
-     "la melodia/la canzone"
+     "melody, tune",
+     "la melodia, la canzone"
     ],
     [
      "musical comedy (a musical)",
@@ -6567,7 +6567,7 @@
      "il torneo"
     ],
     [
-     "viewer/audience",
+     "viewer, audience",
      "lo spettatore, il pubblico"
     ]
    ]
@@ -6611,8 +6611,8 @@
      "fare esercizio, fare moto"
     ],
     [
-     "to fish/go fishing",
-     "pescare/andare a pesca"
+     "to fish, to go fishing",
+     "pescare, andare a pesca"
     ],
     [
      "to get married",
@@ -6623,8 +6623,8 @@
      "giocare a bowling"
     ],
     [
-     "to go for a walk/stroll",
-     "andare a fare una passeggiata/passeggiare"
+     "to go for a walk, to go for a stroll",
+     "andare a fare una passeggiata, passeggiare"
     ],
     [
      "to go horse riding",
@@ -6635,16 +6635,16 @@
      "fare un’escursione, fare una camminata"
     ],
     [
-     "to play (a game/sport)",
-     "giocare (a qc)"
+     "to play (a game or sport)",
+     "giocare a"
     ],
     [
      "to play (an instrument)",
-     "suonare (uno strumento)"
+     "suonare uno strumento"
     ],
     [
      "to roller-skate",
-     "andare sui pattini a rotelle, pattinare (con i pattini a rotelle)"
+     "andare sui pattini a rotelle, pattinare con i pattini a rotelle"
     ],
     [
      "to sail",
@@ -6672,11 +6672,11 @@
     ],
     [
      "to take out for a walk (the dog)",
-     "portare fuori (il cane), uscire con (il cane)"
+     "portare fuori il cane, uscire con il cane"
     ],
     [
      "to take part (in)",
-     "partecipare, prendere parte (a)"
+     "partecipare, prendere parte a"
     ],
     [
      "to train",
@@ -6712,7 +6712,7 @@
     ],
     [
      "cyber bullying",
-     "il cyberbullismo/il ciberbullismo, il bullismo online"
+     "il cyberbullismo, il ciberbullismo, il bullismo online"
     ],
     [
      "digital",
@@ -6796,7 +6796,7 @@
     ],
     [
      "to chat on line",
-     "chattare (online)"
+     "chattare online"
     ],
     [
      "to download",
@@ -6804,10 +6804,10 @@
     ],
     [
      "to erase, delete",
-     "cancellare, elimin are"
+     "cancellare, eliminare"
     ],
     [
-     "to load / to upload",
+     "to load, to upload",
      "caricare"
     ],
     [
@@ -6824,7 +6824,7 @@
     ],
     [
      "to surf (the net)",
-     "navigare (in rete)"
+     "navigare in rete"
     ],
     [
      "to type",
@@ -6875,7 +6875,7 @@
      "l'annuncio"
     ],
     [
-     "air conditioning/air-con",
+     "air conditioning, air-con",
      "l'aria condizionata"
     ],
     [
@@ -6923,7 +6923,7 @@
      "il seminterrato"
     ],
     [
-     "bath / bathroom",
+     "bath, bathroom",
      "il bagno"
     ],
     [
@@ -6947,12 +6947,12 @@
      "le lenzuola"
     ],
     [
-     "bicycle/bike",
-     "la bicicletta/bici"
+     "bicycle, bike",
+     "la bicicletta, la bici"
     ],
     [
-     "bike/car hire",
-     "noleggio biciclette/l'auto"
+     "bike hire, car hire",
+     "il noleggio biciclette, il noleggio auto"
     ],
     [
      "boat",
@@ -6963,7 +6963,7 @@
      "il bowling"
     ],
     [
-     "brand/make",
+     "brand, make",
      "la marca"
     ],
     [
@@ -6971,7 +6971,7 @@
      "il ponte"
     ],
     [
-     "brochure/leaflet",
+     "brochure, leaflet",
      "l'opuscolo, il depliant"
     ],
     [
@@ -6980,18 +6980,18 @@
     ],
     [
      "bus (by bus)",
-     "l'autobus (in autobus)"
+     "l'autobus, in autobus"
     ],
     [
      "bus stop",
      "la fermata dell’autobus"
     ],
     [
-     "bus/coach station",
-     "stazione degli autobus, delle corriere/dei pullman"
+     "bus station, coach station",
+     "la stazione degli autobus, la stazione delle corriere, la stazione dei pullman"
     ],
     [
-     "business/trade",
+     "business, trade",
      "il commercio"
     ],
     [
@@ -7003,8 +7003,8 @@
      "il bar, il caffè"
     ],
     [
-     "calm/peaceful",
-     "calmo/a, tranquillo/a"
+     "calm, peaceful",
+     "calmo, calma, tranquillo, tranquilla"
     ],
     [
      "campsite",
@@ -7051,12 +7051,12 @@
      "il cinema"
     ],
     [
-     "city/town / town",
+     "city, town",
      "la città"
     ],
     [
      "closed",
-     "chiuso/a"
+     "chiuso, chiusa"
     ],
     [
      "coach",
@@ -7068,7 +7068,7 @@
     ],
     [
      "comfortable",
-     "comodo/a"
+     "comodo, comoda"
     ],
     [
      "commercial",
@@ -7136,11 +7136,11 @@
     ],
     [
      "diesel (fuel)",
-     "il diesel (gasolio)"
+     "il diesel, il gasolio"
     ],
     [
      "direct",
-     "diretto/a"
+     "diretto, diretta"
     ],
     [
      "direction",
@@ -7148,10 +7148,10 @@
     ],
     [
      "directions",
-     "le indicazioni (stradali)"
+     "le indicazioni, le indicazioni stradali"
     ],
     [
-     "disco / night club",
+     "disco, night club",
      "la discoteca"
     ],
     [
@@ -7160,7 +7160,7 @@
     ],
     [
      "double room",
-     "camera doppia/la matrimoniale"
+     "la camera doppia, la camera matrimoniale"
     ],
     [
      "driver",
@@ -7199,12 +7199,12 @@
      "la mostra"
     ],
     [
-     "exit / way out/exit",
+     "exit, way out",
      "l'uscita"
     ],
     [
      "experience",
-     "l'esperianza"
+     "l'esperienza"
     ],
     [
      "factory",
@@ -7236,15 +7236,15 @@
     ],
     [
      "floor (on the floor)",
-     "il pavimento (per terra)"
+     "il pavimento, per terra"
     ],
     [
      "floor, storey (1st, 2nd)",
-     "il piano (primo, secondo)"
+     "il piano, il primo piano, il secondo piano"
     ],
     [
      "(it is) forbidden to…",
-     "(è) vietato..."
+     "vietato, è vietato"
     ],
     [
      "foreigner",
@@ -7256,11 +7256,11 @@
     ],
     [
      "free (available, vacant)",
-     "libero/a (disponibile)"
+     "libero, libera, disponibile"
     ],
     [
      "full (hotel etc)",
-     "pieno/a, esaurito/a"
+     "pieno, piena, esaurito, esaurita"
     ],
     [
      "full board (all meals included)",
@@ -7296,7 +7296,7 @@
     ],
     [
      "guest (in a hotel), customer",
-     "l'ospite (di albergo), cliente"
+     "l'ospite, il cliente"
     ],
     [
      "guided tour",
@@ -7315,15 +7315,15 @@
      "la collina"
     ],
     [
-     "hire of/hiring/renting (e.g. bike, house)",
-     "il noleggio (for es. bicicletta), l'affitto (casa)"
+     "hire, hiring, renting (a bike or house)",
+     "il noleggio, il noleggio di una bicicletta, l'affitto di una casa"
     ],
     [
      "historic",
-     "storico/a"
+     "storico, storica"
     ],
     [
-     "holiday, fair/festival",
+     "holiday, fair, festival",
      "la vacanza, la festa, il festival"
     ],
     [
@@ -7360,7 +7360,7 @@
     ],
     [
      "included",
-     "incluso/a, compreso/a"
+     "incluso, inclusa, compreso, compresa"
     ],
     [
      "indoor swimming pool",
@@ -7391,7 +7391,7 @@
      "l'isola"
     ],
     [
-     "journey / travel",
+     "journey, travel",
      "il viaggio"
     ],
     [
@@ -7403,7 +7403,7 @@
      "il lago"
     ],
     [
-     "left luggage office/locker",
+     "left luggage office, left luggage locker",
      "il deposito bagagli"
     ],
     [
@@ -7419,11 +7419,11 @@
      "l'ascensore"
     ],
     [
-     "line/route",
+     "line, route",
      "la linea, il percorso"
     ],
     [
-     "litter/rubbish bin",
+     "litter bin, rubbish bin",
      "il cestino dei rifiuti"
     ],
     [
@@ -7448,7 +7448,7 @@
     ],
     [
      "luxurious",
-     "lussuoso/a, di lusso"
+     "lussuoso, lussuosa, di lusso"
     ],
     [
      "map (of a country, road map)",
@@ -7456,7 +7456,7 @@
     ],
     [
      "map (of the town)",
-     "la piantina (della città)"
+     "la piantina della città"
     ],
     [
      "market",
@@ -7471,8 +7471,8 @@
      "i media, i mezzi di comunicazione di massa"
     ],
     [
-     "metro/underground",
-     "la metropolitana/metro"
+     "metro, underground",
+     "la metropolitana, la metro"
     ],
     [
      "Monument",
@@ -7483,8 +7483,8 @@
      "il motorino"
     ],
     [
-     "motorbike/bike",
-     "la motocicletta/moto"
+     "motorbike, bike",
+     "la motocicletta, la moto"
     ],
     [
      "Motorway",
@@ -7511,8 +7511,8 @@
      "l'edicola, il giornalaio"
     ],
     [
-     "occupied/taken",
-     "occupato/a"
+     "occupied, taken",
+     "occupato, occupata"
     ],
     [
      "office",
@@ -7536,10 +7536,10 @@
     ],
     [
      "open",
-     "aperto/a"
+     "aperto, aperta"
     ],
     [
-     "opening hours/times",
+     "opening hours, times",
      "l'orario di apertura"
     ],
     [
@@ -7555,16 +7555,16 @@
      "fuori"
     ],
     [
-     "outside/in the open air",
-     "fuori/all’aperto"
+     "outside, in the open air",
+     "fuori, all'aperto"
     ],
     [
      "outskirts, suburb (of town)",
-     "periferia (della città)"
+     "la periferia di una città"
     ],
     [
      "owner",
-     "proprietario/a"
+     "proprietario, proprietaria"
     ],
     [
      "palace",
@@ -7576,7 +7576,7 @@
     ],
     [
      "passenger",
-     "passeggero/a"
+     "passeggero, passeggera"
     ],
     [
      "passport",
@@ -7612,7 +7612,7 @@
     ],
     [
      "picturesque",
-     "pittoresco/a"
+     "pittoresco, pittoresca"
     ],
     [
      "pillow",
@@ -7620,7 +7620,7 @@
     ],
     [
      "pitch (for tent)",
-     "la piazzola (per tenda)"
+     "la piazzola, la piazzola per la tenda"
     ],
     [
      "place",
@@ -7635,7 +7635,7 @@
      "l'aereo"
     ],
     [
-     "platform / track, platform (railway)",
+     "platform, railway track",
      "il binario"
     ],
     [
@@ -7647,7 +7647,7 @@
      "la stazione di polizia, la questura"
     ],
     [
-     "policeman/wo man",
+     "policeman, policewoman",
      "il poliziotto, la poliziotta"
     ],
     [
@@ -7684,15 +7684,15 @@
     ],
     [
      "public holiday",
-     "la festa (nazionale)"
+     "la festa nazionale"
     ],
     [
      "public transport",
      "i trasporti pubblici"
     ],
     [
-     "public/municipal",
-     "pubblico/a, comunale"
+     "public, municipal",
+     "pubblico, pubblica, comunale"
     ],
     [
      "railway",
@@ -7743,12 +7743,12 @@
      "la cartina stradale"
     ],
     [
-     "road/street",
+     "road, street",
      "la via, la strada"
     ],
     [
      "(bed) room (in a hotel)",
-     "la camera (di albergo)"
+     "la camera di albergo"
     ],
     [
      "sea",
@@ -7784,7 +7784,7 @@
     ],
     [
      "(shop) window",
-     "la vetrina (di negozio)"
+     "la vetrina, la vetrina di un negozio"
     ],
     [
      "shopping centre",
@@ -7844,7 +7844,7 @@
     ],
     [
      "spacious",
-     "spazioso/a"
+     "spazioso, spaziosa"
     ],
     [
      "sports centre",
@@ -7868,15 +7868,15 @@
     ],
     [
      "station (railway)",
-     "la stazione (ferroviaria)"
+     "la stazione ferroviaria"
     ],
     [
      "stop (bus, tram etc)",
-     "la fermata (autobus, tram etc.)"
+     "la fermata, la fermata dell'autobus, la fermata del tram"
     ],
     [
      "suburb, outskirts of town",
-     "la periferia (della città)"
+     "la periferia della città"
     ],
     [
      "suitable for drinking",
@@ -7936,7 +7936,7 @@
     ],
     [
      "ticket, tram, bus or metro ticket",
-     "il biglietto (del tram, dell'autobus o della metropolitana)"
+     "il biglietto del tram, il biglietto dell'autobus, il biglietto della metropolitana"
     ],
     [
      "till, cash desk",
@@ -7948,7 +7948,7 @@
     ],
     [
      "to be situated",
-     "essere situato/a, trovarsi"
+     "essere situato, essere situata, trovarsi"
     ],
     [
      "to camp (in a tent)",
@@ -7979,19 +7979,19 @@
      "perdere"
     ],
     [
-     "to pack/unpack (cases)",
-     "fare/disfare le valigie"
+     "to pack, unpack (cases)",
+     "fare le valigie, disfare le valigie"
     ],
     [
      "to park",
      "parcheggiare"
     ],
     [
-     "to turn/switch off",
+     "to turn, switch off",
      "spegnere"
     ],
     [
-     "to turn/switch on",
+     "to turn, switch on",
      "accendere"
     ],
     [
@@ -8032,7 +8032,7 @@
     ],
     [
      "(tourist) transactions",
-     "le transazioni (turistiche)"
+     "le transazioni turistiche"
     ],
     [
      "tower",
@@ -8052,7 +8052,7 @@
     ],
     [
      "traffic jam",
-     "l'ingorgo (stradale)"
+     "l'ingorgo stradale"
     ],
     [
      "traffic lights",
@@ -8076,7 +8076,7 @@
     ],
     [
      "twin room",
-     "camera doppia/a due letti"
+     "la camera doppia, la camera a due letti"
     ],
     [
      "underground station",
@@ -8088,7 +8088,7 @@
     ],
     [
      "view (over, of)",
-     "la vista (su, di)"
+     "la vista su, la vista di"
     ],
     [
      "village",
@@ -8112,11 +8112,11 @@
     ],
     [
      "weather",
-     "il tempo (meteorologico)"
+     "il tempo, il tempo meteorologico"
     ],
     [
      "welcome",
-     "benvenuto/a"
+     "benvenuto, benvenuta"
     ],
     [
      "window",
@@ -8139,7 +8139,7 @@
    "targetLang": "it",
    "pairs": [
     [
-     "ATM/ cash point",
+     "ATM, cash point",
      "lo sportello bancomat, il bancomat"
     ],
     [
@@ -8156,7 +8156,7 @@
     ],
     [
      "door (of train etc)",
-     "la porta (di treno etc.)"
+     "la porta del treno"
     ],
     [
      "dry cleaner’s, dry cleaning",
@@ -8195,7 +8195,7 @@
      "l'ospitalità"
     ],
     [
-     "ironmonger’s/hardware shop",
+     "ironmonger’s, hardware shop",
      "il ferramenta"
     ],
     [
@@ -8227,7 +8227,7 @@
      "la processione"
     ],
     [
-     "registration/check in",
+     "registration, check in",
      "la registrazione, il check in"
     ],
     [
@@ -8252,7 +8252,7 @@
     ],
     [
      "speed (limit)",
-     "(limite di) velocità"
+     "la velocità, il limite di velocità"
     ],
     [
      "surrounding area, vicinity",
@@ -8260,7 +8260,7 @@
     ],
     [
      "to board, embark (plane, boat)",
-     "imbarcarsi (aereo, nave)"
+     "imbarcarsi, imbarcarsi su un aereo, imbarcarsi su una nave"
     ],
     [
      "to brake",
@@ -8276,7 +8276,7 @@
     ],
     [
      "to put someone up, accommodate",
-     "sistemare qn, alloggiare"
+     "sistemare qualcuno, alloggiare"
     ],
     [
      "to run over (traffic accident)",
@@ -8292,7 +8292,7 @@
     ],
     [
      "to validate a ticket (e.g. train, tram)",
-     "convalidare/timbrare il biglietto (treno, tram)"
+     "convalidare il biglietto, timbrare il biglietto"
     ],
     [
      "toll",
@@ -8300,15 +8300,15 @@
     ],
     [
      "unleaded (petrol)",
-     "(benzina) senza piombo"
+     "senza piombo, la benzina senza piombo"
     ],
     [
      "vehicle",
      "il veicolo"
     ],
     [
-     "winter/skiing holidays",
-     "le vacanze invernali/le sciistiche, la settimana bianca"
+     "winter holidays, skiing holidays",
+     "le vacanze invernali, le vacanze sciistiche, la settimana bianca"
     ],
     [
      "zoo",
@@ -8328,7 +8328,7 @@
     ],
     [
      "Bright",
-     "soleggiato, (fa) bel tempo"
+     "soleggiato, fa bel tempo"
     ],
     [
      "climate",
@@ -8340,11 +8340,11 @@
     ],
     [
      "(it is) cloudy",
-     "(è) nuvoloso"
+     "nuvoloso, è nuvoloso"
     ],
     [
      "(it is) cold",
-     "(fa) freddo"
+     "fa freddo"
     ],
     [
      "degree (temperature)",
@@ -8352,7 +8352,7 @@
     ],
     [
      "Dry",
-     "secco/a"
+     "secco, secca"
     ],
     [
      "Fog",
@@ -8372,23 +8372,23 @@
     ],
     [
      "(it is) hot",
-     "(fa) caldo"
+     "fa caldo"
     ],
     [
      "(in the) east, eastern",
-     "(a) est/(a) oriente, orientale"
+     "a est, a oriente, orientale"
     ],
     [
      "(in the) north, northern",
-     "(a/nel) nord/(nel) settentrione, settentrionale"
+     "a nord, nel nord, nel settentrione, settentrionale"
     ],
     [
      "(in the) south, southern",
-     "(a/nel) sud/(nel) meridione, meridionale"
+     "a sud, nel sud, nel meridione, meridionale"
     ],
     [
      "(in the) west, western",
-     "(a) ovest/(a) oriente, orientale"
+     "a ovest, a occidente, occidentale"
     ],
     [
      "it is freezing",
@@ -8411,7 +8411,7 @@
      "tuona"
     ],
     [
-     "lightining",
+     "lightning",
      "il lampo"
     ],
     [
@@ -8424,7 +8424,7 @@
     ],
     [
      "nice (weather)",
-     "bello (bel tempo)"
+     "bello, bel tempo"
     ],
     [
      "overcast",
@@ -8484,7 +8484,7 @@
     ],
     [
      "weather",
-     "tempo (meteorologico)"
+     "il tempo meteorologico"
     ],
     [
      "weather forecast, weather report",
@@ -8496,7 +8496,7 @@
     ],
     [
      "(it is) windy",
-     "ventoso (c’è vento)"
+     "ventoso, c'è vento"
     ]
    ]
   },
@@ -8524,11 +8524,11 @@
     ],
     [
      "misty",
-     "nebbioso/a"
+     "nebbioso, nebbiosa"
     ],
     [
      "rainy",
-     "piovoso/a"
+     "piovoso, piovosa"
     ],
     [
      "shower (rain)",
@@ -8536,7 +8536,7 @@
     ],
     [
      "stormy",
-     "temporalesco/a"
+     "temporalesco, temporalesca"
     ],
     [
      "to brighten up",
@@ -8555,8 +8555,8 @@
    "targetLang": "it",
    "pairs": [
     [
-     "are you going on foot/in a car?",
-     "vai/va a piedi/in macchin a?"
+     "are you going on foot or in a car?",
+     "vai a piedi o in macchina?, va a piedi o in macchina?"
     ],
     [
      "as far as",
@@ -8564,18 +8564,18 @@
     ],
     [
      "continue",
-     "continua/continui"
+     "continua, continui"
     ],
     [
      "cross (over)",
-     "attraversa/attraversi"
+     "attraversa, attraversi"
     ],
     [
      "go straight on",
-     "va/vada sempre dritto"
+     "va sempre dritto, vada sempre dritto"
     ],
     [
-     "high street/main street",
+     "high street, main street",
      "strada principale"
     ],
     [
@@ -8584,7 +8584,7 @@
     ],
     [
      "it is 100 metres away",
-     "è a 100 metri (di distanza)"
+     "è a cento metri, è a cento metri di distanza"
     ],
     [
      "it is very close",
@@ -8592,15 +8592,15 @@
     ],
     [
      "take the first road on the left",
-     "prendi/prenda la prima a sinistra"
+     "prendi la prima a sinistra, prenda la prima a sinistra"
     ],
     [
      "turn left",
-     "gira/giri a sinistra"
+     "gira a sinistra, giri a sinistra"
     ],
     [
      "turn right",
-     "gira/giri a destra"
+     "gira a destra, giri a destra"
     ]
    ]
   },
@@ -8628,7 +8628,7 @@
     ],
     [
      "Broken",
-     "rotto/a"
+     "rotto, rotta"
     ],
     [
      "Colour",
@@ -8640,7 +8640,7 @@
     ],
     [
      "correct number",
-     "numero corretto/il giusto"
+     "il numero corretto, il numero giusto"
     ],
     [
      "customer",
@@ -8700,7 +8700,7 @@
     ],
     [
      "replacement (part)",
-     "(pezzo di) ricambio"
+     "il ricambio, il pezzo di ricambio"
     ],
     [
      "service",
@@ -8787,8 +8787,8 @@
      "portare indietro"
     ],
     [
-     "to return/give back",
-     "restituire/rendere"
+     "to return, give back",
+     "restituire, rendere"
     ],
     [
      "to insure",
@@ -8808,7 +8808,7 @@
     ],
     [
      "A levels (equivalent)",
-     "esame di maturità/il di livello avanzato (GB)"
+     "l'esame di maturità, l'esame di livello avanzato"
     ],
     [
      "achievement, performance",
@@ -8827,8 +8827,8 @@
      "biologia"
     ],
     [
-     "board (blackboard, whiteboard etc)",
-     "la lavagna (tradizionale, lavagna bianca etc)"
+     "board (blackboard or whiteboard)",
+     "la lavagna, la lavagna tradizionale, la lavagna bianca"
     ],
     [
      "book",
@@ -8856,7 +8856,7 @@
     ],
     [
      "celebrating success",
-     "celebrare/festeggiare unsuccesso/un buon risultato"
+     "celebrare un successo, festeggiare un buon risultato"
     ],
     [
      "changing room",
@@ -8884,7 +8884,7 @@
     ],
     [
      "copy, script (exam paper)",
-     "la copia, il testo (d’esame)"
+     "la copia, il testo d'esame"
     ],
     [
      "corridor",
@@ -8896,7 +8896,7 @@
     ],
     [
      "detention",
-     "punizione (alunno trattenuto oltre la fine delle lezioni)"
+     "la punizione"
     ],
     [
      "dictionary",
@@ -8944,7 +8944,7 @@
     ],
     [
      "fair",
-     "giusto/a, equo/a"
+     "giusto, giusta, equo, equa"
     ],
     [
      "felt tip",
@@ -8991,7 +8991,7 @@
      "la colla"
     ],
     [
-     "gym / sports hall, gym",
+     "gym, sports hall",
      "la palestra"
     ],
     [
@@ -9020,11 +9020,11 @@
     ],
     [
      "(school) holidays",
-     "le vacanze (scolastiche)"
+     "le vacanze, le vacanze scolastiche"
     ],
     [
      "homework",
-     "il compito/i compiti"
+     "il compito, i compiti"
     ],
     [
      "ICT",
@@ -9044,7 +9044,7 @@
     ],
     [
      "(modern) languages",
-     "le lingue (moderne)"
+     "le lingue, le lingue moderne"
     ],
     [
      "language lab",
@@ -9080,7 +9080,7 @@
     ],
     [
      "mixed",
-     "misto/a"
+     "misto, mista"
     ],
     [
      "music",
@@ -9092,7 +9092,7 @@
     ],
     [
      "pad of paper",
-     "il blocco/il bloc-notes"
+     "il blocco, il bloc-notes"
     ],
     [
      "page",
@@ -9128,7 +9128,7 @@
     ],
     [
      "present (in school)",
-     "presente (a scuola)"
+     "presente, presente a scuola"
     ],
     [
      "pressure",
@@ -9136,7 +9136,7 @@
     ],
     [
      "primary school",
-     "scuola primaria/la scuola elementare"
+     "la scuola primaria, la scuola elementare"
     ],
     [
      "private school",
@@ -9156,7 +9156,7 @@
     ],
     [
      "pupil",
-     "alunno/a, allievo/a"
+     "alunno, alunna, allievo, allieva"
     ]
    ]
   },
@@ -9228,14 +9228,14 @@
     ],
     [
      "school exchange",
-     "lo scambio (scolastico)"
+     "lo scambio scolastico"
     ],
     [
      "school event",
      "evento scolastico"
     ],
     [
-     "school group/party",
+     "school group, party",
      "il gruppo scolastico"
     ],
     [
@@ -9244,7 +9244,7 @@
     ],
     [
      "school keeper, caretaker",
-     "custode, bidello/a"
+     "custode, bidello, bidella"
     ],
     [
      "school leaving certificate",
@@ -9272,7 +9272,7 @@
     ],
     [
      "serious (hardworking)",
-     "serio/a, diligente"
+     "serio, seria, diligente"
     ],
     [
      "semester",
@@ -9284,7 +9284,7 @@
     ],
     [
      "sixth form",
-     "la scuola superiore (ultimi due anni in Gran Bretagna)"
+     "gli ultimi due anni della scuola superiore"
     ],
     [
      "sociology",
@@ -9312,11 +9312,11 @@
     ],
     [
      "strict",
-     "severo/a"
+     "severo, severa"
     ],
     [
      "strong, good at (subject)",
-     "bravo/a (in)"
+     "bravo in, brava in"
     ],
     [
      "student",
@@ -9400,7 +9400,7 @@
     ],
     [
      "to fail (an exam)",
-     "essere bocciato (a un esame)/non passare (un esame)"
+     "essere bocciato a un esame, non passare un esame"
     ],
     [
      "to fill out",
@@ -9408,7 +9408,7 @@
     ],
     [
      "to pass (exam)",
-     "passare/superare (esame)"
+     "passare un esame, superare un esame"
     ],
     [
      "to pay attention, to be careful",
@@ -9480,7 +9480,7 @@
     ],
     [
      "weak, bad at (subject)",
-     "non bravo/a, scarso/a in (materia)"
+     "non bravo, non brava, scarso in una materia, scarsa in una materia"
     ],
     [
      "what school is like",
@@ -9488,35 +9488,35 @@
     ],
     [
      "worksheet",
-     "il foglio (di lavoro)"
+     "il foglio di lavoro"
     ],
     [
-     "yr 7",
-     "prima media (anno 7)"
+     "year 7",
+     "la prima media"
     ],
     [
-     "yr 8",
-     "seconda media (anno 8)"
+     "year 8",
+     "la seconda media"
     ],
     [
-     "yr 9",
-     "terza media (anno 9)"
+     "year 9",
+     "la terza media"
     ],
     [
-     "yr 10",
-     "primo anno della scuola superiore (anno 10)"
+     "year 10",
+     "il primo anno della scuola superiore"
     ],
     [
-     "yr 11",
-     "secondo anno della scuola superiore (anno 11)"
+     "year 11",
+     "il secondo anno della scuola superiore"
     ],
     [
-     "yr 12",
-     "terzo anno della scuola superiore (anno12)"
+     "year 12",
+     "il terzo anno della scuola superiore"
     ],
     [
-     "yr 13",
-     "quarto anno della scuola superiore (anno13)"
+     "year 13",
+     "il quarto anno della scuola superiore"
     ]
    ]
   },
@@ -9547,12 +9547,12 @@
      "il registro di classe"
     ],
     [
-     "core/compulsory subject",
+     "core, compulsory subject",
      "la materia obbligatoria"
     ],
     [
      "degree (university)",
-     "la laurea (universitaria)"
+     "la laurea, la laurea universitaria"
     ],
     [
      "distance (i.e. distance learning)",
@@ -9580,7 +9580,7 @@
     ],
     [
      "gifted",
-     "dotato/a"
+     "dotato, dotata"
     ],
     [
      "headphones",
@@ -9596,11 +9596,11 @@
     ],
     [
      "necessary",
-     "necessario/a"
+     "necessario, necessaria"
     ],
     [
      "optional (subject)",
-     "facoltativo/a"
+     "facoltativo, facoltativa"
     ],
     [
      "Permission",
@@ -9636,7 +9636,7 @@
     ],
     [
      "to agree (with) something",
-     "essere d'accordo su qs"
+     "essere d'accordo su qualcosa"
     ],
     [
      "to ask a question",
@@ -9667,19 +9667,19 @@
      "avere una punizione"
     ],
     [
-     "to improve (one’s knowledge/skills in)",
-     "migliorare (la propria conoscenza/le proprie competenze in)"
+     "to improve (one’s knowledge, skills in)",
+     "migliorare la propria conoscenza, migliorare le proprie competenze"
     ],
     [
-     "to move up (to the next form/year)",
-     "passare (alla classe/all'/anno successivo)"
+     "to move up (to the next form, year)",
+     "passare alla classe successiva, passare all'anno successivo"
     ],
     [
      "to pronounce",
      "pronunciare"
     ],
     [
-     "to skive/to skip/bunk lessons",
+     "to skive, to skip lessons, to bunk lessons",
      "saltare le lezioni"
     ],
     [
@@ -9712,7 +9712,7 @@
     ],
     [
      "(to do a) written punishment, lines",
-     "il compito (scritto) di punizione"
+     "il compito di punizione, il compito scritto di punizione"
     ]
    ]
   },
@@ -9731,7 +9731,7 @@
      "l'annuncio, l'inserzione, la pubblicità"
     ],
     [
-     "air hostess/air steward",
+     "air hostess, air steward",
      "assistente di volo, l'hostess, lo steward"
     ],
     [
@@ -9760,11 +9760,11 @@
     ],
     [
      "badly paid",
-     "mal pagato/a"
+     "mal pagato, mal pagata"
     ],
     [
      "baker",
-     "fornaio/a, panettiere/a"
+     "fornaio, fornaia, panettiere, panettiera"
     ],
     [
      "beyond the classroom",
@@ -9779,16 +9779,16 @@
      "instaurare relazioni"
     ],
     [
-     "business/shop",
+     "business, shop",
      "l'impresa, il negozio"
     ],
     [
      "busy",
-     "impegnato/a, occupato/a"
+     "impegnato, impegnata, occupato, occupata"
     ],
     [
      "butcher",
-     "macellaio/a"
+     "macellaio, macellaia"
     ],
     [
      "Career",
@@ -9796,7 +9796,7 @@
     ],
     [
      "cashier",
-     "cassiere/a"
+     "cassiere, cassiera"
     ],
     [
      "charity",
@@ -9804,11 +9804,11 @@
     ],
     [
      "civil servant",
-     "funzionario/a statale, , impiegato/a statale"
+     "funzionario statale, funzionaria statale, impiegato statale, impiegata statale"
     ],
     [
-     "coffee (tea/lunch) break",
-     "pausa caffè (tè/pranzo)"
+     "coffee (tea, lunch) break",
+     "la pausa caffè, la pausa tè, la pausa pranzo"
     ],
     [
      "colleague",
@@ -9820,7 +9820,7 @@
     ],
     [
      "computer scientist",
-     "l'informatico (tecnico)"
+     "l'informatico, il tecnico informatico"
     ],
     [
      "conference",
@@ -9828,11 +9828,11 @@
     ],
     [
      "cook",
-     "cuoco/a"
+     "cuoco, cuoca"
     ],
     [
      "degree (university)",
-     "la laurea (universitaria)"
+     "la laurea, la laurea universitaria"
     ],
     [
      "dentist",
@@ -9860,7 +9860,7 @@
     ],
     [
      "educational",
-     "didattico/a, formativo/a"
+     "didattico, didattica, formativo, formativa"
     ],
     [
      "electrician",
@@ -9868,7 +9868,7 @@
     ],
     [
      "(bank) employee",
-     "impiegato/a di banca, bancario/a"
+     "impiegato di banca, impiegata di banca, bancario, bancaria"
     ],
     [
      "employer",
@@ -9884,7 +9884,7 @@
     ],
     [
      "experienced",
-     "esperto/a"
+     "esperto, esperta"
     ],
     [
      "farmer",
@@ -9924,14 +9924,14 @@
     ],
     [
      "interview (job)",
-     "il colloquio (di lavoro)"
+     "il colloquio di lavoro"
     ],
     [
      "interview (TV or magazine)",
-     "l'intervista (TV o rivista)"
+     "l'intervista in TV, l'intervista su una rivista"
     ],
     [
-     "job / work",
+     "job, work",
      "il lavoro, l'occupazione"
     ],
     [
@@ -9968,7 +9968,7 @@
     ],
     [
      "nurse",
-     "infermiere/a"
+     "infermiere, infermiera"
     ],
     [
      "part time",
@@ -9988,7 +9988,7 @@
     ],
     [
      "planned",
-     "programmato/a, pianificato/a"
+     "programmato, programmata, pianificato, pianificata"
     ],
     [
      "plumber",
@@ -10031,7 +10031,7 @@
      "le abilità, le competenze"
     ],
     [
-     "society/company",
+     "society, company",
      "la società, l'azienda, la ditta"
     ],
     [
@@ -10048,7 +10048,7 @@
     ],
     [
      "teacher (primary)",
-     "maestro/a"
+     "maestro, maestra"
     ],
     [
      "technician",
@@ -10064,11 +10064,11 @@
     ],
     [
      "to apply for a job",
-     "fare domanda (di lavoro), candidarsi per un lavoro"
+     "fare domanda di lavoro, candidarsi per un lavoro"
     ],
     [
      "to cut, cut off (phone)",
-     "tagliare, cadere (la linea)"
+     "tagliare, cadere la linea"
     ],
     [
      "to dial the number",
@@ -10123,20 +10123,20 @@
      "l'università"
     ],
     [
-     "voluntarily/without pay/as a volunteer",
-     "su base volontaria/come volontario"
+     "voluntarily, without pay, as a volunteer",
+     "su base volontaria, come volontario"
     ],
     [
      "volunteering",
      "il volontariato"
     ],
     [
-     "waiter/waitress",
+     "waiter, waitress",
      "il cameriere, la cameriera"
     ],
     [
      "well paid",
-     "ben pagato/a"
+     "ben pagato, ben pagata"
     ],
     [
      "work experience",
@@ -10152,15 +10152,15 @@
    "pairs": [
     [
      "(data) file",
-     "il file (dati)"
+     "il file, il file di dati"
     ],
     [
      "aim, goal",
      "lo scopo, l'obiettivo"
     ],
     [
-     "to apply at/go to/ask at reception",
-     "informarsi presso/rivolgersi a/domandare alla reception"
+     "to apply at, go to, ask at reception",
+     "informarsi alla reception, rivolgersi alla reception, domandare alla reception"
     ],
     [
      "apply, enrol",
@@ -10176,7 +10176,7 @@
     ],
     [
      "charity sale (e.g. bake sale)",
-     "vendita di beneficenza (es., vendita di dolci per beneficenza)"
+     "la vendita di beneficenza, la vendita di dolci per beneficenza"
     ],
     [
      "data base",
@@ -10184,7 +10184,7 @@
     ],
     [
      "enclosed",
-     "allegato/a"
+     "allegato, allegata"
     ],
     [
      "hard disk",
@@ -10216,7 +10216,7 @@
     ],
     [
      "key (on keyboard)",
-     "il tasto (su tastiera)"
+     "il tasto, il tasto sulla tastiera"
     ],
     [
      "keyboard",
@@ -10264,7 +10264,7 @@
     ],
     [
      "qualified",
-     "qualificato/a"
+     "qualificato, qualificata"
     ],
     [
      "school education",
