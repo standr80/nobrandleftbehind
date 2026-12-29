@@ -1,0 +1,968 @@
+{
+ "id": "fr-verbs",
+ "title": "French verb conjugations",
+ "nativeLang": "en",
+ "targetLang": "fr",
+ "decks": [
+  {
+   "id": "fr-verbs-present-1",
+   "label": "Present tense > Verbs 1–10",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to be, present tense",
+     "je suis, tu es, il est, on est, nous sommes, vous êtes, ils sont"
+    ],
+    [
+     "to have, present tense",
+     "j'ai, tu as, il a, on a, nous avons, vous avez, ils ont"
+    ],
+    [
+     "to go, present tense",
+     "je vais, tu vas, il va, on va, nous allons, vous allez, ils vont"
+    ],
+    [
+     "to do, to make, present tense",
+     "je fais, tu fais, il fait, on fait, nous faisons, vous faites, ils font"
+    ],
+    [
+     "to say, to tell, present tense",
+     "je dis, tu dis, il dit, on dit, nous disons, vous dites, ils disent"
+    ],
+    [
+     "to be able to, present tense",
+     "je peux, tu peux, il peut, on peut, nous pouvons, vous pouvez, ils peuvent"
+    ],
+    [
+     "to want, present tense",
+     "je veux, tu veux, il veut, on veut, nous voulons, vous voulez, ils veulent"
+    ],
+    [
+     "to know a fact, present tense",
+     "je sais, tu sais, il sait, on sait, nous savons, vous savez, ils savent"
+    ],
+    [
+     "to see, present tense",
+     "je vois, tu vois, il voit, on voit, nous voyons, vous voyez, ils voient"
+    ],
+    [
+     "to have to, present tense",
+     "je dois, tu dois, il doit, on doit, nous devons, vous devez, ils doivent"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-present-2",
+   "label": "Present tense > Verbs 11–20",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to come, present tense",
+     "je viens, tu viens, il vient, on vient, nous venons, vous venez, ils viennent"
+    ],
+    [
+     "to take, present tense",
+     "je prends, tu prends, il prend, on prend, nous prenons, vous prenez, ils prennent"
+    ],
+    [
+     "to put, present tense",
+     "je mets, tu mets, il met, on met, nous mettons, vous mettez, ils mettent"
+    ],
+    [
+     "to speak, present tense",
+     "je parle, tu parles, il parle, on parle, nous parlons, vous parlez, ils parlent"
+    ],
+    [
+     "to like, to love, present tense",
+     "j'aime, tu aimes, il aime, on aime, nous aimons, vous aimez, ils aiment"
+    ],
+    [
+     "to give, present tense",
+     "je donne, tu donnes, il donne, on donne, nous donnons, vous donnez, ils donnent"
+    ],
+    [
+     "to find, present tense",
+     "je trouve, tu trouves, il trouve, on trouve, nous trouvons, vous trouvez, ils trouvent"
+    ],
+    [
+     "to think, present tense",
+     "je pense, tu penses, il pense, on pense, nous pensons, vous pensez, ils pensent"
+    ],
+    [
+     "to believe, present tense",
+     "je crois, tu crois, il croit, on croit, nous croyons, vous croyez, ils croient"
+    ],
+    [
+     "to know a person or a place, present tense",
+     "je connais, tu connais, il connaît, on connaît, nous connaissons, vous connaissez, ils connaissent"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-present-3",
+   "label": "Present tense > Verbs 21–30",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to leave, present tense",
+     "je pars, tu pars, il part, on part, nous partons, vous partez, ils partent"
+    ],
+    [
+     "to go out, present tense",
+     "je sors, tu sors, il sort, on sort, nous sortons, vous sortez, ils sortent"
+    ],
+    [
+     "to arrive, present tense",
+     "j'arrive, tu arrives, il arrive, on arrive, nous arrivons, vous arrivez, ils arrivent"
+    ],
+    [
+     "to stay, present tense",
+     "je reste, tu restes, il reste, on reste, nous restons, vous restez, ils restent"
+    ],
+    [
+     "to become, present tense",
+     "je deviens, tu deviens, il devient, on devient, nous devenons, vous devenez, ils deviennent"
+    ],
+    [
+     "to eat, present tense",
+     "je mange, tu manges, il mange, on mange, nous mangeons, vous mangez, ils mangent"
+    ],
+    [
+     "to drink, present tense",
+     "je bois, tu bois, il boit, on boit, nous buvons, vous buvez, ils boivent"
+    ],
+    [
+     "to sleep, present tense",
+     "je dors, tu dors, il dort, on dort, nous dormons, vous dormez, ils dorment"
+    ],
+    [
+     "to read, present tense",
+     "je lis, tu lis, il lit, on lit, nous lisons, vous lisez, ils lisent"
+    ],
+    [
+     "to write, present tense",
+     "j'écris, tu écris, il écrit, on écrit, nous écrivons, vous écrivez, ils écrivent"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-present-4",
+   "label": "Present tense > Verbs 31–40",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to buy, present tense",
+     "j'achète, tu achètes, il achète, on achète, nous achetons, vous achetez, ils achètent"
+    ],
+    [
+     "to pay, present tense",
+     "je paie, tu paies, il paie, on paie, nous payons, vous payez, ils paient"
+    ],
+    [
+     "to work, present tense",
+     "je travaille, tu travailles, il travaille, on travaille, nous travaillons, vous travaillez, ils travaillent"
+    ],
+    [
+     "to play, present tense",
+     "je joue, tu joues, il joue, on joue, nous jouons, vous jouez, ils jouent"
+    ],
+    [
+     "to watch, to look at, present tense",
+     "je regarde, tu regardes, il regarde, on regarde, nous regardons, vous regardez, ils regardent"
+    ],
+    [
+     "to listen to, present tense",
+     "j'écoute, tu écoutes, il écoute, on écoute, nous écoutons, vous écoutez, ils écoutent"
+    ],
+    [
+     "to ask, present tense",
+     "je demande, tu demandes, il demande, on demande, nous demandons, vous demandez, ils demandent"
+    ],
+    [
+     "to answer, present tense",
+     "je réponds, tu réponds, il répond, on répond, nous répondons, vous répondez, ils répondent"
+    ],
+    [
+     "to wait for, present tense",
+     "j'attends, tu attends, il attend, on attend, nous attendons, vous attendez, ils attendent"
+    ],
+    [
+     "to hear, present tense",
+     "j'entends, tu entends, il entend, on entend, nous entendons, vous entendez, ils entendent"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-present-5",
+   "label": "Present tense > Verbs 41–50",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to look for, present tense",
+     "je cherche, tu cherches, il cherche, on cherche, nous cherchons, vous cherchez, ils cherchent"
+    ],
+    [
+     "to finish, present tense",
+     "je finis, tu finis, il finit, on finit, nous finissons, vous finissez, ils finissent"
+    ],
+    [
+     "to choose, present tense",
+     "je choisis, tu choisis, il choisit, on choisit, nous choisissons, vous choisissez, ils choisissent"
+    ],
+    [
+     "to start, present tense",
+     "je commence, tu commences, il commence, on commence, nous commençons, vous commencez, ils commencent"
+    ],
+    [
+     "to call, present tense",
+     "j'appelle, tu appelles, il appelle, on appelle, nous appelons, vous appelez, ils appellent"
+    ],
+    [
+     "to understand, present tense",
+     "je comprends, tu comprends, il comprend, on comprend, nous comprenons, vous comprenez, ils comprennent"
+    ],
+    [
+     "to learn, present tense",
+     "j'apprends, tu apprends, il apprend, on apprend, nous apprenons, vous apprenez, ils apprennent"
+    ],
+    [
+     "to open, present tense",
+     "j'ouvre, tu ouvres, il ouvre, on ouvre, nous ouvrons, vous ouvrez, ils ouvrent"
+    ],
+    [
+     "to live, present tense",
+     "je vis, tu vis, il vit, on vit, nous vivons, vous vivez, ils vivent"
+    ],
+    [
+     "to live in, to reside, present tense",
+     "j'habite, tu habites, il habite, on habite, nous habitons, vous habitez, ils habitent"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-future-1",
+   "label": "Future tense > Verbs 1–10",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to be, future tense",
+     "je serai, tu seras, il sera, on sera, nous serons, vous serez, ils seront"
+    ],
+    [
+     "to have, future tense",
+     "j'aurai, tu auras, il aura, on aura, nous aurons, vous aurez, ils auront"
+    ],
+    [
+     "to go, future tense",
+     "j'irai, tu iras, il ira, on ira, nous irons, vous irez, ils iront"
+    ],
+    [
+     "to do, to make, future tense",
+     "je ferai, tu feras, il fera, on fera, nous ferons, vous ferez, ils feront"
+    ],
+    [
+     "to say, to tell, future tense",
+     "je dirai, tu diras, il dira, on dira, nous dirons, vous direz, ils diront"
+    ],
+    [
+     "to be able to, future tense",
+     "je pourrai, tu pourras, il pourra, on pourra, nous pourrons, vous pourrez, ils pourront"
+    ],
+    [
+     "to want, future tense",
+     "je voudrai, tu voudras, il voudra, on voudra, nous voudrons, vous voudrez, ils voudront"
+    ],
+    [
+     "to know a fact, future tense",
+     "je saurai, tu sauras, il saura, on saura, nous saurons, vous saurez, ils sauront"
+    ],
+    [
+     "to see, future tense",
+     "je verrai, tu verras, il verra, on verra, nous verrons, vous verrez, ils verront"
+    ],
+    [
+     "to have to, future tense",
+     "je devrai, tu devras, il devra, on devra, nous devrons, vous devrez, ils devront"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-future-2",
+   "label": "Future tense > Verbs 11–20",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to come, future tense",
+     "je viendrai, tu viendras, il viendra, on viendra, nous viendrons, vous viendrez, ils viendront"
+    ],
+    [
+     "to take, future tense",
+     "je prendrai, tu prendras, il prendra, on prendra, nous prendrons, vous prendrez, ils prendront"
+    ],
+    [
+     "to put, future tense",
+     "je mettrai, tu mettras, il mettra, on mettra, nous mettrons, vous mettrez, ils mettront"
+    ],
+    [
+     "to speak, future tense",
+     "je parlerai, tu parleras, il parlera, on parlera, nous parlerons, vous parlerez, ils parleront"
+    ],
+    [
+     "to like, to love, future tense",
+     "j'aimerai, tu aimeras, il aimera, on aimera, nous aimerons, vous aimerez, ils aimeront"
+    ],
+    [
+     "to give, future tense",
+     "je donnerai, tu donneras, il donnera, on donnera, nous donnerons, vous donnerez, ils donneront"
+    ],
+    [
+     "to find, future tense",
+     "je trouverai, tu trouveras, il trouvera, on trouvera, nous trouverons, vous trouverez, ils trouveront"
+    ],
+    [
+     "to think, future tense",
+     "je penserai, tu penseras, il pensera, on pensera, nous penserons, vous penserez, ils penseront"
+    ],
+    [
+     "to believe, future tense",
+     "je croirai, tu croiras, il croira, on croira, nous croirons, vous croirez, ils croiront"
+    ],
+    [
+     "to know a person or a place, future tense",
+     "je connaîtrai, tu connaîtras, il connaîtra, on connaîtra, nous connaîtrons, vous connaîtrez, ils connaîtront"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-future-3",
+   "label": "Future tense > Verbs 21–30",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to leave, future tense",
+     "je partirai, tu partiras, il partira, on partira, nous partirons, vous partirez, ils partiront"
+    ],
+    [
+     "to go out, future tense",
+     "je sortirai, tu sortiras, il sortira, on sortira, nous sortirons, vous sortirez, ils sortiront"
+    ],
+    [
+     "to arrive, future tense",
+     "j'arriverai, tu arriveras, il arrivera, on arrivera, nous arriverons, vous arriverez, ils arriveront"
+    ],
+    [
+     "to stay, future tense",
+     "je resterai, tu resteras, il restera, on restera, nous resterons, vous resterez, ils resteront"
+    ],
+    [
+     "to become, future tense",
+     "je deviendrai, tu deviendras, il deviendra, on deviendra, nous deviendrons, vous deviendrez, ils deviendront"
+    ],
+    [
+     "to eat, future tense",
+     "je mangerai, tu mangeras, il mangera, on mangera, nous mangerons, vous mangerez, ils mangeront"
+    ],
+    [
+     "to drink, future tense",
+     "je boirai, tu boiras, il boira, on boira, nous boirons, vous boirez, ils boiront"
+    ],
+    [
+     "to sleep, future tense",
+     "je dormirai, tu dormiras, il dormira, on dormira, nous dormirons, vous dormirez, ils dormiront"
+    ],
+    [
+     "to read, future tense",
+     "je lirai, tu liras, il lira, on lira, nous lirons, vous lirez, ils liront"
+    ],
+    [
+     "to write, future tense",
+     "j'écrirai, tu écriras, il écrira, on écrira, nous écrirons, vous écrirez, ils écriront"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-future-4",
+   "label": "Future tense > Verbs 31–40",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to buy, future tense",
+     "j'achèterai, tu achèteras, il achètera, on achètera, nous achèterons, vous achèterez, ils achèteront"
+    ],
+    [
+     "to pay, future tense",
+     "je paierai, tu paieras, il paiera, on paiera, nous paierons, vous paierez, ils paieront"
+    ],
+    [
+     "to work, future tense",
+     "je travaillerai, tu travailleras, il travaillera, on travaillera, nous travaillerons, vous travaillerez, ils travailleront"
+    ],
+    [
+     "to play, future tense",
+     "je jouerai, tu joueras, il jouera, on jouera, nous jouerons, vous jouerez, ils joueront"
+    ],
+    [
+     "to watch, to look at, future tense",
+     "je regarderai, tu regarderas, il regardera, on regardera, nous regarderons, vous regarderez, ils regarderont"
+    ],
+    [
+     "to listen to, future tense",
+     "j'écouterai, tu écouteras, il écoutera, on écoutera, nous écouterons, vous écouterez, ils écouteront"
+    ],
+    [
+     "to ask, future tense",
+     "je demanderai, tu demanderas, il demandera, on demandera, nous demanderons, vous demanderez, ils demanderont"
+    ],
+    [
+     "to answer, future tense",
+     "je répondrai, tu répondras, il répondra, on répondra, nous répondrons, vous répondrez, ils répondront"
+    ],
+    [
+     "to wait for, future tense",
+     "j'attendrai, tu attendras, il attendra, on attendra, nous attendrons, vous attendrez, ils attendront"
+    ],
+    [
+     "to hear, future tense",
+     "j'entendrai, tu entendras, il entendra, on entendra, nous entendrons, vous entendrez, ils entendront"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-future-5",
+   "label": "Future tense > Verbs 41–50",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to look for, future tense",
+     "je chercherai, tu chercheras, il cherchera, on cherchera, nous chercherons, vous chercherez, ils chercheront"
+    ],
+    [
+     "to finish, future tense",
+     "je finirai, tu finiras, il finira, on finira, nous finirons, vous finirez, ils finiront"
+    ],
+    [
+     "to choose, future tense",
+     "je choisirai, tu choisiras, il choisira, on choisira, nous choisirons, vous choisirez, ils choisiront"
+    ],
+    [
+     "to start, future tense",
+     "je commencerai, tu commenceras, il commencera, on commencera, nous commencerons, vous commencerez, ils commenceront"
+    ],
+    [
+     "to call, future tense",
+     "j'appellerai, tu appelleras, il appellera, on appellera, nous appellerons, vous appellerez, ils appelleront"
+    ],
+    [
+     "to understand, future tense",
+     "je comprendrai, tu comprendras, il comprendra, on comprendra, nous comprendrons, vous comprendrez, ils comprendront"
+    ],
+    [
+     "to learn, future tense",
+     "j'apprendrai, tu apprendras, il apprendra, on apprendra, nous apprendrons, vous apprendrez, ils apprendront"
+    ],
+    [
+     "to open, future tense",
+     "j'ouvrirai, tu ouvriras, il ouvrira, on ouvrira, nous ouvrirons, vous ouvrirez, ils ouvriront"
+    ],
+    [
+     "to live, future tense",
+     "je vivrai, tu vivras, il vivra, on vivra, nous vivrons, vous vivrez, ils vivront"
+    ],
+    [
+     "to live in, to reside, future tense",
+     "j'habiterai, tu habiteras, il habitera, on habitera, nous habiterons, vous habiterez, ils habiteront"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-perfect-1",
+   "label": "Perfect tense > Verbs 1–10",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to be, perfect tense",
+     "j'ai été, tu as été, il a été, on a été, nous avons été, vous avez été, ils ont été"
+    ],
+    [
+     "to have, perfect tense",
+     "j'ai eu, tu as eu, il a eu, on a eu, nous avons eu, vous avez eu, ils ont eu"
+    ],
+    [
+     "to go, perfect tense",
+     "je suis allé, tu es allé, il est allé, on est allé, nous sommes allés, vous êtes allés, ils sont allés"
+    ],
+    [
+     "to do, to make, perfect tense",
+     "j'ai fait, tu as fait, il a fait, on a fait, nous avons fait, vous avez fait, ils ont fait"
+    ],
+    [
+     "to say, to tell, perfect tense",
+     "j'ai dit, tu as dit, il a dit, on a dit, nous avons dit, vous avez dit, ils ont dit"
+    ],
+    [
+     "to be able to, perfect tense",
+     "j'ai pu, tu as pu, il a pu, on a pu, nous avons pu, vous avez pu, ils ont pu"
+    ],
+    [
+     "to want, perfect tense",
+     "j'ai voulu, tu as voulu, il a voulu, on a voulu, nous avons voulu, vous avez voulu, ils ont voulu"
+    ],
+    [
+     "to know a fact, perfect tense",
+     "j'ai su, tu as su, il a su, on a su, nous avons su, vous avez su, ils ont su"
+    ],
+    [
+     "to see, perfect tense",
+     "j'ai vu, tu as vu, il a vu, on a vu, nous avons vu, vous avez vu, ils ont vu"
+    ],
+    [
+     "to have to, perfect tense",
+     "j'ai dû, tu as dû, il a dû, on a dû, nous avons dû, vous avez dû, ils ont dû"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-perfect-2",
+   "label": "Perfect tense > Verbs 11–20",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to come, perfect tense",
+     "je suis venu, tu es venu, il est venu, on est venu, nous sommes venus, vous êtes venus, ils sont venus"
+    ],
+    [
+     "to take, perfect tense",
+     "j'ai pris, tu as pris, il a pris, on a pris, nous avons pris, vous avez pris, ils ont pris"
+    ],
+    [
+     "to put, perfect tense",
+     "j'ai mis, tu as mis, il a mis, on a mis, nous avons mis, vous avez mis, ils ont mis"
+    ],
+    [
+     "to speak, perfect tense",
+     "j'ai parlé, tu as parlé, il a parlé, on a parlé, nous avons parlé, vous avez parlé, ils ont parlé"
+    ],
+    [
+     "to like, to love, perfect tense",
+     "j'ai aimé, tu as aimé, il a aimé, on a aimé, nous avons aimé, vous avez aimé, ils ont aimé"
+    ],
+    [
+     "to give, perfect tense",
+     "j'ai donné, tu as donné, il a donné, on a donné, nous avons donné, vous avez donné, ils ont donné"
+    ],
+    [
+     "to find, perfect tense",
+     "j'ai trouvé, tu as trouvé, il a trouvé, on a trouvé, nous avons trouvé, vous avez trouvé, ils ont trouvé"
+    ],
+    [
+     "to think, perfect tense",
+     "j'ai pensé, tu as pensé, il a pensé, on a pensé, nous avons pensé, vous avez pensé, ils ont pensé"
+    ],
+    [
+     "to believe, perfect tense",
+     "j'ai cru, tu as cru, il a cru, on a cru, nous avons cru, vous avez cru, ils ont cru"
+    ],
+    [
+     "to know a person or a place, perfect tense",
+     "j'ai connu, tu as connu, il a connu, on a connu, nous avons connu, vous avez connu, ils ont connu"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-perfect-3",
+   "label": "Perfect tense > Verbs 21–30",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to leave, perfect tense",
+     "je suis parti, tu es parti, il est parti, on est parti, nous sommes partis, vous êtes partis, ils sont partis"
+    ],
+    [
+     "to go out, perfect tense",
+     "je suis sorti, tu es sorti, il est sorti, on est sorti, nous sommes sortis, vous êtes sortis, ils sont sortis"
+    ],
+    [
+     "to arrive, perfect tense",
+     "je suis arrivé, tu es arrivé, il est arrivé, on est arrivé, nous sommes arrivés, vous êtes arrivés, ils sont arrivés"
+    ],
+    [
+     "to stay, perfect tense",
+     "je suis resté, tu es resté, il est resté, on est resté, nous sommes restés, vous êtes restés, ils sont restés"
+    ],
+    [
+     "to become, perfect tense",
+     "je suis devenu, tu es devenu, il est devenu, on est devenu, nous sommes devenus, vous êtes devenus, ils sont devenus"
+    ],
+    [
+     "to eat, perfect tense",
+     "j'ai mangé, tu as mangé, il a mangé, on a mangé, nous avons mangé, vous avez mangé, ils ont mangé"
+    ],
+    [
+     "to drink, perfect tense",
+     "j'ai bu, tu as bu, il a bu, on a bu, nous avons bu, vous avez bu, ils ont bu"
+    ],
+    [
+     "to sleep, perfect tense",
+     "j'ai dormi, tu as dormi, il a dormi, on a dormi, nous avons dormi, vous avez dormi, ils ont dormi"
+    ],
+    [
+     "to read, perfect tense",
+     "j'ai lu, tu as lu, il a lu, on a lu, nous avons lu, vous avez lu, ils ont lu"
+    ],
+    [
+     "to write, perfect tense",
+     "j'ai écrit, tu as écrit, il a écrit, on a écrit, nous avons écrit, vous avez écrit, ils ont écrit"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-perfect-4",
+   "label": "Perfect tense > Verbs 31–40",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to buy, perfect tense",
+     "j'ai acheté, tu as acheté, il a acheté, on a acheté, nous avons acheté, vous avez acheté, ils ont acheté"
+    ],
+    [
+     "to pay, perfect tense",
+     "j'ai payé, tu as payé, il a payé, on a payé, nous avons payé, vous avez payé, ils ont payé"
+    ],
+    [
+     "to work, perfect tense",
+     "j'ai travaillé, tu as travaillé, il a travaillé, on a travaillé, nous avons travaillé, vous avez travaillé, ils ont travaillé"
+    ],
+    [
+     "to play, perfect tense",
+     "j'ai joué, tu as joué, il a joué, on a joué, nous avons joué, vous avez joué, ils ont joué"
+    ],
+    [
+     "to watch, to look at, perfect tense",
+     "j'ai regardé, tu as regardé, il a regardé, on a regardé, nous avons regardé, vous avez regardé, ils ont regardé"
+    ],
+    [
+     "to listen to, perfect tense",
+     "j'ai écouté, tu as écouté, il a écouté, on a écouté, nous avons écouté, vous avez écouté, ils ont écouté"
+    ],
+    [
+     "to ask, perfect tense",
+     "j'ai demandé, tu as demandé, il a demandé, on a demandé, nous avons demandé, vous avez demandé, ils ont demandé"
+    ],
+    [
+     "to answer, perfect tense",
+     "j'ai répondu, tu as répondu, il a répondu, on a répondu, nous avons répondu, vous avez répondu, ils ont répondu"
+    ],
+    [
+     "to wait for, perfect tense",
+     "j'ai attendu, tu as attendu, il a attendu, on a attendu, nous avons attendu, vous avez attendu, ils ont attendu"
+    ],
+    [
+     "to hear, perfect tense",
+     "j'ai entendu, tu as entendu, il a entendu, on a entendu, nous avons entendu, vous avez entendu, ils ont entendu"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-perfect-5",
+   "label": "Perfect tense > Verbs 41–50",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to look for, perfect tense",
+     "j'ai cherché, tu as cherché, il a cherché, on a cherché, nous avons cherché, vous avez cherché, ils ont cherché"
+    ],
+    [
+     "to finish, perfect tense",
+     "j'ai fini, tu as fini, il a fini, on a fini, nous avons fini, vous avez fini, ils ont fini"
+    ],
+    [
+     "to choose, perfect tense",
+     "j'ai choisi, tu as choisi, il a choisi, on a choisi, nous avons choisi, vous avez choisi, ils ont choisi"
+    ],
+    [
+     "to start, perfect tense",
+     "j'ai commencé, tu as commencé, il a commencé, on a commencé, nous avons commencé, vous avez commencé, ils ont commencé"
+    ],
+    [
+     "to call, perfect tense",
+     "j'ai appelé, tu as appelé, il a appelé, on a appelé, nous avons appelé, vous avez appelé, ils ont appelé"
+    ],
+    [
+     "to understand, perfect tense",
+     "j'ai compris, tu as compris, il a compris, on a compris, nous avons compris, vous avez compris, ils ont compris"
+    ],
+    [
+     "to learn, perfect tense",
+     "j'ai appris, tu as appris, il a appris, on a appris, nous avons appris, vous avez appris, ils ont appris"
+    ],
+    [
+     "to open, perfect tense",
+     "j'ai ouvert, tu as ouvert, il a ouvert, on a ouvert, nous avons ouvert, vous avez ouvert, ils ont ouvert"
+    ],
+    [
+     "to live, perfect tense",
+     "j'ai vécu, tu as vécu, il a vécu, on a vécu, nous avons vécu, vous avez vécu, ils ont vécu"
+    ],
+    [
+     "to live in, to reside, perfect tense",
+     "j'ai habité, tu as habité, il a habité, on a habité, nous avons habité, vous avez habité, ils ont habité"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-imperfect-1",
+   "label": "Imperfect tense > Verbs 1–10",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to be, imperfect tense",
+     "j'étais, tu étais, il était, on était, nous étions, vous étiez, ils étaient"
+    ],
+    [
+     "to have, imperfect tense",
+     "j'avais, tu avais, il avait, on avait, nous avions, vous aviez, ils avaient"
+    ],
+    [
+     "to go, imperfect tense",
+     "j'allais, tu allais, il allait, on allait, nous allions, vous alliez, ils allaient"
+    ],
+    [
+     "to do, to make, imperfect tense",
+     "je faisais, tu faisais, il faisait, on faisait, nous faisions, vous faisiez, ils faisaient"
+    ],
+    [
+     "to say, to tell, imperfect tense",
+     "je disais, tu disais, il disait, on disait, nous disions, vous disiez, ils disaient"
+    ],
+    [
+     "to be able to, imperfect tense",
+     "je pouvais, tu pouvais, il pouvait, on pouvait, nous pouvions, vous pouviez, ils pouvaient"
+    ],
+    [
+     "to want, imperfect tense",
+     "je voulais, tu voulais, il voulait, on voulait, nous voulions, vous vouliez, ils voulaient"
+    ],
+    [
+     "to know a fact, imperfect tense",
+     "je savais, tu savais, il savait, on savait, nous savions, vous saviez, ils savaient"
+    ],
+    [
+     "to see, imperfect tense",
+     "je voyais, tu voyais, il voyait, on voyait, nous voyions, vous voyiez, ils voyaient"
+    ],
+    [
+     "to have to, imperfect tense",
+     "je devais, tu devais, il devait, on devait, nous devions, vous deviez, ils devaient"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-imperfect-2",
+   "label": "Imperfect tense > Verbs 11–20",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to come, imperfect tense",
+     "je venais, tu venais, il venait, on venait, nous venions, vous veniez, ils venaient"
+    ],
+    [
+     "to take, imperfect tense",
+     "je prenais, tu prenais, il prenait, on prenait, nous prenions, vous preniez, ils prenaient"
+    ],
+    [
+     "to put, imperfect tense",
+     "je mettais, tu mettais, il mettait, on mettait, nous mettions, vous mettiez, ils mettaient"
+    ],
+    [
+     "to speak, imperfect tense",
+     "je parlais, tu parlais, il parlait, on parlait, nous parlions, vous parliez, ils parlaient"
+    ],
+    [
+     "to like, to love, imperfect tense",
+     "j'aimais, tu aimais, il aimait, on aimait, nous aimions, vous aimiez, ils aimaient"
+    ],
+    [
+     "to give, imperfect tense",
+     "je donnais, tu donnais, il donnait, on donnait, nous donnions, vous donniez, ils donnaient"
+    ],
+    [
+     "to find, imperfect tense",
+     "je trouvais, tu trouvais, il trouvait, on trouvait, nous trouvions, vous trouviez, ils trouvaient"
+    ],
+    [
+     "to think, imperfect tense",
+     "je pensais, tu pensais, il pensait, on pensait, nous pensions, vous pensiez, ils pensaient"
+    ],
+    [
+     "to believe, imperfect tense",
+     "je croyais, tu croyais, il croyait, on croyait, nous croyions, vous croyiez, ils croyaient"
+    ],
+    [
+     "to know a person or a place, imperfect tense",
+     "je connaissais, tu connaissais, il connaissait, on connaissait, nous connaissions, vous connaissiez, ils connaissaient"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-imperfect-3",
+   "label": "Imperfect tense > Verbs 21–30",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to leave, imperfect tense",
+     "je partais, tu partais, il partait, on partait, nous partions, vous partiez, ils partaient"
+    ],
+    [
+     "to go out, imperfect tense",
+     "je sortais, tu sortais, il sortait, on sortait, nous sortions, vous sortiez, ils sortaient"
+    ],
+    [
+     "to arrive, imperfect tense",
+     "j'arrivais, tu arrivais, il arrivait, on arrivait, nous arrivions, vous arriviez, ils arrivaient"
+    ],
+    [
+     "to stay, imperfect tense",
+     "je restais, tu restais, il restait, on restait, nous restions, vous restiez, ils restaient"
+    ],
+    [
+     "to become, imperfect tense",
+     "je devenais, tu devenais, il devenait, on devenait, nous devenions, vous deveniez, ils devenaient"
+    ],
+    [
+     "to eat, imperfect tense",
+     "je mangeais, tu mangeais, il mangeait, on mangeait, nous mangions, vous mangiez, ils mangeaient"
+    ],
+    [
+     "to drink, imperfect tense",
+     "je buvais, tu buvais, il buvait, on buvait, nous buvions, vous buviez, ils buvaient"
+    ],
+    [
+     "to sleep, imperfect tense",
+     "je dormais, tu dormais, il dormait, on dormait, nous dormions, vous dormiez, ils dormaient"
+    ],
+    [
+     "to read, imperfect tense",
+     "je lisais, tu lisais, il lisait, on lisait, nous lisions, vous lisiez, ils lisaient"
+    ],
+    [
+     "to write, imperfect tense",
+     "j'écrivais, tu écrivais, il écrivait, on écrivait, nous écrivions, vous écriviez, ils écrivaient"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-imperfect-4",
+   "label": "Imperfect tense > Verbs 31–40",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to buy, imperfect tense",
+     "j'achetais, tu achetais, il achetait, on achetait, nous achetions, vous achetiez, ils achetaient"
+    ],
+    [
+     "to pay, imperfect tense",
+     "je payais, tu payais, il payait, on payait, nous payions, vous payiez, ils payaient"
+    ],
+    [
+     "to work, imperfect tense",
+     "je travaillais, tu travaillais, il travaillait, on travaillait, nous travaillions, vous travailliez, ils travaillaient"
+    ],
+    [
+     "to play, imperfect tense",
+     "je jouais, tu jouais, il jouait, on jouait, nous jouions, vous jouiez, ils jouaient"
+    ],
+    [
+     "to watch, to look at, imperfect tense",
+     "je regardais, tu regardais, il regardait, on regardait, nous regardions, vous regardiez, ils regardaient"
+    ],
+    [
+     "to listen to, imperfect tense",
+     "j'écoutais, tu écoutais, il écoutait, on écoutait, nous écoutions, vous écoutiez, ils écoutaient"
+    ],
+    [
+     "to ask, imperfect tense",
+     "je demandais, tu demandais, il demandait, on demandait, nous demandions, vous demandiez, ils demandaient"
+    ],
+    [
+     "to answer, imperfect tense",
+     "je répondais, tu répondais, il répondait, on répondait, nous répondions, vous répondiez, ils répondaient"
+    ],
+    [
+     "to wait for, imperfect tense",
+     "j'attendais, tu attendais, il attendait, on attendait, nous attendions, vous attendiez, ils attendaient"
+    ],
+    [
+     "to hear, imperfect tense",
+     "j'entendais, tu entendais, il entendait, on entendait, nous entendions, vous entendiez, ils entendaient"
+    ]
+   ]
+  },
+  {
+   "id": "fr-verbs-imperfect-5",
+   "label": "Imperfect tense > Verbs 41–50",
+   "nativeLang": "en",
+   "targetLang": "fr",
+   "pairs": [
+    [
+     "to look for, imperfect tense",
+     "je cherchais, tu cherchais, il cherchait, on cherchait, nous cherchions, vous cherchiez, ils cherchaient"
+    ],
+    [
+     "to finish, imperfect tense",
+     "je finissais, tu finissais, il finissait, on finissait, nous finissions, vous finissiez, ils finissaient"
+    ],
+    [
+     "to choose, imperfect tense",
+     "je choisissais, tu choisissais, il choisissait, on choisissait, nous choisissions, vous choisissiez, ils choisissaient"
+    ],
+    [
+     "to start, imperfect tense",
+     "je commençais, tu commençais, il commençait, on commençait, nous commencions, vous commenciez, ils commençaient"
+    ],
+    [
+     "to call, imperfect tense",
+     "j'appelais, tu appelais, il appelait, on appelait, nous appelions, vous appeliez, ils appelaient"
+    ],
+    [
+     "to understand, imperfect tense",
+     "je comprenais, tu comprenais, il comprenait, on comprenait, nous comprenions, vous compreniez, ils comprenaient"
+    ],
+    [
+     "to learn, imperfect tense",
+     "j'apprenais, tu apprenais, il apprenait, on apprenait, nous apprenions, vous appreniez, ils apprenaient"
+    ],
+    [
+     "to open, imperfect tense",
+     "j'ouvrais, tu ouvrais, il ouvrait, on ouvrait, nous ouvrions, vous ouvriez, ils ouvraient"
+    ],
+    [
+     "to live, imperfect tense",
+     "je vivais, tu vivais, il vivait, on vivait, nous vivions, vous viviez, ils vivaient"
+    ],
+    [
+     "to live in, to reside, imperfect tense",
+     "j'habitais, tu habitais, il habitait, on habitait, nous habitions, vous habitiez, ils habitaient"
+    ]
+   ]
+  }
+ ]
+}

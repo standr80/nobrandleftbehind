@@ -60,6 +60,17 @@ export const LIBRARIES: LibraryMeta[] = [
     wordCount: 2195,
   },
   {
+    id: "fr-verbs",
+    title: "French verb conjugations",
+    description:
+      "Fifty essential French verbs in the present, future, perfect and imperfect tenses. Each card asks for the whole conjugation, je to ils.",
+    nativeLang: "en",
+    targetLang: "fr",
+    manifestUrl: "/repeatafterme/library/fr-verbs.json",
+    deckCount: 20,
+    wordCount: 200,
+  },
+  {
     id: "it-media-and-arts",
     title: "Media and Arts",
     description:
