@@ -46,7 +46,7 @@ export const LIBRARIES: LibraryMeta[] = [
     targetLang: "fr",
     manifestUrl: "/repeatafterme/library/fr-gcse-aqa.json",
     deckCount: 69,
-    wordCount: 2822,
+    wordCount: 2820,
   },
   {
     id: "fr-alevel-aqa",
@@ -57,7 +57,7 @@ export const LIBRARIES: LibraryMeta[] = [
     targetLang: "fr",
     manifestUrl: "/repeatafterme/library/fr-alevel-aqa.json",
     deckCount: 14,
-    wordCount: 4242,
+    wordCount: 2195,
   },
   {
     id: "it-media-and-arts",
